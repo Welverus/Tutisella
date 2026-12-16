@@ -4,18 +4,18 @@ Tutisella!
 </h1>
 <p align="center">
   <a href="https://github.com">
-    <img src="assets/github_button.png", width=120>
+    <img src="https://raw.githubusercontent.com/Welverus/Tutisella/main/assets/github_button.png", width=120>
   </a>
    &nbsp;
  <a href="https://github.com">
-    <img src="assets/pub_button.png", width=120>
+    <img src="https://raw.githubusercontent.com/Welverus/Tutisella/main/assets/pub_button.png", width=120>
   </a>
    &nbsp;
   <a href="https://github.com">
-    <img src="assets/web_button.png", width=120>
+    <img src="https://raw.githubusercontent.com/Welverus/Tutisella/main/assets/web_button.png", width=120>
   </a> &nbsp;
   <a href="https://github.com">
-    <img src="assets/docs_button.png", width=120>
+    <img src="https://raw.githubusercontent.com/Welverus/Tutisella/main/assets/docs_button.png", width=120>
   </a>
 </p>
 <p align="center">
@@ -27,7 +27,7 @@ Tutisella!
 </strong>
 </p>
 <h2>
-  <img src="assets/logo.svg" width="18" height="18">
+  <img src="https://raw.githubusercontent.com/Welverus/Tutisella/main/assets/logo.svg" width="18" height="18">
   <span>Merhaba geliştiriciler!</span>
 
 </h2>
