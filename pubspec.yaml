@@ -1,7 +1,8 @@
 name: tutisella
 description: Tutisella! is an open-source web development framework that allows you to build both server-side and client-side web applications using Dart.
 version: 0.0.1
-# repository: https://github.com/my_org/my_repo
+homepage: https://welverus.com
+repository: https://github.com/Welverus/Tutisella
 
 environment:
   sdk: ^3.14.2
