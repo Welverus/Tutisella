@@ -1,0 +1,41 @@
+part of '../decoration.dart';
+
+final class Columns extends PageDecorationValue {
+  const Columns._(super.value) : super._();
+  static const auto = Columns._('auto');
+  static const inherit = Columns._('inherit');
+  static const initial = Columns._('initial');
+  static const unset = Columns._('unset');
+  static const revert = Columns._('revert');
+  static const revertLayer = Columns._('revert-layer');
+
+  factory Columns.number(int value) =>
+      Columns._(_cssNumber(value, integer: true));
+
+  factory Columns.px(num value) => Columns._('${_cssNumber(value, min: 0)}px');
+
+  factory Columns.em(num value) => Columns._('${_cssNumber(value, min: 0)}em');
+
+  factory Columns.rem(num value) =>
+      Columns._('${_cssNumber(value, min: 0)}rem');
+
+  factory Columns.vw(num value) => Columns._('${_cssNumber(value, min: 0)}vw');
+
+  factory Columns.vh(num value) => Columns._('${_cssNumber(value, min: 0)}vh');
+
+  factory Columns.dvw(num value) =>
+      Columns._('${_cssNumber(value, min: 0)}dvw');
+
+  factory Columns.dvh(num value) =>
+      Columns._('${_cssNumber(value, min: 0)}dvh');
+
+  factory Columns.vmin(num value) =>
+      Columns._('${_cssNumber(value, min: 0)}vmin');
+
+  factory Columns.vmax(num value) =>
+      Columns._('${_cssNumber(value, min: 0)}vmax');
+
+  factory Columns.ch(num value) => Columns._('${_cssNumber(value, min: 0)}ch');
+
+  factory Columns.pt(num value) => Columns._('${_cssNumber(value, min: 0)}pt');
+}

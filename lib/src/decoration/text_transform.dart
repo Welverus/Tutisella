@@ -1,0 +1,17 @@
+part of '../decoration.dart';
+
+final class TextTransform extends PageDecorationValue {
+  const TextTransform._(super.value) : super._();
+  static const none = TextTransform._('none');
+  static const capitalize = TextTransform._('capitalize');
+  static const uppercase = TextTransform._('uppercase');
+  static const lowercase = TextTransform._('lowercase');
+  static const fullWidth = TextTransform._('full-width');
+  static const fullSizeKana = TextTransform._('full-size-kana');
+  static const mathAuto = TextTransform._('math-auto');
+  static const inherit = TextTransform._('inherit');
+  static const initial = TextTransform._('initial');
+  static const unset = TextTransform._('unset');
+  static const revert = TextTransform._('revert');
+  static const revertLayer = TextTransform._('revert-layer');
+}

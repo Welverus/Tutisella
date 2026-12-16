@@ -1,0 +1,46 @@
+part of '../decoration.dart';
+
+final class BorderLeftWidth extends PageDecorationValue {
+  const BorderLeftWidth._(super.value) : super._();
+  static const thin = BorderLeftWidth._('thin');
+  static const medium = BorderLeftWidth._('medium');
+  static const thick = BorderLeftWidth._('thick');
+  static const inherit = BorderLeftWidth._('inherit');
+  static const initial = BorderLeftWidth._('initial');
+  static const unset = BorderLeftWidth._('unset');
+  static const revert = BorderLeftWidth._('revert');
+  static const revertLayer = BorderLeftWidth._('revert-layer');
+
+  factory BorderLeftWidth.px(num value) =>
+      BorderLeftWidth._('${_cssNumber(value)}px');
+
+  factory BorderLeftWidth.em(num value) =>
+      BorderLeftWidth._('${_cssNumber(value)}em');
+
+  factory BorderLeftWidth.rem(num value) =>
+      BorderLeftWidth._('${_cssNumber(value)}rem');
+
+  factory BorderLeftWidth.vw(num value) =>
+      BorderLeftWidth._('${_cssNumber(value)}vw');
+
+  factory BorderLeftWidth.vh(num value) =>
+      BorderLeftWidth._('${_cssNumber(value)}vh');
+
+  factory BorderLeftWidth.dvw(num value) =>
+      BorderLeftWidth._('${_cssNumber(value)}dvw');
+
+  factory BorderLeftWidth.dvh(num value) =>
+      BorderLeftWidth._('${_cssNumber(value)}dvh');
+
+  factory BorderLeftWidth.vmin(num value) =>
+      BorderLeftWidth._('${_cssNumber(value)}vmin');
+
+  factory BorderLeftWidth.vmax(num value) =>
+      BorderLeftWidth._('${_cssNumber(value)}vmax');
+
+  factory BorderLeftWidth.ch(num value) =>
+      BorderLeftWidth._('${_cssNumber(value)}ch');
+
+  factory BorderLeftWidth.pt(num value) =>
+      BorderLeftWidth._('${_cssNumber(value)}pt');
+}

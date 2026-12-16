@@ -1,0 +1,34 @@
+part of '../decoration.dart';
+
+final class X extends PageDecorationValue {
+  const X._(super.value) : super._();
+  static const inherit = X._('inherit');
+  static const initial = X._('initial');
+  static const unset = X._('unset');
+  static const revert = X._('revert');
+  static const revertLayer = X._('revert-layer');
+
+  factory X.px(num value) => X._('${_cssNumber(value)}px');
+
+  factory X.percent(num value) => X._('${_cssNumber(value)}%');
+
+  factory X.em(num value) => X._('${_cssNumber(value)}em');
+
+  factory X.rem(num value) => X._('${_cssNumber(value)}rem');
+
+  factory X.vw(num value) => X._('${_cssNumber(value)}vw');
+
+  factory X.vh(num value) => X._('${_cssNumber(value)}vh');
+
+  factory X.dvw(num value) => X._('${_cssNumber(value)}dvw');
+
+  factory X.dvh(num value) => X._('${_cssNumber(value)}dvh');
+
+  factory X.vmin(num value) => X._('${_cssNumber(value)}vmin');
+
+  factory X.vmax(num value) => X._('${_cssNumber(value)}vmax');
+
+  factory X.ch(num value) => X._('${_cssNumber(value)}ch');
+
+  factory X.pt(num value) => X._('${_cssNumber(value)}pt');
+}

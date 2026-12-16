@@ -1,0 +1,15 @@
+# Ordinary things.
+.dart_tool/
+pubspec.lock
+
+# Things in the sample folder that no one would care about.
+/example/build/
+/example/.dart_tool/
+/example/.dockerignore
+/example/.gitignore
+/example/analysis_options.yaml
+/example/CHANGELOG.md
+/example/docker-compose.yml
+/example/Dockerfile
+/example/pubspec.lock
+/example/README.md

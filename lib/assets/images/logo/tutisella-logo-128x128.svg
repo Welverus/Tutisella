@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="118 46 1096 1096" fill="none">
+  <title>Tutisella logo</title>
+  <defs>
+    <linearGradient id="body" gradientUnits="userSpaceOnUse" x1="500" y1="385" x2="500" y2="1054">
+      <stop stop-color="#0034C8"/>
+      <stop offset=".17" stop-color="#004BDE"/>
+      <stop offset=".40" stop-color="#0079F1"/>
+      <stop offset=".62" stop-color="#00A5F7"/>
+      <stop offset=".85" stop-color="#00D7ED"/>
+      <stop offset="1" stop-color="#00F2E1"/>
+    </linearGradient>
+    <linearGradient id="right" gradientUnits="userSpaceOnUse" x1="1050" y1="385" x2="1050" y2="1054">
+      <stop stop-color="#009B98"/>
+      <stop offset=".40" stop-color="#00BCA4"/>
+      <stop offset=".62" stop-color="#00CDAA"/>
+      <stop offset=".85" stop-color="#00E9B9"/>
+      <stop offset="1" stop-color="#00F5C8"/>
+    </linearGradient>
+    <linearGradient id="blend" gradientUnits="userSpaceOnUse" x1="550" y1="0" x2="1150" y2="0">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset=".20" stop-color="white" stop-opacity=".08"/>
+      <stop offset=".50" stop-color="white" stop-opacity=".42"/>
+      <stop offset=".80" stop-color="white" stop-opacity=".90"/>
+      <stop offset="1" stop-color="white"/>
+    </linearGradient>
+    <mask id="blendMask" maskUnits="userSpaceOnUse" x="180" y="130" width="980" height="930" style="mask-type:alpha">
+      <path d="M377 385H750C705 390 674 429 674 475V674C674 747 719 800 787 800C856 800 902 750 902 676V537C902 456 977 384 1054 384C1108 384 1150 420 1150 466V683C1150 887 985 1054 784 1054C580 1054 414 888 414 683L418 434C418 408 402 389 377 389Z" fill="url(#blend)"/>
+    </mask>
+    <linearGradient id="fold" gradientUnits="userSpaceOnUse" x1="540" y1="385" x2="470" y2="690">
+      <stop stop-color="#00118D"/>
+      <stop offset=".52" stop-color="#002FBA"/>
+      <stop offset="1" stop-color="#004EDB"/>
+    </linearGradient>
+    <linearGradient id="arm" gradientUnits="userSpaceOnUse" x1="885" y1="827" x2="1080" y2="384">
+      <stop stop-color="#00EBC5"/>
+      <stop offset=".55" stop-color="#00EDD8"/>
+      <stop offset="1" stop-color="#00F0E4"/>
+    </linearGradient>
+    <linearGradient id="cap" gradientUnits="userSpaceOnUse" x1="200" y1="285" x2="970" y2="225">
+      <stop stop-color="#0032C9"/>
+      <stop offset=".27" stop-color="#0042D9"/>
+      <stop offset=".58" stop-color="#0066F3"/>
+      <stop offset=".83" stop-color="#007CFC"/>
+      <stop offset="1" stop-color="#0082FC"/>
+    </linearGradient>
+  </defs>
+  <path d="M377 385H750C705 390 674 429 674 475V674C674 747 719 800 787 800C856 800 902 750 902 676V537C902 456 977 384 1054 384C1108 384 1150 420 1150 466V683C1150 887 985 1054 784 1054C580 1054 414 888 414 683L418 434C418 408 402 389 377 389Z" fill="url(#body)"/>
+  <path d="M377 385H750C705 390 674 429 674 475V674C674 747 719 800 787 800C856 800 902 750 902 676V537C902 456 977 384 1054 384C1108 384 1150 420 1150 466V683C1150 887 985 1054 784 1054C580 1054 414 888 414 683L418 434C418 408 402 389 377 389Z" fill="url(#right)" mask="url(#blendMask)"/>
+  <path d="M377 385H750C589 419 447 537 414 690L418 434C418 408 402 389 377 389Z" fill="url(#fold)"/>
+  <path d="M737 788C784 820 839 833 894 822C1027 802 1121 702 1150 566V466C1150 420 1108 384 1054 384C977 384 902 456 902 537V676C902 750 856 800 787 800C768 800 752 796 737 788Z" fill="url(#arm)"/>
+  <path d="M381 134H909C971 134 1017 178 1017 241C1017 323 953 389 872 389H255C211 389 182 359 182 314C182 216 277 134 381 134Z" fill="url(#cap)"/>
+</svg>

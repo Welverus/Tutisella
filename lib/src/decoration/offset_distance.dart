@@ -1,0 +1,46 @@
+part of '../decoration.dart';
+
+final class OffsetDistance extends PageDecorationValue {
+  const OffsetDistance._(super.value) : super._();
+  static const inherit = OffsetDistance._('inherit');
+  static const initial = OffsetDistance._('initial');
+  static const unset = OffsetDistance._('unset');
+  static const revert = OffsetDistance._('revert');
+  static const revertLayer = OffsetDistance._('revert-layer');
+
+  factory OffsetDistance.px(num value) =>
+      OffsetDistance._('${_cssNumber(value)}px');
+
+  factory OffsetDistance.percent(num value) =>
+      OffsetDistance._('${_cssNumber(value)}%');
+
+  factory OffsetDistance.em(num value) =>
+      OffsetDistance._('${_cssNumber(value)}em');
+
+  factory OffsetDistance.rem(num value) =>
+      OffsetDistance._('${_cssNumber(value)}rem');
+
+  factory OffsetDistance.vw(num value) =>
+      OffsetDistance._('${_cssNumber(value)}vw');
+
+  factory OffsetDistance.vh(num value) =>
+      OffsetDistance._('${_cssNumber(value)}vh');
+
+  factory OffsetDistance.dvw(num value) =>
+      OffsetDistance._('${_cssNumber(value)}dvw');
+
+  factory OffsetDistance.dvh(num value) =>
+      OffsetDistance._('${_cssNumber(value)}dvh');
+
+  factory OffsetDistance.vmin(num value) =>
+      OffsetDistance._('${_cssNumber(value)}vmin');
+
+  factory OffsetDistance.vmax(num value) =>
+      OffsetDistance._('${_cssNumber(value)}vmax');
+
+  factory OffsetDistance.ch(num value) =>
+      OffsetDistance._('${_cssNumber(value)}ch');
+
+  factory OffsetDistance.pt(num value) =>
+      OffsetDistance._('${_cssNumber(value)}pt');
+}

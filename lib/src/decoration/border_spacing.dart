@@ -1,0 +1,47 @@
+part of '../decoration.dart';
+
+final class BorderSpacing extends PageDecorationValue {
+  const BorderSpacing._(super.value) : super._();
+  static const inherit = BorderSpacing._('inherit');
+  static const initial = BorderSpacing._('initial');
+  static const unset = BorderSpacing._('unset');
+  static const revert = BorderSpacing._('revert');
+  static const revertLayer = BorderSpacing._('revert-layer');
+
+  factory BorderSpacing.px(num value) =>
+      BorderSpacing._('${_cssNumber(value)}px');
+
+  factory BorderSpacing.em(num value) =>
+      BorderSpacing._('${_cssNumber(value)}em');
+
+  factory BorderSpacing.rem(num value) =>
+      BorderSpacing._('${_cssNumber(value)}rem');
+
+  factory BorderSpacing.vw(num value) =>
+      BorderSpacing._('${_cssNumber(value)}vw');
+
+  factory BorderSpacing.vh(num value) =>
+      BorderSpacing._('${_cssNumber(value)}vh');
+
+  factory BorderSpacing.dvw(num value) =>
+      BorderSpacing._('${_cssNumber(value)}dvw');
+
+  factory BorderSpacing.dvh(num value) =>
+      BorderSpacing._('${_cssNumber(value)}dvh');
+
+  factory BorderSpacing.vmin(num value) =>
+      BorderSpacing._('${_cssNumber(value)}vmin');
+
+  factory BorderSpacing.vmax(num value) =>
+      BorderSpacing._('${_cssNumber(value)}vmax');
+
+  factory BorderSpacing.ch(num value) =>
+      BorderSpacing._('${_cssNumber(value)}ch');
+
+  factory BorderSpacing.pt(num value) =>
+      BorderSpacing._('${_cssNumber(value)}pt');
+
+  factory BorderSpacing.pair(num first, num second) => BorderSpacing._(
+    '${_cssNumber(first, min: 0)}px ${_cssNumber(second, min: 0)}px',
+  );
+}

@@ -1,0 +1,20 @@
+part of '../decoration.dart';
+
+final class PointerEvents extends PageDecorationValue {
+  const PointerEvents._(super.value) : super._();
+  static const auto = PointerEvents._('auto');
+  static const none = PointerEvents._('none');
+  static const visiblePainted = PointerEvents._('visiblePainted');
+  static const visibleFill = PointerEvents._('visibleFill');
+  static const visibleStroke = PointerEvents._('visibleStroke');
+  static const visible = PointerEvents._('visible');
+  static const painted = PointerEvents._('painted');
+  static const fill = PointerEvents._('fill');
+  static const stroke = PointerEvents._('stroke');
+  static const all = PointerEvents._('all');
+  static const inherit = PointerEvents._('inherit');
+  static const initial = PointerEvents._('initial');
+  static const unset = PointerEvents._('unset');
+  static const revert = PointerEvents._('revert');
+  static const revertLayer = PointerEvents._('revert-layer');
+}

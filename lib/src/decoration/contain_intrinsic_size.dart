@@ -1,0 +1,44 @@
+part of '../decoration.dart';
+
+final class ContainIntrinsicSize extends PageDecorationValue {
+  const ContainIntrinsicSize._(super.value) : super._();
+  static const none = ContainIntrinsicSize._('none');
+  static const inherit = ContainIntrinsicSize._('inherit');
+  static const initial = ContainIntrinsicSize._('initial');
+  static const unset = ContainIntrinsicSize._('unset');
+  static const revert = ContainIntrinsicSize._('revert');
+  static const revertLayer = ContainIntrinsicSize._('revert-layer');
+
+  factory ContainIntrinsicSize.px(num value) =>
+      ContainIntrinsicSize._('${_cssNumber(value)}px');
+
+  factory ContainIntrinsicSize.em(num value) =>
+      ContainIntrinsicSize._('${_cssNumber(value)}em');
+
+  factory ContainIntrinsicSize.rem(num value) =>
+      ContainIntrinsicSize._('${_cssNumber(value)}rem');
+
+  factory ContainIntrinsicSize.vw(num value) =>
+      ContainIntrinsicSize._('${_cssNumber(value)}vw');
+
+  factory ContainIntrinsicSize.vh(num value) =>
+      ContainIntrinsicSize._('${_cssNumber(value)}vh');
+
+  factory ContainIntrinsicSize.dvw(num value) =>
+      ContainIntrinsicSize._('${_cssNumber(value)}dvw');
+
+  factory ContainIntrinsicSize.dvh(num value) =>
+      ContainIntrinsicSize._('${_cssNumber(value)}dvh');
+
+  factory ContainIntrinsicSize.vmin(num value) =>
+      ContainIntrinsicSize._('${_cssNumber(value)}vmin');
+
+  factory ContainIntrinsicSize.vmax(num value) =>
+      ContainIntrinsicSize._('${_cssNumber(value)}vmax');
+
+  factory ContainIntrinsicSize.ch(num value) =>
+      ContainIntrinsicSize._('${_cssNumber(value)}ch');
+
+  factory ContainIntrinsicSize.pt(num value) =>
+      ContainIntrinsicSize._('${_cssNumber(value)}pt');
+}

@@ -1,0 +1,40 @@
+part of '../decoration.dart';
+
+final class ShapeMargin extends PageDecorationValue {
+  const ShapeMargin._(super.value) : super._();
+  static const inherit = ShapeMargin._('inherit');
+  static const initial = ShapeMargin._('initial');
+  static const unset = ShapeMargin._('unset');
+  static const revert = ShapeMargin._('revert');
+  static const revertLayer = ShapeMargin._('revert-layer');
+
+  factory ShapeMargin.px(num value) => ShapeMargin._('${_cssNumber(value)}px');
+
+  factory ShapeMargin.percent(num value) =>
+      ShapeMargin._('${_cssNumber(value)}%');
+
+  factory ShapeMargin.em(num value) => ShapeMargin._('${_cssNumber(value)}em');
+
+  factory ShapeMargin.rem(num value) =>
+      ShapeMargin._('${_cssNumber(value)}rem');
+
+  factory ShapeMargin.vw(num value) => ShapeMargin._('${_cssNumber(value)}vw');
+
+  factory ShapeMargin.vh(num value) => ShapeMargin._('${_cssNumber(value)}vh');
+
+  factory ShapeMargin.dvw(num value) =>
+      ShapeMargin._('${_cssNumber(value)}dvw');
+
+  factory ShapeMargin.dvh(num value) =>
+      ShapeMargin._('${_cssNumber(value)}dvh');
+
+  factory ShapeMargin.vmin(num value) =>
+      ShapeMargin._('${_cssNumber(value)}vmin');
+
+  factory ShapeMargin.vmax(num value) =>
+      ShapeMargin._('${_cssNumber(value)}vmax');
+
+  factory ShapeMargin.ch(num value) => ShapeMargin._('${_cssNumber(value)}ch');
+
+  factory ShapeMargin.pt(num value) => ShapeMargin._('${_cssNumber(value)}pt');
+}

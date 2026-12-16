@@ -1,0 +1,12 @@
+part of '../decoration.dart';
+
+final class AnimationPlayState extends PageDecorationValue {
+  const AnimationPlayState._(super.value) : super._();
+  static const running = AnimationPlayState._('running');
+  static const paused = AnimationPlayState._('paused');
+  static const inherit = AnimationPlayState._('inherit');
+  static const initial = AnimationPlayState._('initial');
+  static const unset = AnimationPlayState._('unset');
+  static const revert = AnimationPlayState._('revert');
+  static const revertLayer = AnimationPlayState._('revert-layer');
+}

@@ -1,0 +1,43 @@
+part of '../decoration.dart';
+
+final class ScrollMarginBlockStart extends PageDecorationValue {
+  const ScrollMarginBlockStart._(super.value) : super._();
+  static const inherit = ScrollMarginBlockStart._('inherit');
+  static const initial = ScrollMarginBlockStart._('initial');
+  static const unset = ScrollMarginBlockStart._('unset');
+  static const revert = ScrollMarginBlockStart._('revert');
+  static const revertLayer = ScrollMarginBlockStart._('revert-layer');
+
+  factory ScrollMarginBlockStart.px(num value) =>
+      ScrollMarginBlockStart._('${_cssNumber(value)}px');
+
+  factory ScrollMarginBlockStart.em(num value) =>
+      ScrollMarginBlockStart._('${_cssNumber(value)}em');
+
+  factory ScrollMarginBlockStart.rem(num value) =>
+      ScrollMarginBlockStart._('${_cssNumber(value)}rem');
+
+  factory ScrollMarginBlockStart.vw(num value) =>
+      ScrollMarginBlockStart._('${_cssNumber(value)}vw');
+
+  factory ScrollMarginBlockStart.vh(num value) =>
+      ScrollMarginBlockStart._('${_cssNumber(value)}vh');
+
+  factory ScrollMarginBlockStart.dvw(num value) =>
+      ScrollMarginBlockStart._('${_cssNumber(value)}dvw');
+
+  factory ScrollMarginBlockStart.dvh(num value) =>
+      ScrollMarginBlockStart._('${_cssNumber(value)}dvh');
+
+  factory ScrollMarginBlockStart.vmin(num value) =>
+      ScrollMarginBlockStart._('${_cssNumber(value)}vmin');
+
+  factory ScrollMarginBlockStart.vmax(num value) =>
+      ScrollMarginBlockStart._('${_cssNumber(value)}vmax');
+
+  factory ScrollMarginBlockStart.ch(num value) =>
+      ScrollMarginBlockStart._('${_cssNumber(value)}ch');
+
+  factory ScrollMarginBlockStart.pt(num value) =>
+      ScrollMarginBlockStart._('${_cssNumber(value)}pt');
+}
