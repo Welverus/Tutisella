@@ -3,15 +3,15 @@ Tutisella!
 <p>Dart Web Framework</p>
 </h1>
 <p align="center">
-  <a href="https://github.com">
+  <a href="https://github.com/Welverus/Tutisella">
     <img src="https://raw.githubusercontent.com/Welverus/Tutisella/main/assets/github_button.png", width=120>
   </a>
    &nbsp;
- <a href="https://github.com">
+ <a href="https://pub.dev/packages/tutisella">
     <img src="https://raw.githubusercontent.com/Welverus/Tutisella/main/assets/pub_button.png", width=120>
   </a>
    &nbsp;
-  <a href="https://github.com">
+  <a href="https://welverus.com">
     <img src="https://raw.githubusercontent.com/Welverus/Tutisella/main/assets/web_button.png", width=120>
   </a> &nbsp;
   <a href="https://github.com">
