@@ -52,7 +52,7 @@ Page get defaultHomePage => Page(
                 .sizedBox(height: 12),
                 .normal(
                   "Click Me Please!",
-                  attirbutes: Attirbutes(
+                  attributes: Attributes(
                     onClick: HtmlOnClick((details) {
                       count++;
                       setState();

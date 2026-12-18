@@ -47,7 +47,7 @@ class State {
     });
   }
 
-  void setAttributes(Attirbutes attributes) {
+  void setAttributes(Attributes attributes) {
     _update((change) {
       for (final entry in attributes.toMap().entries) {
         final key = entry.key.toLowerCase();
@@ -66,11 +66,11 @@ class State {
 
   void setBlock(Block block) {
     if (_node == null || !_stateBases.containsKey(id)) return;
-    final attributes = block.attirbutes ?? Attirbutes();
+    final attributes = block.attributes ?? Attributes();
     _stateChanges[id] = _StateChange()
       ..block = block.copyWith(
         id: id,
-        attirbutes: attributes.copyWith(raw: {...attributes.raw, "id": id}),
+        attributes: attributes.copyWith(raw: {...attributes.raw, "id": id}),
       );
     _refreshStateBlock(id);
   }
@@ -274,11 +274,11 @@ Block? _resolveStateBlock(Block source, Map<String, Block> bases) {
   final change = _stateChanges[id];
   if (change?.removed == true) return null;
   var block = change?.block ?? source;
-  var attributes = block.attirbutes;
+  var attributes = block.attributes;
   var decoration = block.decoration;
   if (change != null) {
     if (change.attributes.isNotEmpty || change.visible != null) {
-      attributes = (attributes ?? Attirbutes()).copyWith(
+      attributes = (attributes ?? Attributes()).copyWith(
         raw: {
           ...?attributes?.raw,
           ...change.attributes,
@@ -310,7 +310,7 @@ Block? _resolveStateBlock(Block source, Map<String, Block> bases) {
     text: change?.text,
     contents: children,
     decoration: decoration,
-    attirbutes: attributes,
+    attributes: attributes,
   );
 }
 

@@ -122,7 +122,7 @@ Block _selectCard(IconData icon, String title, String about, String path) {
           fontWeight: .bolder,
           backgroundColor: secondaryColor,
         ),
-        attirbutes: Attirbutes(
+        attributes: Attributes(
           onClick: HtmlOnClick((details) {
             Navigator.goPage(path);
           }),

@@ -24,17 +24,17 @@ class Input {
     bool? multiple,
     bool? autofocus,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
     EventCallback? onInput,
     EventCallback? onChange,
   }) => buildBlock(
     "input",
     id: id,
     decoration: decoration,
-    attirbutes: attirbutes,
+    attributes: attributes,
     onInput: onInput,
     onChange: onChange,
-    attributes: {
+    raw: {
       "type": type,
       "name": name,
       "value": value,
@@ -65,7 +65,7 @@ class Input {
     bool? readOnly,
     bool? isRequired,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
     EventCallback? onInput,
     EventCallback? onChange,
   }) => create(
@@ -79,7 +79,7 @@ class Input {
     readOnly: readOnly,
     isRequired: isRequired,
     decoration: decoration,
-    attirbutes: attirbutes,
+    attributes: attributes,
     onInput: onInput,
     onChange: onChange,
   );
@@ -94,7 +94,7 @@ class Input {
     bool? disabled,
     bool? isRequired,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
     EventCallback? onInput,
     EventCallback? onChange,
   }) => create(
@@ -109,7 +109,7 @@ class Input {
     disabled: disabled,
     isRequired: isRequired,
     decoration: decoration,
-    attirbutes: attirbutes,
+    attributes: attributes,
     onInput: onInput,
     onChange: onChange,
   );
@@ -122,7 +122,7 @@ class Input {
     bool? isRequired,
     bool? multiple,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
     EventCallback? onInput,
     EventCallback? onChange,
   }) => create(
@@ -135,7 +135,7 @@ class Input {
     isRequired: isRequired,
     multiple: multiple,
     decoration: decoration,
-    attirbutes: attirbutes,
+    attributes: attributes,
     onInput: onInput,
     onChange: onChange,
   );
@@ -150,7 +150,7 @@ class Input {
     bool? disabled,
     bool? isRequired,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
     EventCallback? onInput,
     EventCallback? onChange,
   }) => create(
@@ -165,7 +165,7 @@ class Input {
     disabled: disabled,
     isRequired: isRequired,
     decoration: decoration,
-    attirbutes: attirbutes,
+    attributes: attributes,
     onInput: onInput,
     onChange: onChange,
   );
@@ -177,7 +177,7 @@ class Input {
     bool? disabled,
     bool? isRequired,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
     EventCallback? onChange,
   }) => create(
     "checkbox",
@@ -188,7 +188,7 @@ class Input {
     disabled: disabled,
     isRequired: isRequired,
     decoration: decoration,
-    attirbutes: attirbutes,
+    attributes: attributes,
     onChange: onChange,
   );
   static Block radio({
@@ -199,7 +199,7 @@ class Input {
     bool? disabled,
     bool? isRequired,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
     EventCallback? onChange,
   }) => create(
     "radio",
@@ -210,7 +210,7 @@ class Input {
     disabled: disabled,
     isRequired: isRequired,
     decoration: decoration,
-    attirbutes: attirbutes,
+    attributes: attributes,
     onChange: onChange,
   );
   static Block range({
@@ -222,7 +222,7 @@ class Input {
     num? step,
     bool? disabled,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
     EventCallback? onInput,
     EventCallback? onChange,
   }) => create(
@@ -235,7 +235,7 @@ class Input {
     step: step,
     disabled: disabled,
     decoration: decoration,
-    attirbutes: attirbutes,
+    attributes: attributes,
     onInput: onInput,
     onChange: onChange,
   );
@@ -247,7 +247,7 @@ class Input {
     bool? disabled,
     bool? isRequired,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
     EventCallback? onChange,
   }) => create(
     "file",
@@ -258,7 +258,7 @@ class Input {
     disabled: disabled,
     isRequired: isRequired,
     decoration: decoration,
-    attirbutes: attirbutes,
+    attributes: attributes,
     onChange: onChange,
   );
   static Block date({
@@ -270,15 +270,15 @@ class Input {
     bool? disabled,
     bool? isRequired,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
     EventCallback? onChange,
   }) => buildBlock(
     "input",
     id: id,
     decoration: decoration,
-    attirbutes: attirbutes,
+    attributes: attributes,
     onChange: onChange,
-    attributes: {
+    raw: {
       "type": "date",
       "name": name,
       "value": value,
@@ -294,7 +294,7 @@ class Input {
     String? value,
     bool? disabled,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
     EventCallback? onInput,
     EventCallback? onChange,
   }) => create(
@@ -304,7 +304,7 @@ class Input {
     value: value,
     disabled: disabled,
     decoration: decoration,
-    attirbutes: attirbutes,
+    attributes: attributes,
     onInput: onInput,
     onChange: onChange,
   );
@@ -312,13 +312,13 @@ class Input {
     required String name,
     required String value,
     String? id,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
   }) => create(
     "hidden",
     id: id,
     name: name,
     value: value,
-    attirbutes: attirbutes,
+    attributes: attributes,
   );
   static Block textarea({
     String? id,
@@ -332,7 +332,7 @@ class Input {
     bool? disabled,
     bool? isRequired,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
     EventCallback? onInput,
     EventCallback? onChange,
   }) => buildBlock(
@@ -340,10 +340,10 @@ class Input {
     id: id,
     text: value,
     decoration: decoration,
-    attirbutes: attirbutes,
+    attributes: attributes,
     onInput: onInput,
     onChange: onChange,
-    attributes: {
+    raw: {
       "name": name,
       "placeholder": placeholder,
       "rows": rows,
@@ -363,16 +363,16 @@ class Input {
     bool? disabled,
     bool? isRequired,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
     EventCallback? onChange,
   }) => buildBlock(
     "select",
     id: id,
     contents: contents,
     decoration: decoration,
-    attirbutes: attirbutes,
+    attributes: attributes,
     onChange: onChange,
-    attributes: {
+    raw: {
       "name": name,
       "size": size,
       "multiple": multiple,
@@ -387,14 +387,14 @@ class Input {
     bool? selected,
     bool? disabled,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
   }) => buildBlock(
     "option",
     id: id,
     text: text,
     decoration: decoration,
-    attirbutes: attirbutes,
-    attributes: {"value": value, "selected": selected, "disabled": disabled},
+    attributes: attributes,
+    raw: {"value": value, "selected": selected, "disabled": disabled},
   );
   static Block optionGroup({
     required String label,
@@ -402,13 +402,13 @@ class Input {
     String? id,
     bool? disabled,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
   }) => buildBlock(
     "optgroup",
     id: id,
     contents: contents,
     decoration: decoration,
-    attirbutes: attirbutes,
-    attributes: {"label": label, "disabled": disabled},
+    attributes: attributes,
+    raw: {"label": label, "disabled": disabled},
   );
 }

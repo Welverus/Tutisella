@@ -22,7 +22,7 @@ import '../animation/game_surface.dart';
 class Block {
   final String tag;
   final String _id;
-  final Attirbutes? attirbutes;
+  final Attributes? attributes;
   final String? text;
   final List<Block>? contents;
   final String? className;
@@ -35,7 +35,7 @@ class Block {
   final String? dataName;
   final EventCallback? onClick;
   String get id {
-    final values = attirbutes?.toMap();
+    final values = attributes?.toMap();
     if (values != null && values.containsKey('id')) {
       final value = values['id'];
       return value == null || value is bool ? '' : value.toString();
@@ -45,11 +45,11 @@ class Block {
 
   Map<String, EventCallback> get events => {
     'click': ?onClick,
-    ...?attirbutes?.events,
+    ...?attributes?.events,
   };
   Block({
     this._id = '',
-    this.attirbutes,
+    this.attributes,
     this.className,
     this.decoration,
     this.title,
@@ -75,16 +75,16 @@ class Block {
       'lang': lang,
       'dir': dir,
       'data-name': dataName,
-      ...?attirbutes?.toMap(),
+      ...?attributes?.toMap(),
       'id': htmlId,
       'data-tutisella-id': path,
     };
     final explicitStyle = attributeValues.remove('style');
     final effectiveDecoration =
         decoration ??
-        (attirbutes?.raw.containsKey('style') == true
+        (attributes?.raw.containsKey('style') == true
             ? null
-            : attirbutes?.style?.decoration);
+            : attributes?.style?.decoration);
     final styles = effectiveDecoration?.toMap(tag: tag) ?? <String, String>{};
     final value = text;
     if (value != null && RegExp(r'[\r\n\t]| {2,}|^ | $').hasMatch(value)) {
@@ -140,7 +140,7 @@ class Block {
     final styleParts = <String>[
       if (explicitStyle is String &&
           explicitStyle.isNotEmpty &&
-          (decoration != null || attirbutes?.raw.containsKey('style') == true))
+          (decoration != null || attributes?.raw.containsKey('style') == true))
         explicitStyle,
       if (style.isNotEmpty) style,
     ];
@@ -149,7 +149,7 @@ class Block {
           .map((value) => value.trim().endsWith(';') ? value : '$value;')
           .join(' ');
     }
-    final attrs = Attirbutes.render(attributeValues);
+    final attrs = Attributes.render(attributeValues);
     final opening = '<$tag${attrs.isEmpty ? '' : ' $attrs'}>';
     if (const {
       'area',
@@ -187,7 +187,7 @@ class Block {
   Block copyWith({
     String? tag,
     String? id,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
     String? text,
     List<Block>? contents,
     String? className,
@@ -203,7 +203,7 @@ class Block {
     return Block(
       tag: tag ?? this.tag,
       id: id ?? _id,
-      attirbutes: attirbutes ?? this.attirbutes,
+      attributes: attributes ?? this.attributes,
       text: text ?? this.text,
       contents: contents ?? this.contents,
       className: className ?? this.className,
@@ -221,7 +221,7 @@ class Block {
   static Block markdown(
     String text, {
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
   }) {
     final document = md.Document(
       extensionSet: md.ExtensionSet.gitHubFlavored,
@@ -231,7 +231,7 @@ class Block {
     return Block(
       tag: "div",
       decoration: decoration,
-      attirbutes: attirbutes,
+      attributes: attributes,
       contents: nodes.map(_markdownBlock).toList(),
     );
   }
@@ -300,7 +300,7 @@ class Block {
     final language = node.attributes["class"];
     return Block(
       tag: tag,
-      attirbutes: Attirbutes(raw: attributes),
+      attributes: Attributes(raw: attributes),
       decoration:
           tag == "code" && language != null && language.startsWith("language-")
           ? Decoration(highlightLanguage: language.substring(9))
@@ -334,7 +334,7 @@ class Block {
       "contents": contents?.map((e) => e.toMap()).toList(),
       "className": className,
       "decoration": decoration?.toMap(),
-      "attirbutes": attirbutes?.toMap(),
+      "attributes": attributes?.toMap(),
       "title": title,
       "role": role,
       "tabindex": tabindex,

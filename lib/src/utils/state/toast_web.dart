@@ -168,7 +168,7 @@ String? showToast({
         Block(
           tag: "button",
           text: "×",
-          attirbutes: Attirbutes(
+          attributes: Attributes(
             raw: {"type": "button", "aria-label": "Close notification"},
           ),
           decoration: Decoration(

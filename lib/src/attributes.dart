@@ -74,7 +74,7 @@ part 'attributes/aria_value_now.dart';
 part 'attributes/aria_value_text.dart';
 part 'attributes/as.dart';
 part 'attributes/async.dart';
-part 'attributes/attirbutes.dart';
+part 'attributes/attributes.dart';
 part 'attributes/auto_capitalize.dart';
 part 'attributes/auto_complete.dart';
 part 'attributes/auto_correct.dart';

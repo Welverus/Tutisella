@@ -12,7 +12,7 @@ class Navigation {
     String? download,
     List<Block>? contents,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
     EventCallback? onClick,
     bool native = false,
   }) => buildBlock(
@@ -21,14 +21,14 @@ class Navigation {
     text: text ?? (contents == null ? href : null),
     contents: contents,
     decoration: decoration,
-    attirbutes: attirbutes,
+    attributes: attributes,
     onClick: onClick,
-    attributes: {
+    raw: {
       "href": href,
       "data-tutisella-navigate":
           !native &&
               onClick == null &&
-              !(attirbutes?.events.containsKey("click") ?? false)
+              !(attributes?.events.containsKey("click") ?? false)
           ? "1"
           : null,
       "target": target,
@@ -41,14 +41,14 @@ class Navigation {
     String? id,
     String? label,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
   }) => buildBlock(
     "nav",
     id: id,
     contents: contents,
     decoration: decoration,
-    attirbutes: attirbutes,
-    attributes: {"aria-label": label},
+    attributes: attributes,
+    raw: {"aria-label": label},
   );
   static Block download(
     String href, {
@@ -56,13 +56,13 @@ class Navigation {
     String? fileName,
     String? id,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
   }) => link(
     href,
     id: id,
     text: text,
     download: fileName ?? "",
     decoration: decoration,
-    attirbutes: attirbutes,
+    attributes: attributes,
   );
 }

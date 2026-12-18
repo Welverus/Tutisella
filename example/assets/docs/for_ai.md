@@ -210,7 +210,7 @@ HTML nitelikleri `Attributes` sınıfıyla tanımlanabilir.
 ```dart
 Block.p(
   'Üzerime gel!',
-  attirbutes: Attributes(
+  attributes: Attributes(
     onMouseEnter: HtmlOnMouseEnter((details) {
       print('Fare üzerinde.');
     }),
@@ -221,7 +221,7 @@ Block.p(
 )
 ```
 
-**Dikkat:** Mevcut API'deki parametre adı `attirbutes` şeklindedir. `Attributes` ve `Attirbutes` aynı sınıfı ifade eder.
+**Dikkat:** Mevcut API'deki parametre adı `attributes` şeklindedir. `Attributes` ve `Attributes` aynı sınıfı ifade eder.
 
 Destekleyen bileşenlerde olayları doğrudan verebilirsin.
 
@@ -664,7 +664,7 @@ Bilinçli olarak ortak kullanılacak ek dosyalar `sharedFiles` ile belirtilebili
 8. Kullanıcıya özel sunucu verilerini global değişkenlerde saklama.
 9. `builder` tekrar çalışabileceğinden içerisinde sürekli HTTP isteği veya zamanlayıcı başlatma.
 10. `contents` ve `content` parametrelerini bileşenin gerçek imzasına göre kullan.
-11. `attirbutes` parametresinin yazımına dikkat et.
+11. `attributes` parametresinin yazımına dikkat et.
 12. Framework tarafından üretilen `main.js` ve HTML çıktılarını elle düzenleme.
 13. `/_tutisella/` adreslerini framework'e bırak.
 14. Bilmediğin bir API'yi uydurma. İlgili Dart sınıfını ve fonksiyon imzasını incele.

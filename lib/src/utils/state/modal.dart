@@ -19,7 +19,7 @@ Block modalButton(
 }) {
   return Block(
     tag: "button",
-    attirbutes: Attirbutes(raw: {"type": "button"}),
+    attributes: Attributes(raw: {"type": "button"}),
     decoration: Decoration(
       raw: {
         "display": "flex",

@@ -13,7 +13,7 @@ class Button {
     bool? disabled,
     List<Block>? contents,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
     EventCallback? onClick,
   }) => buildBlock(
     "button",
@@ -21,9 +21,9 @@ class Button {
     text: text,
     contents: contents,
     decoration: decoration,
-    attirbutes: attirbutes,
+    attributes: attributes,
     onClick: onClick,
-    attributes: {
+    raw: {
       "type": type,
       "name": name,
       "value": value,
@@ -36,14 +36,14 @@ class Button {
     String? id,
     bool? disabled,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
     EventCallback? onClick,
   }) => create(
     text: text,
     id: id,
     disabled: disabled,
     decoration: decoration,
-    attirbutes: attirbutes,
+    attributes: attributes,
     onClick: onClick,
   );
   static Block submit(
@@ -53,7 +53,7 @@ class Button {
     String? value,
     bool? disabled,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
     EventCallback? onClick,
   }) => create(
     type: "submit",
@@ -63,7 +63,7 @@ class Button {
     value: value,
     disabled: disabled,
     decoration: decoration,
-    attirbutes: attirbutes,
+    attributes: attributes,
     onClick: onClick,
   );
   static Block reset(
@@ -71,7 +71,7 @@ class Button {
     String? id,
     bool? disabled,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
     EventCallback? onClick,
   }) => create(
     type: "reset",
@@ -79,7 +79,7 @@ class Button {
     id: id,
     disabled: disabled,
     decoration: decoration,
-    attirbutes: attirbutes,
+    attributes: attributes,
     onClick: onClick,
   );
 }

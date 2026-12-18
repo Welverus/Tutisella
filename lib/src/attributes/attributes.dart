@@ -1,6 +1,6 @@
 part of '../attributes.dart';
 
-class Attirbutes {
+class Attributes {
   final Map<String, Object?> raw;
   final Map<String, HtmlDataValue> dataAttributes;
   final Map<String, HtmlAriaValue> ariaAttributes;
@@ -360,7 +360,7 @@ class Attirbutes {
   final HtmlWritingSuggestions? writingSuggestions;
   final HtmlXmlns? xmlns;
 
-  const Attirbutes({
+  const Attributes({
     this.raw = const {},
     this.dataAttributes = const {},
     this.ariaAttributes = const {},
@@ -1137,7 +1137,7 @@ class Attirbutes {
 
   String toJson() => jsonEncode(toMap());
 
-  Attirbutes copyWith({
+  Attributes copyWith({
     Map<String, Object?>? raw,
     Map<String, HtmlDataValue>? dataAttributes,
     Map<String, HtmlAriaValue>? ariaAttributes,
@@ -1496,7 +1496,7 @@ class Attirbutes {
     HtmlWrap? wrap,
     HtmlWritingSuggestions? writingSuggestions,
     HtmlXmlns? xmlns,
-  }) => Attirbutes(
+  }) => Attributes(
     raw: raw ?? this.raw,
     dataAttributes: dataAttributes ?? this.dataAttributes,
     ariaAttributes: ariaAttributes ?? this.ariaAttributes,
@@ -1864,5 +1864,3 @@ class Attirbutes {
     xmlns: xmlns ?? this.xmlns,
   );
 }
-
-typedef Attributes = Attirbutes;

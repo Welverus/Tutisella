@@ -11,7 +11,7 @@ Block _menuButton(String name, String path) {
       fontWeight: .bolder,
       cursor: Cursor.pointer,
     ),
-    attirbutes: Attirbutes(
+    attributes: Attributes(
       onClick: HtmlOnClick((_) {
         Navigator.goPage(path);
       }),

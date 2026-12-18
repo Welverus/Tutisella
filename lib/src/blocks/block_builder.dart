@@ -8,18 +8,18 @@ Block buildBlock(
   String? text,
   List<Block>? contents,
   Decoration? decoration,
-  Attirbutes? attirbutes,
-  Map<String, Object?> attributes = const {},
+  Attributes? attributes,
+  Map<String, Object?> raw = const {},
   EventCallback? onClick,
   EventCallback? onInput,
   EventCallback? onChange,
   EventCallback? onSubmit,
   EventCallback? onReset,
 }) {
-  final values = Map<String, Object?>.of(attributes)
+  final values = Map<String, Object?>.of(raw)
     ..removeWhere((key, value) => value == null);
-  final attrs = (attirbutes ?? Attirbutes()).copyWith(
-    raw: {...?attirbutes?.raw, ...values},
+  final attrs = (attributes ?? Attributes()).copyWith(
+    raw: {...?attributes?.raw, ...values},
     onClick: onClick == null ? null : HtmlOnClick(onClick),
     onInput: onInput == null ? null : HtmlOnInput(onInput),
     onChange: onChange == null ? null : HtmlOnChange(onChange),
@@ -32,6 +32,6 @@ Block buildBlock(
     text: text,
     contents: contents,
     decoration: decoration,
-    attirbutes: attrs,
+    attributes: attrs,
   );
 }

@@ -16,7 +16,7 @@ final class Component {
   Block _toBlock() {
     return buildBlock(
       tag,
-      attributes: attributes,
+      raw: attributes,
       contents: children.map((e) => e._toBlock()).toList(),
     );
   }

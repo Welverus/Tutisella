@@ -10,26 +10,26 @@ class ListView {
     String? type,
     bool? reversed,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
   }) => buildBlock(
     "ol",
     id: id,
     contents: contents,
     decoration: decoration,
-    attirbutes: attirbutes,
-    attributes: {"start": start, "type": type, "reversed": reversed},
+    attributes: attributes,
+    raw: {"start": start, "type": type, "reversed": reversed},
   );
   static Block unordered({
     required List<Block> contents,
     String? id,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
   }) => buildBlock(
     "ul",
     id: id,
     contents: contents,
     decoration: decoration,
-    attirbutes: attirbutes,
+    attributes: attributes,
   );
   static Block item({
     String? text,
@@ -37,7 +37,7 @@ class ListView {
     String? id,
     int? value,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
     EventCallback? onClick,
   }) => buildBlock(
     "li",
@@ -45,46 +45,46 @@ class ListView {
     text: text,
     contents: contents,
     decoration: decoration,
-    attirbutes: attirbutes,
+    attributes: attributes,
     onClick: onClick,
-    attributes: {"value": value},
+    raw: {"value": value},
   );
   static Block description({
     required List<Block> contents,
     String? id,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
   }) => buildBlock(
     "dl",
     id: id,
     contents: contents,
     decoration: decoration,
-    attirbutes: attirbutes,
+    attributes: attributes,
   );
   static Block term(
     String text, {
     String? id,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
   }) => buildBlock(
     "dt",
     id: id,
     text: text,
     decoration: decoration,
-    attirbutes: attirbutes,
+    attributes: attributes,
   );
   static Block definition(
     String text, {
     String? id,
     List<Block>? contents,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
   }) => buildBlock(
     "dd",
     id: id,
     text: text,
     contents: contents,
     decoration: decoration,
-    attirbutes: attirbutes,
+    attributes: attributes,
   );
 }

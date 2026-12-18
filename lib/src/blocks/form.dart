@@ -14,7 +14,7 @@ class Form {
     String? autocomplete,
     bool? noValidate,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
     EventCallback? onSubmit,
     EventCallback? onReset,
   }) => buildBlock(
@@ -22,10 +22,10 @@ class Form {
     id: id,
     contents: contents,
     decoration: decoration,
-    attirbutes: attirbutes,
+    attributes: attributes,
     onSubmit: onSubmit,
     onReset: onReset,
-    attributes: {
+    raw: {
       "name": name,
       "action": action,
       "method": method,
@@ -41,26 +41,26 @@ class Form {
     String? name,
     bool? disabled,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
   }) => buildBlock(
     "fieldset",
     id: id,
     contents: contents,
     decoration: decoration,
-    attirbutes: attirbutes,
-    attributes: {"name": name, "disabled": disabled},
+    attributes: attributes,
+    raw: {"name": name, "disabled": disabled},
   );
   static Block legend(
     String text, {
     String? id,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
   }) => buildBlock(
     "legend",
     id: id,
     text: text,
     decoration: decoration,
-    attirbutes: attirbutes,
+    attributes: attributes,
   );
   static Block label(
     String text, {
@@ -68,15 +68,15 @@ class Form {
     String? forId,
     List<Block>? contents,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
   }) => buildBlock(
     "label",
     id: id,
     text: text,
     contents: contents,
     decoration: decoration,
-    attirbutes: attirbutes,
-    attributes: {"for": forId},
+    attributes: attributes,
+    raw: {"for": forId},
   );
   static Block output({
     String? id,
@@ -84,13 +84,13 @@ class Form {
     String? value,
     String? forId,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
   }) => buildBlock(
     "output",
     id: id,
     text: value,
     decoration: decoration,
-    attirbutes: attirbutes,
-    attributes: {"name": name, "for": forId},
+    attributes: attributes,
+    raw: {"name": name, "for": forId},
   );
 }

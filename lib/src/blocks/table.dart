@@ -10,12 +10,12 @@ class Table {
     String? caption,
     String? id,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
   }) => buildBlock(
     "table",
     id: id,
     decoration: decoration,
-    attirbutes: attirbutes,
+    attributes: attributes,
     contents: [
       if (caption != null) buildBlock("caption", text: caption),
       if (headers != null) head(contents: headers),
@@ -27,50 +27,50 @@ class Table {
     required List<Block> contents,
     String? id,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
   }) => buildBlock(
     "thead",
     id: id,
     contents: contents,
     decoration: decoration,
-    attirbutes: attirbutes,
+    attributes: attributes,
   );
   static Block body({
     required List<Block> contents,
     String? id,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
   }) => buildBlock(
     "tbody",
     id: id,
     contents: contents,
     decoration: decoration,
-    attirbutes: attirbutes,
+    attributes: attributes,
   );
   static Block foot({
     required List<Block> contents,
     String? id,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
   }) => buildBlock(
     "tfoot",
     id: id,
     contents: contents,
     decoration: decoration,
-    attirbutes: attirbutes,
+    attributes: attributes,
   );
   static Block row({
     required List<Block> contents,
     String? id,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
     EventCallback? onClick,
   }) => buildBlock(
     "tr",
     id: id,
     contents: contents,
     decoration: decoration,
-    attirbutes: attirbutes,
+    attributes: attributes,
     onClick: onClick,
   );
   static Block cell({
@@ -80,7 +80,7 @@ class Table {
     int? colSpan,
     int? rowSpan,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
     EventCallback? onClick,
   }) => buildBlock(
     "td",
@@ -88,9 +88,9 @@ class Table {
     text: text,
     contents: contents,
     decoration: decoration,
-    attirbutes: attirbutes,
+    attributes: attributes,
     onClick: onClick,
-    attributes: {"colspan": colSpan, "rowspan": rowSpan},
+    raw: {"colspan": colSpan, "rowspan": rowSpan},
   );
   static Block header({
     String? text,
@@ -100,14 +100,14 @@ class Table {
     int? colSpan,
     int? rowSpan,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
   }) => buildBlock(
     "th",
     id: id,
     text: text,
     contents: contents,
     decoration: decoration,
-    attirbutes: attirbutes,
-    attributes: {"scope": scope, "colspan": colSpan, "rowspan": rowSpan},
+    attributes: attributes,
+    raw: {"scope": scope, "colspan": colSpan, "rowspan": rowSpan},
   );
 }

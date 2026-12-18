@@ -11,16 +11,16 @@ class Media {
     Color? color,
     String? label,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
     EventCallback? onClick,
   }) {
     final base = decoration ?? const Decoration();
     return buildBlock(
       "svg",
       id: id,
-      attirbutes: attirbutes,
+      attributes: attributes,
       onClick: onClick,
-      attributes: {
+      raw: {
         "xmlns": "http://www.w3.org/2000/svg",
         "viewBox": "0 0 256 256",
         "width": "$size",
@@ -50,15 +50,15 @@ class Media {
     int? height,
     bool? lazy,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
     EventCallback? onClick,
   }) => buildBlock(
     "img",
     id: id,
     decoration: decoration,
-    attirbutes: attirbutes,
+    attributes: attributes,
     onClick: onClick,
-    attributes: {
+    raw: {
       "src": src,
       "alt": alt,
       "width": width,
@@ -80,14 +80,14 @@ class Media {
     String? preload,
     List<Block>? contents,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
   }) => buildBlock(
     "video",
     id: id,
     contents: contents,
     decoration: decoration,
-    attirbutes: attirbutes,
-    attributes: {
+    attributes: attributes,
+    raw: {
       "src": src,
       "poster": poster,
       "width": width,
@@ -110,14 +110,14 @@ class Media {
     String? preload,
     List<Block>? contents,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
   }) => buildBlock(
     "audio",
     id: id,
     contents: contents,
     decoration: decoration,
-    attirbutes: attirbutes,
-    attributes: {
+    attributes: attributes,
+    raw: {
       "src": src,
       "controls": controls,
       "autoplay": autoplay,
@@ -132,11 +132,11 @@ class Media {
     String? media,
     String? srcset,
     String? sizes,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
   }) => buildBlock(
     "source",
-    attirbutes: attirbutes,
-    attributes: {
+    attributes: attributes,
+    raw: {
       "src": src,
       "type": type,
       "media": media,
@@ -150,11 +150,11 @@ class Media {
     String? lang,
     String? label,
     bool? isDefault,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
   }) => buildBlock(
     "track",
-    attirbutes: attirbutes,
-    attributes: {
+    attributes: attributes,
+    raw: {
       "src": src,
       "kind": kind,
       "srclang": lang,
@@ -166,13 +166,13 @@ class Media {
     required List<Block> contents,
     String? id,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
   }) => buildBlock(
     "picture",
     id: id,
     contents: contents,
     decoration: decoration,
-    attirbutes: attirbutes,
+    attributes: attributes,
   );
   static Block iframe(
     String src, {
@@ -185,13 +185,13 @@ class Media {
     int? width,
     int? height,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
   }) => buildBlock(
     "iframe",
     id: id,
     decoration: decoration,
-    attirbutes: attirbutes,
-    attributes: {
+    attributes: attributes,
+    raw: {
       "src": src,
       "title": title,
       "sandbox": sandbox,
@@ -207,13 +207,13 @@ class Media {
     int? width,
     int? height,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
   }) => buildBlock(
     "canvas",
     id: id,
     decoration: decoration,
-    attirbutes: attirbutes,
-    attributes: {"width": width, "height": height},
+    attributes: attributes,
+    raw: {"width": width, "height": height},
   );
   static Block svg({
     required List<Block> contents,
@@ -223,14 +223,14 @@ class Media {
     int? height,
     String? fill,
     Decoration? decoration,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
   }) => buildBlock(
     "svg",
     id: id,
     contents: contents,
     decoration: decoration,
-    attirbutes: attirbutes,
-    attributes: {
+    attributes: attributes,
+    raw: {
       "xmlns": "http://www.w3.org/2000/svg",
       "viewBox": viewBox,
       "width": width,
@@ -243,11 +243,11 @@ class Media {
     String? fill,
     String? stroke,
     num? strokeWidth,
-    Attirbutes? attirbutes,
+    Attributes? attributes,
   }) => buildBlock(
     "path",
-    attirbutes: attirbutes,
-    attributes: {
+    attributes: attributes,
+    raw: {
       "d": data,
       "fill": fill,
       "stroke": stroke,

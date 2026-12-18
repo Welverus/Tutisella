@@ -7,7 +7,7 @@ class State {
   State(this.id);
   void setText(String text) {}
   void setDecoration(Decoration decoration) {}
-  void setAttributes(Attirbutes attributes) {}
+  void setAttributes(Attributes attributes) {}
   void setContents(List<Block> contents) {}
   void setBlock(Block block) {}
   void setValue(String value) {}

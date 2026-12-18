@@ -27,7 +27,7 @@ class AnimatedBlocks {
             "transition": motion.transition(properties),
         },
       ),
-      attributes: {"data-tutisella-motion": "1", ...attributes},
+      raw: {"data-tutisella-motion": "1", ...attributes},
     );
   }
 

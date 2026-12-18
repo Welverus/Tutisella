@@ -19,7 +19,7 @@ Block _item(
           : Colors.white,
       cursor: .pointer,
     ),
-    attirbutes: Attributes(
+    attributes: Attributes(
       onMouseEnter: HtmlOnMouseEnter((details) {
         hoveredPath = path;
         setState();

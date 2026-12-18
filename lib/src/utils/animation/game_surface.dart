@@ -23,7 +23,7 @@ class GameBlock {
           ...base.raw,
         },
       ),
-      attributes: {
+      raw: {
         "width": width,
         "height": height,
         "tabindex": 0,

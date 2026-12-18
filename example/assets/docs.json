@@ -12,8 +12,16 @@
         "title": "Hızlı Başlangıç",
         "description": "Tutisella!'nın hızlı başlangıç klavuzuna hoş geldin. Burada pek çok şeyi hızla kavrayacaksın. Daha sonra ilerleyen etaplara geçebilirsin.",
         "category": "Temel Kavramlar",
-        "nextTitle": "page-and-blocks",
+        "nextTitle": "init-func",
         "file": "/assets/docs/quick_started.md"
+    },
+    {
+        "id": "init-func",
+        "title": "Başlangıç Fonksiyonu",
+        "description": "Tutisella!'nın init() yapısını anlayalım.",
+        "category": "Temel Kavramlar",
+        "nextTitle": "page-and-blocks",
+        "file": "/assets/docs/init_func.md"
     },
     {
         "id": "page-and-blocks",
@@ -28,8 +36,24 @@
         "title": "Sayfa Yapısı",
         "description": "Tutisella!'nın sayfa yapısını, sayfa parametrelerini ve sayfaların çalışma prensiplerini bu dosyada öğreneceksin.",
         "category": "Temel Kavramlar",
-        "nextTitle": "handle",
+        "nextTitle": "block-builder",
         "file": "/assets/docs/page_builder.md"
+    },
+    {
+        "id": "block-builder",
+        "title": "Block Yapısı ve Blocklar",
+        "description": "Burada tüm blokları ve onların altında çalışan mekaniği öğreneceğiz.",
+        "category": "Temel Kavramlar",
+        "nextTitle": "handle",
+        "file": "/assets/docs/block_builder.md"
+    },
+    {
+        "id": "attributes",
+        "title": "Attributes ve Olaylar",
+        "description": "Bir Block'a tıklanabilirlik verebilir, niteliklerini test edebilir veya fare ile üzerine gelindiğini anlayabilirsin. Hadi anlayalım!",
+        "category": "Temel Kavramlar",
+        "nextTitle": "handle",
+        "file": "/assets/docs/attributes.md"
     },
     {
         "id": "handle",
@@ -38,5 +62,37 @@
         "category": "Temel Kavramlar",
         "nextTitle": "navigator",
         "file": "/assets/docs/handle.md"
+    },
+    {
+        "id": "navigator",
+        "title": "Navigator ile Gezinme!",
+        "description": "Navigator sınıfı sayesinde önceki sayfa / sonraki sayfa olaylarından fazlasını yapabilirsin!",
+        "category": "Temel Kavramlar",
+        "nextTitle": "server-and-client",
+        "file": "/assets/docs/navigator.md"
+    },
+    {
+        "id": "server-and-client",
+        "title": "Sunucu ve İstemci İletişimi",
+        "description": "Burada sunucunun istemci kodunu nasıl derlediğini, sunucu ve istemci kodlarının kesinlikle ayrılması gerektiğine, özel bilgilerin gizlenmesine ve nicelerine değineceğiz!",
+        "category": "Çalışma Prensipleri",
+        "nextTitle": "game",
+        "file": "/assets/docs/server_and_client.md"
+    },
+    {
+        "id": "game",
+        "title": "Oyun Kodlama",
+        "description": "Tutisella! ile bir web oyunu yapmak için gerekli her şey!",
+        "category": "Özel Özellikler",
+        "nextTitle": "animation",
+        "file": "/assets/docs/game.md"
+    },
+    {
+        "id": "animation",
+        "title": "Animasyon Sınıfı",
+        "description": "Pek çok farklı animasyon özelliğimiz ve içeriğimiz var. Hadi inceleyelim!",
+        "category": "Özel Özellikler",
+        "nextTitle": "navigator",
+        "file": "/assets/docs/animation.md"
     }
 ]
