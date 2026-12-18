@@ -141,16 +141,61 @@ class Page {
          'scrollsnapchanging': ?onScrollSnapChanging,
          ...documentEvents,
        };
+  bool get isDynamic {
+    return path.split("/").any((e) => e.startsWith(":"));
+  }
+
+  Map<String, String>? matchPath(String actualPath) {
+    final parts = path.split("/");
+    final actualParts = actualPath.split("/");
+    if (parts.length != actualParts.length) return null;
+    final params = <String, String>{};
+    for (int i = 0; i < parts.length; i++) {
+      final part = parts[i];
+      final value = actualParts[i];
+      if (part.startsWith(":")) {
+        final name = part.substring(1);
+        if (name.isEmpty || value.isEmpty || params.containsKey(name)) {
+          return null;
+        }
+        try {
+          params[name] = Uri.decodeComponent(value);
+        } catch (_) {
+          return null;
+        }
+      } else if (part != value) {
+        return null;
+      }
+    }
+    return params;
+  }
+
+  static Page? find(List<Page> pages, String path) {
+    for (final page in pages) {
+      if (!page.isDynamic && page.path == path) {
+        return page;
+      }
+    }
+    if (path == "/" || path == "/404") return null;
+    for (final page in pages) {
+      if (page.isDynamic && page.matchPath(path) != null) {
+        return page;
+      }
+    }
+    return null;
+  }
+
   static const PageInfo info = PageInfo();
   List<Block> buildContents(
     Map<String, dynamic> data, {
     Seo? effectiveSeo,
     bool staticExport = false,
     bool isDebugMode = false,
+    String? actualPath,
   }) {
     return pageInfoPlatform.withPageInfo(
       () => builder?.call(data) ?? <Block>[],
-      path: path,
+      path: actualPath ?? path,
       seo: effectiveSeo ?? seo ?? const Seo(),
       isStatic: staticExport,
       isDebugMode: isDebugMode,

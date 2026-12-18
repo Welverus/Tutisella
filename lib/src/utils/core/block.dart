@@ -1,5 +1,8 @@
 import 'dart:convert';
 
+import 'package:tutisella/src/utils/core/highlight_text.dart';
+import 'package:markdown/markdown.dart' as md;
+
 import '../helpers/print.dart' as log;
 
 import '../../attributes.dart';
@@ -83,6 +86,10 @@ class Block {
             ? null
             : attirbutes?.style?.decoration);
     final styles = effectiveDecoration?.toMap(tag: tag) ?? <String, String>{};
+    final value = text;
+    if (value != null && RegExp(r'[\r\n\t]| {2,}|^ | $').hasMatch(value)) {
+      styles.putIfAbsent("white-space", () => "pre-wrap");
+    }
     final image = effectiveDecoration?.backgroundImage;
     final raw = effectiveDecoration?.raw ?? const <String, String>{};
     String backgroundRule = '';
@@ -169,11 +176,12 @@ class Block {
       }
       return '$backgroundRule$opening';
     }
-    return '$backgroundRule$opening${_escape(textData)}$content</$tag>';
-  }
-
-  String _escape(String value) {
-    return const HtmlEscape().convert(value);
+    final renderedText = HighlightText.render(
+      textData,
+      effectiveDecoration?.highlightLanguage,
+      tag: tag,
+    );
+    return '$backgroundRule$opening$renderedText$content</$tag>';
   }
 
   Block copyWith({
@@ -208,6 +216,114 @@ class Block {
       dataName: dataName ?? this.dataName,
       onClick: onClick ?? this.onClick,
     );
+  }
+
+  static Block markdown(
+    String text, {
+    Decoration? decoration,
+    Attirbutes? attirbutes,
+  }) {
+    final document = md.Document(
+      extensionSet: md.ExtensionSet.gitHubFlavored,
+      encodeHtml: false,
+    );
+    final nodes = document.parseLines(const LineSplitter().convert(text));
+    return Block(
+      tag: "div",
+      decoration: decoration,
+      attirbutes: attirbutes,
+      contents: nodes.map(_markdownBlock).toList(),
+    );
+  }
+
+  static Block _markdownBlock(md.Node node) {
+    if (node is md.Text) {
+      return Block(tag: "span", text: node.text);
+    }
+    if (node is! md.Element) {
+      return Block(tag: "span", text: node.textContent);
+    }
+    final tag = node.tag;
+    final children = node.children ?? <md.Node>[];
+    final attributes = <String, Object?>{};
+    if (!const {
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "p",
+      "strong",
+      "em",
+      "b",
+      "i",
+      "s",
+      "del",
+      "span",
+      "blockquote",
+      "ul",
+      "ol",
+      "li",
+      "pre",
+      "code",
+      "a",
+      "img",
+      "br",
+      "hr",
+      "table",
+      "thead",
+      "tbody",
+      "tr",
+      "th",
+      "td",
+    }.contains(tag)) {
+      return Block(tag: "span", text: node.textContent);
+    }
+    if (tag == "a") {
+      attributes["href"] = _markdownUrl(node.attributes["href"]);
+    }
+    if (tag == "img") {
+      final src = _markdownUrl(node.attributes["src"]);
+      if (src == null) {
+        return Block(tag: "span", text: node.attributes["alt"] ?? "");
+      }
+      attributes["src"] = src;
+      attributes["alt"] = node.attributes["alt"] ?? "";
+    }
+    if (tag == "ol") {
+      attributes["start"] = int.tryParse(node.attributes["start"] ?? "");
+    }
+    if (node.attributes.containsKey("title")) {
+      attributes["title"] = node.attributes["title"];
+    }
+    final language = node.attributes["class"];
+    return Block(
+      tag: tag,
+      attirbutes: Attirbutes(raw: attributes),
+      decoration:
+          tag == "code" && language != null && language.startsWith("language-")
+          ? Decoration(highlightLanguage: language.substring(9))
+          : null,
+      text: children.length == 1 && children.first is md.Text
+          ? children.first.textContent
+          : null,
+      contents: children.length == 1 && children.first is md.Text
+          ? null
+          : children.map(_markdownBlock).toList(),
+    );
+  }
+
+  static String? _markdownUrl(String? value) {
+    if (value == null || value.isEmpty) return null;
+    if (RegExp(r'[\x00-\x20\x7F\\]').hasMatch(value)) return null;
+    final uri = Uri.tryParse(value);
+    if (uri == null) return null;
+    if (!uri.hasScheme && !uri.hasAuthority) return value;
+    if (uri.scheme == "http" || uri.scheme == "https") {
+      if (uri.host.isNotEmpty) return value;
+    }
+    return null;
   }
 
   Map<String, dynamic> toMap() {

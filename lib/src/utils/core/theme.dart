@@ -176,7 +176,20 @@ class TutisellaTheme {
       if (entry.value == null) continue;
       css.write(_rule(":where(${entry.key})", entry.value!.toMap()));
     }
+    css.write(ScrollBar.rules());
+    for (final entry in decorations.entries) {
+      final decoration = entry.value;
+      if (decoration == null) continue;
+      final selector = ":where(${entry.key})";
+      if (decoration.scrollBar != null) {
+        css.write(ScrollBar.rules(selector));
+      }
+      css.write(_rule(selector, decoration.toMap()));
+    }
     for (final entry in cssRules.entries) {
+      if (entry.value.scrollBar != null) {
+        css.write(ScrollBar.rules(":is(${entry.key})"));
+      }
       css.write(_rule(entry.key, entry.value.toMap()));
     }
     return css.toString();
@@ -257,6 +270,9 @@ class TutisellaTheme {
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+:where(dialog:focus, dialog:focus-visible) {
+  outline: none;
 }
 :where(h1,h2,h3,h4,h5,h6) {
   margin: 0;

@@ -22,7 +22,11 @@ class DeploymentFiles {
       await File("build/robots.txt")
           .writeAsString(seo.robotsTxt(isDebugMode: isDebugMode));
       await File("build/sitemap.xml").writeAsString(
-        seo.sitemapXml(pages.map((page) => (page.path, page.seo))),
+        seo.sitemapXml(
+          pages
+              .where((page) => !page.isDynamic)
+              .map((page) => (page.path, page.seo)),
+        ),
       );
       await File("build/manifest.json")
           .writeAsString(_manifest(seo, manifestData));

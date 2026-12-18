@@ -20,12 +20,9 @@ Response renderPage(
 }) {
   try {
     final requestedPage =
-        pages.where((e) => e.path == path).firstOrNull ??
-        (path == "/" ? defaultHomePage : null);
+        Page.find(pages, path) ?? (path == "/" ? defaultHomePage : null);
     final page =
-        requestedPage ??
-        pages.where((e) => e.path == "/404").firstOrNull ??
-        defaultNotFoundPage;
+        requestedPage ?? Page.find(pages, "/404") ?? defaultNotFoundPage;
     final isNotFound = requestedPage == null || page.path == "/404";
     final pageSeo = seo.merge(page.seo);
     final noIndex = forceNoIndex || debugVersion != null || isNotFound;
@@ -33,7 +30,11 @@ Response renderPage(
     final escape = const HtmlEscape();
     final language = escape.convert(pageSeo.language ?? "tr");
     final robots = pageSeo.robotsValue(forceNoIndex: noIndex);
-    final json = jsonEncode(data);
+    final json = jsonEncode({
+      ...data,
+      if (page.isDynamic)
+        "routeParams": page.matchPath(path) ?? <String, String>{},
+    });
     final pageData = jsonDecode(json) as Map<String, dynamic>;
     final encodedData = base64Encode(utf8.encode(json));
     final blocks = page.buildContents(
@@ -41,6 +42,7 @@ Response renderPage(
       effectiveSeo: pageSeo,
       staticExport: staticExport,
       isDebugMode: debugVersion != null || (staticExport && forceNoIndex),
+      actualPath: isNotFound ? page.path : path,
     );
     final contents = StringBuffer();
     for (int i = 0; i < blocks.length; i++) {
@@ -101,6 +103,7 @@ Response renderPage(
     $seoHTML
     $imports
     ${(page.theme ?? TutisellaTheme()).toHTML()}
+    <style id="tutisella-page-scrollbar">${page.decoration?.scrollBar?.toRootCSS() ?? ""}</style>
     <style>
       @media (prefers-reduced-motion: reduce) {
         [data-tutisella-motion] {

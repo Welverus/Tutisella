@@ -2,12 +2,14 @@ part of '../decoration.dart';
 
 class Decoration {
   final Map<String, String> raw;
+  final ScrollBar? scrollBar;
   final AccentColor? accentColor;
   final AlignContent? alignContent;
   final AlignItems? alignItems;
   final AlignSelf? alignSelf;
   final AlignmentBaseline? alignmentBaseline;
   final All? all;
+  final String? highlightLanguage;
   final AnchorName? anchorName;
   final AnchorScope? anchorScope;
   final Animation? animation;
@@ -1116,6 +1118,8 @@ class Decoration {
     this.mozUserInput,
     this.mozOsxFontSmoothing,
     this.gradient,
+    this.scrollBar,
+    this.highlightLanguage,
   });
   Map<String, String> toMap({String? tag}) {
     final styles = <String, PageDecorationValue?>{
@@ -1678,6 +1682,7 @@ class Decoration {
     final values = <String, String>{
       for (final entry in styles.entries)
         if (entry.value != null) entry.key: entry.value!.toCss(),
+      ...?scrollBar?.toMap(),
       ...?gradient?.toStyles(tag: tag, filter: filter?.toCss()),
       ...raw,
     };
@@ -1689,6 +1694,8 @@ class Decoration {
 
   Decoration copyWith({
     Map<String, String>? raw,
+    ScrollBar? scrollBar,
+    String? highlightLanguage,
     AccentColor? accentColor,
     AlignContent? alignContent,
     AlignItems? alignItems,
@@ -2247,6 +2254,8 @@ class Decoration {
   }) {
     return Decoration(
       raw: raw ?? this.raw,
+      scrollBar: scrollBar ?? this.scrollBar,
+      highlightLanguage: highlightLanguage ?? this.highlightLanguage,
       accentColor: accentColor ?? this.accentColor,
       alignContent: alignContent ?? this.alignContent,
       alignItems: alignItems ?? this.alignItems,
@@ -2855,6 +2864,8 @@ class Decoration {
     mergedRaw.addAll(other.raw);
     return copyWith(
       raw: mergedRaw,
+      scrollBar: other.scrollBar,
+      highlightLanguage: other.highlightLanguage,
       accentColor: other.accentColor,
       alignContent: other.alignContent,
       alignItems: other.alignItems,

@@ -1,0 +1,42 @@
+[
+    {
+        "id": "for-ai",
+        "title": "AI için Tutisella!",
+        "description": "Eğer bir yapay zekaysan ve Tutisella! kullanarak bir web uygulaması geliştirmen istendiyse doğru yerdesin.",
+        "category": "ForAI",
+        "nextTitle": "quick-started",
+        "file": "/assets/docs/for_ai.md"
+    },
+    {
+        "id": "quick-started",
+        "title": "Hızlı Başlangıç",
+        "description": "Tutisella!'nın hızlı başlangıç klavuzuna hoş geldin. Burada pek çok şeyi hızla kavrayacaksın. Daha sonra ilerleyen etaplara geçebilirsin.",
+        "category": "Temel Kavramlar",
+        "nextTitle": "page-and-blocks",
+        "file": "/assets/docs/quick_started.md"
+    },
+    {
+        "id": "page-and-blocks",
+        "title": "Tutisella!'da Her Şey",
+        "description": "Tutisella!'da sayfalar Page, sayfalarda görünen her şey Block'dur. Şimdi bunu ve sebebini anlayalım",
+        "category": "Temel Kavramlar",
+        "nextTitle": "page-builder",
+        "file": "/assets/docs/page_and_blocks.md"
+    },
+    {
+        "id": "page-builder",
+        "title": "Sayfa Yapısı",
+        "description": "Tutisella!'nın sayfa yapısını, sayfa parametrelerini ve sayfaların çalışma prensiplerini bu dosyada öğreneceksin.",
+        "category": "Temel Kavramlar",
+        "nextTitle": "handle",
+        "file": "/assets/docs/page_builder.md"
+    },
+    {
+        "id": "handle",
+        "title": "Handle ile Yakalama",
+        "description": "Tutisella!, teknik olarak bir sunucu servisi. Bu yüzden gelen her türlü isteği işleyip, gerekirse sayfa dönebilirsin. Hadi anlayalım!",
+        "category": "Temel Kavramlar",
+        "nextTitle": "navigator",
+        "file": "/assets/docs/handle.md"
+    }
+]

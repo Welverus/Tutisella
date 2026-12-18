@@ -3,6 +3,7 @@ library;
 import 'dart:math' as math;
 
 import 'utils/helpers/print.dart' as log;
+part 'decoration/scroll_bar.dart';
 part 'decoration/gradient.dart';
 part 'decoration/accent_color.dart';
 part 'decoration/align_content.dart';

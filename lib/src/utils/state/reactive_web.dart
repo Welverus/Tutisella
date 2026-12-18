@@ -140,6 +140,13 @@ Page? _renderCurrentPage({bool initial = false}) {
   if (body == null) return null;
   return pageInfo.trackPageInfo(() {
     final page = _currentPage();
+    final scrollbarCSS = page?.decoration?.scrollBar?.toRootCSS() ?? "";
+    final scrollbarStyle = web.document.getElementById(
+      "tutisella-page-scrollbar",
+    );
+    if (scrollbarStyle != null && scrollbarStyle.textContent != scrollbarCSS) {
+      scrollbarStyle.textContent = scrollbarCSS;
+    }
     final contents = _prepareState(page);
     final style = page?.decoration?.toStyle() ?? "";
     final html = StringBuffer();

@@ -8,7 +8,17 @@ class Navigator {
     return _navigationCache.length;
   }
 
-  static Future<bool> goPage(String path) {
+  static Future<bool> goPage(String path) async {
+    if (!_isCurrentNavigationScope || !_navigationInitialized) return false;
+    final uri = Uri.tryParse(path);
+    if (uri != null &&
+        (uri.scheme == "http" || uri.scheme == "https") &&
+        uri.host.isNotEmpty &&
+        uri.userInfo.isEmpty &&
+        uri.origin != web.window.location.origin) {
+      web.window.location.assign(uri.toString());
+      return true;
+    }
     return _navigate(path, _NavigationMode.push);
   }
 
@@ -136,13 +146,15 @@ String _navigationKey(Uri uri) {
 
 Page? _navigationPage(Uri uri) {
   final pages = _pages?.call() ?? <Page>[];
+  if (!_navigationStatic) {
+    return Page.find(pages, uri.path);
+  }
   for (final page in pages) {
-    if (page.path == uri.path &&
-        (!_navigationStatic || page.exportStatic == true)) {
+    if (page.path == uri.path && page.exportStatic == true) {
       return page;
     }
   }
-  if (_navigationStatic && uri.path != "/") {
+  if (uri.path != "/") {
     final path = uri.path.endsWith("/")
         ? uri.path.substring(0, uri.path.length - 1)
         : "${uri.path}/";

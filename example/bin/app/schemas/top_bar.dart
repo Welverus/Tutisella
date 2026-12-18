@@ -1,0 +1,141 @@
+import 'package:tutisella/tutisella.dart';
+
+String? hoveredPath;
+Block _item(
+  int page, {
+  required String name,
+  required int thisPage,
+  required String path,
+}) {
+  return .strong(
+    name,
+    decoration: Decoration(
+      color: thisPage == page
+          ? hoveredPath == path
+                ? Colors.paleTurquoise
+                : Colors.turquoise
+          : hoveredPath == path
+          ? Colors.darkTurquoise
+          : Colors.white,
+      cursor: .pointer,
+    ),
+    attirbutes: Attributes(
+      onMouseEnter: HtmlOnMouseEnter((details) {
+        hoveredPath = path;
+        setState();
+        Navigator.preloadPage(path);
+      }),
+      onMouseLeave: HtmlOnMouseLeave((details) {
+        hoveredPath = null;
+        setState();
+      }),
+      onClick: HtmlOnClick((details) {
+        Navigator.goPage(path);
+      }),
+    ),
+  );
+}
+
+Block topBar({required int page, required PageInfo info}) {
+  if (info.isMobile) {
+    return .row(
+      decoration: Decoration(padding: .px(20), width: .vw(100)),
+      contents: [
+        .h1(
+          "Tutisella!",
+          decoration: Decoration(
+            gradient: .linear([Colors.turquoise, Colors.white], angle: 100),
+          ),
+        ),
+        .row(
+          isExpanded: true,
+          mainAlignment: .end,
+          contents: [
+            .icon(
+              Icons.list,
+              size: 28,
+              onClick: (details) {
+                showDialog(
+                  content: .column(
+                    mainAlignment: .center,
+                    crossAlignment: .center,
+                    decoration: Decoration(
+                      scrollBar: ScrollBar(visible: false),
+                      overflowX: .hidden,
+                      overflowY: .auto,
+                      width: .percent(100),
+                      height: .percent(100),
+                      backdropFilter: .blur(10),
+                      border: .none,
+                      gap: .px(12),
+                    ),
+                    contents: [
+                      .h1(
+                        "Tutisella!",
+                        decoration: Decoration(
+                          gradient: .linear([
+                            Colors.turquoise,
+                            Colors.white,
+                          ], angle: 100),
+                        ),
+                      ),
+                      _item(page, path: "/", name: "Ana Sayfa", thisPage: 0),
+                      _item(
+                        page,
+                        path: "/docs",
+                        name: "Dökümanlar",
+                        thisPage: 1,
+                      ),
+                      _item(
+                        page,
+                        path: "/support",
+                        name: "Destek Ol",
+                        thisPage: 2,
+                      ),
+                      _item(
+                        page,
+                        path: "/welverus",
+                        name: "Welverus",
+                        thisPage: 3,
+                      ),
+                      _item(
+                        page,
+                        path: "/schemas",
+                        name: "Şemalar",
+                        thisPage: 4,
+                      ),
+                    ],
+                  ),
+                );
+              },
+            ),
+          ],
+        ),
+      ],
+    );
+  }
+  return .row(
+    decoration: Decoration(padding: .px(20), width: .vw(100)),
+    contents: [
+      .h1(
+        "Tutisella!",
+        decoration: Decoration(
+          gradient: .linear([Colors.turquoise, Colors.white], angle: 100),
+        ),
+      ),
+      .row(
+        isExpanded: true,
+        mainAlignment: .end,
+        gap: .px(16),
+        contents: [
+          _item(page, path: "/", name: "Ana Sayfa", thisPage: 0),
+          _item(page, path: "/docs", name: "Dökümanlar", thisPage: 1),
+          _item(page, path: "/support", name: "Destek Ol", thisPage: 2),
+          _item(page, path: "/welverus", name: "Welverus", thisPage: 3),
+          _item(page, path: "/schemas", name: "Şemalar", thisPage: 4),
+          .row(contents: [.icon(Icons.githubLogo)]),
+        ],
+      ),
+    ],
+  );
+}
