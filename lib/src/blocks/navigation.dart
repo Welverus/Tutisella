@@ -2,6 +2,18 @@ import 'package:tutisella/tutisella.dart';
 
 import 'block_builder.dart';
 
+/// [🇬🇧] Navigation block builders for links (`<a>`), nav regions (`<nav>`), and downloads.
+///
+/// [🇹🇷] Bağlantı (`<a>`), gezinme bölgesi (`<nav>`) ve indirme blokları oluşturur.
+///
+/// [🇮🇳] लिंक (`<a>`), नेविगेशन क्षेत्र (`<nav>`) और डाउनलोड ब्लॉक बनाता है।
+///
+/// Example:
+/// ```dart
+/// Navigation.link("/docs", text: "Docs")
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 class Navigation {
   static Block link(
     String href, {

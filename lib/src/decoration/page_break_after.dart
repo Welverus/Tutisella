@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `page-break-after` style property.
+///
+/// [🇹🇷] `page-break-after` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `page-break-after` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(pageBreakAfter: PageBreakAfter.auto)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class PageBreakAfter extends PageDecorationValue {
   const PageBreakAfter._(super.value) : super._();
   static const auto = PageBreakAfter._('auto');

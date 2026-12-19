@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `corner-end-end-shape` style property.
+///
+/// [🇹🇷] `corner-end-end-shape` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `corner-end-end-shape` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(cornerEndEndShape: CornerEndEndShape.round)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class CornerEndEndShape extends PageDecorationValue {
   const CornerEndEndShape._(super.value) : super._();
   static const round = CornerEndEndShape._('round');

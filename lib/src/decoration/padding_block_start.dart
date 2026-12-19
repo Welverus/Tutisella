@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `padding-block-start` style property.
+///
+/// [🇹🇷] `padding-block-start` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `padding-block-start` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(paddingBlockStart: PaddingBlockStart.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class PaddingBlockStart extends PageDecorationValue {
   const PaddingBlockStart._(super.value) : super._();
   static const inherit = PaddingBlockStart._('inherit');

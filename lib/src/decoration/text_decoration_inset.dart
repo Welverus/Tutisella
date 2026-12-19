@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `text-decoration-inset` style property.
+///
+/// [🇹🇷] `text-decoration-inset` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `text-decoration-inset` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(textDecorationInset: TextDecorationInset.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class TextDecorationInset extends PageDecorationValue {
   const TextDecorationInset._(super.value) : super._();
   static const auto = TextDecorationInset._('auto');

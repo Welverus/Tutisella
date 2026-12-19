@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `border-image-outset` style property.
+///
+/// [🇹🇷] `border-image-outset` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `border-image-outset` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(borderImageOutset: BorderImageOutset.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class BorderImageOutset extends PageDecorationValue {
   const BorderImageOutset._(super.value) : super._();
   static const inherit = BorderImageOutset._('inherit');

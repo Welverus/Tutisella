@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `flex-direction` style property.
+///
+/// [🇹🇷] `flex-direction` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `flex-direction` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(flexDirection: FlexDirection.row)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class FlexDirection extends PageDecorationValue {
   const FlexDirection._(super.value) : super._();
   static const row = FlexDirection._('row');

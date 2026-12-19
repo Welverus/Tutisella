@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `flood-opacity` style property.
+///
+/// [🇹🇷] `flood-opacity` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `flood-opacity` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(floodOpacity: FloodOpacity.number(1))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class FloodOpacity extends PageDecorationValue {
   const FloodOpacity._(super.value) : super._();
   static const inherit = FloodOpacity._('inherit');

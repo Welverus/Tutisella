@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `stroke-dasharray` style property.
+///
+/// [🇹🇷] `stroke-dasharray` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `stroke-dasharray` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(strokeDasharray: StrokeDasharray.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class StrokeDasharray extends PageDecorationValue {
   const StrokeDasharray._(super.value) : super._();
   static const none = StrokeDasharray._('none');

@@ -11,17 +11,15 @@ List<Block> whyShouldYouUseIt() {
         decoration: Decoration(width: .vw(100), padding: .px(20)),
         contents: [
           .p(
-            "Neden kullanmalısın?",
+            Lang.get("why_label"),
             decoration: Decoration(
               fontWeight: .bolder,
               fontSize: .px(12),
               color: defaultColor,
             ),
           ),
-          .h3("Tek bir Dart paketi,\nEsnek kurallar!"),
-          .p(
-            "Tutisella! sana belirli bir proje mimarisi veya klasör düzeni dayatmaz. Hazır bloklardan sunucu yönetimine kadar sürekli geliştirilen birçok araç sunar. İster mevcut araçlardan faydalanabilir, ister ihtiyaçlarına uygun kendi sistemlerini geliştirebilirsin. Bu araçları nasıl kullanacağına, projeni nasıl yapılandıracağına ve uygulamanı nasıl geliştireceğine tamamen sen karar verirsin.",
-          ),
+          .h3(Lang.get("why_title")),
+          .p(Lang.get("why_description")),
           .sizedBox(height: 8),
           .p(
             """
@@ -36,7 +34,7 @@ environment:
 
 dependencies:
   path: ^1.9.0
-  tutisella: <-- Sadece bu yeterli!
+  tutisella: <-- ${Lang.get("why_pubspec_note")}
     path: ..
   web: ^1.1.2
 
@@ -71,17 +69,15 @@ dev_dependencies:
             decoration: Decoration(minWidth: .px(300), maxWidth: .px(700)),
             contents: [
               .p(
-                "Neden kullanmalısın?",
+                Lang.get("why_label"),
                 decoration: Decoration(
                   fontWeight: .bolder,
                   fontSize: .px(12),
                   color: defaultColor,
                 ),
               ),
-              .h3("Tek bir Dart paketi,\nEsnek kurallar!"),
-              .p(
-                "Tutisella! sana belirli bir proje mimarisi veya klasör düzeni dayatmaz. Hazır bloklardan sunucu yönetimine kadar sürekli geliştirilen birçok araç sunar. İster mevcut araçlardan faydalanabilir, ister ihtiyaçlarına uygun kendi sistemlerini geliştirebilirsin. Bu araçları nasıl kullanacağına, projeni nasıl yapılandıracağına ve uygulamanı nasıl geliştireceğine tamamen sen karar verirsin.",
-              ),
+              .h3(Lang.get("why_title")),
+              .p(Lang.get("why_description")),
             ],
           ),
           .p(
@@ -97,7 +93,7 @@ environment:
 
 dependencies:
   path: ^1.9.0
-  tutisella: <-- Sadece bu yeterli!
+  tutisella: <-- ${Lang.get("why_pubspec_note")}
     path: ..
   web: ^1.1.2
 

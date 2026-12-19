@@ -13,6 +13,18 @@ class _ReadFailure {
   TransferException? error;
 }
 
+/// [🇬🇧] Server helper for reading JSON bodies, returning JSON replies, and rendering pages inside `handle`.
+///
+/// [🇹🇷] `handle` içinde JSON gövdesi okumak, JSON yanıtı dönmek ve sayfa üretmek için sunucu yardımcısıdır.
+///
+/// [🇮🇳] `handle` के अंदर JSON बॉडी पढ़ने, JSON उत्तर देने और पेज रेंडर करने का सर्वर सहायक है।
+///
+/// Example:
+/// ```dart
+/// return Server.getPage("/docs", data: {"id": 1});
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 class Server {
   static Map<String, dynamic>? _fail(int statusCode, String message) {
     log.warning('[$statusCode] $message', sender: 'SERVER');
@@ -22,6 +34,18 @@ class Server {
   }
 
   static final _pageHandlerKey = Object();
+  /// [🇬🇧] Renders a registered [Page] matching [path] with optional [data] inside `handle`.
+  ///
+  /// [🇹🇷] `handle` içinde isteğe bağlı [data] ile [path] adresine uyan kayıtlı [Page] sayfasını üretir.
+  ///
+  /// [🇮🇳] `handle` के भीतर वैकल्पिक [data] के साथ [path] से मेल खाने वाले पंजीकृत [Page] को रेंडर करता है।
+  ///
+  /// Example:
+  /// ```dart
+  /// return Server.getPage("/404");
+  /// ```
+  ///
+  /// Reference: https://github.com/Welverus/Tutisella
   static Response getPage(String path, {Map<String, dynamic> data = const {}}) {
     final handler =
         Zone.current[_pageHandlerKey]
@@ -33,6 +57,18 @@ class Server {
     return handler(path, data);
   }
 
+  /// [🇬🇧] Reads and parses a JSON request body from an incoming client request.
+  ///
+  /// [🇹🇷] Gelen istemci isteğindeki JSON gövdesini okur ve ayrıştırır.
+  ///
+  /// [🇮🇳] आने वाले क्लाइंट अनुरोध से JSON बॉडी पढ़ता और पार्स करता है।
+  ///
+  /// Example:
+  /// ```dart
+  /// final body = await Server.read(request);
+  /// ```
+  ///
+  /// Reference: https://github.com/Welverus/Tutisella
   static Future<Map<String, dynamic>?> read(
     Request request, {
     int maxBytes = 1048576,

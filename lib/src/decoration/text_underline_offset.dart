@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `text-underline-offset` style property.
+///
+/// [🇹🇷] `text-underline-offset` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `text-underline-offset` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(textUnderlineOffset: TextUnderlineOffset.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class TextUnderlineOffset extends PageDecorationValue {
   const TextUnderlineOffset._(super.value) : super._();
   static const auto = TextUnderlineOffset._('auto');

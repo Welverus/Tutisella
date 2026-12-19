@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `border-top-left-radius` style property.
+///
+/// [🇹🇷] `border-top-left-radius` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `border-top-left-radius` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(borderTopLeftRadius: BorderTopLeftRadius.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class BorderTopLeftRadius extends PageDecorationValue {
   const BorderTopLeftRadius._(super.value) : super._();
   static const inherit = BorderTopLeftRadius._('inherit');

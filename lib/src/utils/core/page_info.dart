@@ -2,6 +2,20 @@ import 'page_info_server.dart'
     if (dart.library.js_interop) 'page_info_web.dart'
     as platform;
 
+/// [🇬🇧] Exposes reactive viewport, device, browser, environment, and URL details via [Page.info].
+///
+/// [🇹🇷] [Page.info] üzerinden ekran boyutu, cihaz, tarayıcı, ortam ve URL bilgilerini sunar.
+///
+/// [🇮🇳] [Page.info] के माध्यम से स्क्रीन आकार, डिवाइस, ब्राउज़र, एनवायरनमेंट और URL की जानकारी देता है।
+///
+/// Example:
+/// ```dart
+/// if (Page.info.isMobile) {
+///   print(Page.info.width);
+/// }
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 class PageInfo {
   const PageInfo();
   int get width => platform.readInfo("screen:width") as int;
@@ -39,6 +53,18 @@ class PageInfo {
   PageSeoInfo get seo => const PageSeoInfo();
 }
 
+/// [🇬🇧] Provides read access to SEO meta, Open Graph, and link tags of the active page.
+///
+/// [🇹🇷] Etkin sayfanın SEO meta, Open Graph ve bağlantı etiketlerine okuma erişimi sağlar.
+///
+/// [🇮🇳] सक्रिय पेज के SEO मेटा, Open Graph और लिंक टैग पढ़ने की सुविधा देता है।
+///
+/// Example:
+/// ```dart
+/// final title = Page.info.seo.title;
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 class PageSeoInfo {
   const PageSeoInfo();
   String? get title => platform.readInfo("seo:title") as String?;

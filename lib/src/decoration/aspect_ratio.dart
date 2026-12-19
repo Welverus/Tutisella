@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `aspect-ratio` style property.
+///
+/// [🇹🇷] `aspect-ratio` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `aspect-ratio` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(aspectRatio: AspectRatio.number(1))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class AspectRatio extends PageDecorationValue {
   const AspectRatio._(super.value) : super._();
   static const auto = AspectRatio._('auto');

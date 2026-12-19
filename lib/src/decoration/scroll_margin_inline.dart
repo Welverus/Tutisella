@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `scroll-margin-inline` style property.
+///
+/// [🇹🇷] `scroll-margin-inline` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `scroll-margin-inline` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(scrollMarginInline: ScrollMarginInline.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ScrollMarginInline extends PageDecorationValue {
   const ScrollMarginInline._(super.value) : super._();
   static const inherit = ScrollMarginInline._('inherit');

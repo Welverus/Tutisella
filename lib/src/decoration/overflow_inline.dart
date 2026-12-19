@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `overflow-inline` style property.
+///
+/// [🇹🇷] `overflow-inline` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `overflow-inline` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(overflowInline: OverflowInline.visible)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class OverflowInline extends PageDecorationValue {
   const OverflowInline._(super.value) : super._();
   static const visible = OverflowInline._('visible');

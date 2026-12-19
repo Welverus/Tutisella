@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `font-variant` style property.
+///
+/// [🇹🇷] `font-variant` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `font-variant` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(fontVariant: FontVariant.normal)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class FontVariant extends PageDecorationValue {
   const FontVariant._(super.value) : super._();
   static const normal = FontVariant._('normal');

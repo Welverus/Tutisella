@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `justify-self` style property.
+///
+/// [🇹🇷] `justify-self` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `justify-self` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(justifySelf: JustifySelf.auto)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class JustifySelf extends PageDecorationValue {
   const JustifySelf._(super.value) : super._();
   static const auto = JustifySelf._('auto');

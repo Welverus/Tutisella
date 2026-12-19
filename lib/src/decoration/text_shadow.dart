@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `text-shadow` style property.
+///
+/// [🇹🇷] `text-shadow` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `text-shadow` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(textShadow: TextShadow.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class TextShadow extends PageDecorationValue {
   const TextShadow._(super.value) : super._();
   static const none = TextShadow._('none');

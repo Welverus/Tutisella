@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `r` style property.
+///
+/// [🇹🇷] `r` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `r` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(r: R.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class R extends PageDecorationValue {
   const R._(super.value) : super._();
   static const inherit = R._('inherit');

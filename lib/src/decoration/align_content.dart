@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `align-content` style property.
+///
+/// [🇹🇷] `align-content` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `align-content` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(alignContent: AlignContent.normal)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class AlignContent extends PageDecorationValue {
   const AlignContent._(super.value) : super._();
   static const normal = AlignContent._('normal');

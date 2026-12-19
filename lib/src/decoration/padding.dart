@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `padding` style property.
+///
+/// [🇹🇷] `padding` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `padding` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(padding: Padding.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Padding extends PageDecorationValue {
   const Padding._(super.value) : super._();
   static const inherit = Padding._('inherit');

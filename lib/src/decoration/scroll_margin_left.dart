@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `scroll-margin-left` style property.
+///
+/// [🇹🇷] `scroll-margin-left` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `scroll-margin-left` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(scrollMarginLeft: ScrollMarginLeft.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ScrollMarginLeft extends PageDecorationValue {
   const ScrollMarginLeft._(super.value) : super._();
   static const inherit = ScrollMarginLeft._('inherit');

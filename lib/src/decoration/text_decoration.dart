@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `text-decoration` style property.
+///
+/// [🇹🇷] `text-decoration` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `text-decoration` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(textDecoration: TextDecoration.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class TextDecoration extends PageDecorationValue {
   const TextDecoration._(super.value) : super._();
   static const none = TextDecoration._('none');

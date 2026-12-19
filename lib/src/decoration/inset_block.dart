@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `inset-block` style property.
+///
+/// [🇹🇷] `inset-block` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `inset-block` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(insetBlock: InsetBlock.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class InsetBlock extends PageDecorationValue {
   const InsetBlock._(super.value) : super._();
   static const auto = InsetBlock._('auto');

@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `scroll-snap-type` style property.
+///
+/// [🇹🇷] `scroll-snap-type` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `scroll-snap-type` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(scrollSnapType: ScrollSnapType.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ScrollSnapType extends PageDecorationValue {
   const ScrollSnapType._(super.value) : super._();
   static const none = ScrollSnapType._('none');

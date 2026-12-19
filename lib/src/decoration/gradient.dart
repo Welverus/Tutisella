@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Defines linear, radial, and conic CSS gradients for backgrounds and gradient text.
+///
+/// [🇹🇷] Arka planlar ve gradyan metinler için doğrusal, dairesel ve konik CSS gradyanları tanımlar.
+///
+/// [🇮🇳] बैकग्राउंड और ग्रेडिएंट टेक्स्ट के लिए लीनियर, रेडियल और कोनिक CSS ग्रेडिएंट परिभाषित करता है।
+///
+/// Example:
+/// ```dart
+/// Decoration(gradient: Gradient.linear([Colors.turquoise, Colors.white]))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Gradient extends PageDecorationValue {
   final num imageOpacity;
   const Gradient._(super.value, {this.imageOpacity = 0.5}) : super._();

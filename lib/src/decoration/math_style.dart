@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `math-style` style property.
+///
+/// [🇹🇷] `math-style` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `math-style` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(mathStyle: MathStyle.normal)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class MathStyle extends PageDecorationValue {
   const MathStyle._(super.value) : super._();
   static const normal = MathStyle._('normal');

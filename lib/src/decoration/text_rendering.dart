@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `text-rendering` style property.
+///
+/// [🇹🇷] `text-rendering` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `text-rendering` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(textRendering: TextRendering.auto)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class TextRendering extends PageDecorationValue {
   const TextRendering._(super.value) : super._();
   static const auto = TextRendering._('auto');

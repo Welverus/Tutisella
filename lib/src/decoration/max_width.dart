@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `max-width` style property.
+///
+/// [🇹🇷] `max-width` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `max-width` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(maxWidth: MaxWidth.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class MaxWidth extends PageDecorationValue {
   const MaxWidth._(super.value) : super._();
   static const none = MaxWidth._('none');

@@ -1,5 +1,17 @@
 part of '../attributes.dart';
 
+/// [🇬🇧] Typed HTML `type` attribute value.
+///
+/// [🇹🇷] HTML `type` niteliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] HTML `type` एट्रिब्यूट के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Attributes(type: HtmlType("value"))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class HtmlType extends HtmlAttributeValue {
   const HtmlType(String super.value) : super._();
   static const decimal = HtmlType("1");

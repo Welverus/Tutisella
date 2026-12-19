@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `scroll-margin-top` style property.
+///
+/// [🇹🇷] `scroll-margin-top` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `scroll-margin-top` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(scrollMarginTop: ScrollMarginTop.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ScrollMarginTop extends PageDecorationValue {
   const ScrollMarginTop._(super.value) : super._();
   static const inherit = ScrollMarginTop._('inherit');

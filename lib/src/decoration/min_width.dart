@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `min-width` style property.
+///
+/// [🇹🇷] `min-width` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `min-width` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(minWidth: MinWidth.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class MinWidth extends PageDecorationValue {
   const MinWidth._(super.value) : super._();
   static const auto = MinWidth._('auto');

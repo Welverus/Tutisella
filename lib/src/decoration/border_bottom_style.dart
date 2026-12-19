@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `border-bottom-style` style property.
+///
+/// [🇹🇷] `border-bottom-style` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `border-bottom-style` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(borderBottomStyle: BorderBottomStyle.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class BorderBottomStyle extends PageDecorationValue {
   const BorderBottomStyle._(super.value) : super._();
   static const none = BorderBottomStyle._('none');

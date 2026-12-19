@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `border-inline-end-width` style property.
+///
+/// [🇹🇷] `border-inline-end-width` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `border-inline-end-width` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(borderInlineEndWidth: BorderInlineEndWidth.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class BorderInlineEndWidth extends PageDecorationValue {
   const BorderInlineEndWidth._(super.value) : super._();
   static const thin = BorderInlineEndWidth._('thin');

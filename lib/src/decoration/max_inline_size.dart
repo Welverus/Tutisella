@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `max-inline-size` style property.
+///
+/// [🇹🇷] `max-inline-size` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `max-inline-size` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(maxInlineSize: MaxInlineSize.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class MaxInlineSize extends PageDecorationValue {
   const MaxInlineSize._(super.value) : super._();
   static const none = MaxInlineSize._('none');

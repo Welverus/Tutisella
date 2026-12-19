@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `x` style property.
+///
+/// [🇹🇷] `x` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `x` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(x: X.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class X extends PageDecorationValue {
   const X._(super.value) : super._();
   static const inherit = X._('inherit');

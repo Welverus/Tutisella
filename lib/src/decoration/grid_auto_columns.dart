@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `grid-auto-columns` style property.
+///
+/// [🇹🇷] `grid-auto-columns` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `grid-auto-columns` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(gridAutoColumns: GridAutoColumns.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class GridAutoColumns extends PageDecorationValue {
   const GridAutoColumns._(super.value) : super._();
   static const minContent = GridAutoColumns._('min-content');

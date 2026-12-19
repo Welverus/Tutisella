@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `animation-direction` style property.
+///
+/// [🇹🇷] `animation-direction` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `animation-direction` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(animationDirection: AnimationDirection.normal)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class AnimationDirection extends PageDecorationValue {
   const AnimationDirection._(super.value) : super._();
   static const normal = AnimationDirection._('normal');

@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `mask-position` style property.
+///
+/// [🇹🇷] `mask-position` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `mask-position` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(maskPosition: MaskPosition.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class MaskPosition extends PageDecorationValue {
   const MaskPosition._(super.value) : super._();
   static const left = MaskPosition._('left');

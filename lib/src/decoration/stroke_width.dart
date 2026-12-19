@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `stroke-width` style property.
+///
+/// [🇹🇷] `stroke-width` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `stroke-width` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(strokeWidth: StrokeWidth.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class StrokeWidth extends PageDecorationValue {
   const StrokeWidth._(super.value) : super._();
   static const inherit = StrokeWidth._('inherit');

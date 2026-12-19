@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `text-indent` style property.
+///
+/// [🇹🇷] `text-indent` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `text-indent` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(textIndent: TextIndent.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class TextIndent extends PageDecorationValue {
   const TextIndent._(super.value) : super._();
   static const inherit = TextIndent._('inherit');

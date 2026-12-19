@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `background-origin` style property.
+///
+/// [🇹🇷] `background-origin` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `background-origin` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(backgroundOrigin: BackgroundOrigin.contentBox)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class BackgroundOrigin extends PageDecorationValue {
   const BackgroundOrigin._(super.value) : super._();
   static const contentBox = BackgroundOrigin._('content-box');

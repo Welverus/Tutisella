@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `clear` style property.
+///
+/// [🇹🇷] `clear` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `clear` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(clear: Clear.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Clear extends PageDecorationValue {
   const Clear._(super.value) : super._();
   static const none = Clear._('none');

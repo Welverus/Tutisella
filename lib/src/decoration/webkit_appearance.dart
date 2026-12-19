@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `webkit-appearance` style property.
+///
+/// [🇹🇷] `webkit-appearance` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `webkit-appearance` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(webkitAppearance: WebkitAppearance.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class WebkitAppearance extends PageDecorationValue {
   const WebkitAppearance._(super.value) : super._();
   static const none = WebkitAppearance._('none');

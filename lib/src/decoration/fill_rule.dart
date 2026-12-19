@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `fill-rule` style property.
+///
+/// [🇹🇷] `fill-rule` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `fill-rule` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(fillRule: FillRule.nonzero)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class FillRule extends PageDecorationValue {
   const FillRule._(super.value) : super._();
   static const nonzero = FillRule._('nonzero');

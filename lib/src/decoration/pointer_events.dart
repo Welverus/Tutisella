@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `pointer-events` style property.
+///
+/// [🇹🇷] `pointer-events` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `pointer-events` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(pointerEvents: PointerEvents.auto)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class PointerEvents extends PageDecorationValue {
   const PointerEvents._(super.value) : super._();
   static const auto = PointerEvents._('auto');

@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `text-box-edge` style property.
+///
+/// [🇹🇷] `text-box-edge` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `text-box-edge` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(textBoxEdge: TextBoxEdge.auto)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class TextBoxEdge extends PageDecorationValue {
   const TextBoxEdge._(super.value) : super._();
   static const auto = TextBoxEdge._('auto');

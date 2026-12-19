@@ -1,5 +1,17 @@
 part of 'reactive_web.dart';
 
+/// [🇬🇧] Opens a centered dialog overlay displaying the given [content] block.
+///
+/// [🇹🇷] Verilen [content] bloğunu ekranın ortasında bir pencere (dialog) olarak gösterir.
+///
+/// [🇮🇳] दिए गए [content] ब्लॉक को स्क्रीन के बीच में एक डायलॉग ओवरले के रूप में खोलता है।
+///
+/// Example:
+/// ```dart
+/// await showDialog(content: .p("Hello dialog"));
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 Future<dynamic> showDialog({
   required Block content,
   bool dismissible = true,
@@ -112,6 +124,18 @@ Future<dynamic> showDialog({
   return entry.result.future;
 }
 
+/// [🇬🇧] Closes the active dialog and resolves its future with [result].
+///
+/// [🇹🇷] Etkin dialog penceresini kapatır ve sonucunu [result] ile tamamlar.
+///
+/// [🇮🇳] सक्रिय डायलॉग को बंद करता है और उसका परिणाम [result] के साथ पूरा करता है।
+///
+/// Example:
+/// ```dart
+/// await closeDialog("done");
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 Future<void> closeDialog([dynamic result]) async {
   if (!_isCurrentNavigationScope) return;
   if (_modals.isEmpty || !_modals.last.centered) return;

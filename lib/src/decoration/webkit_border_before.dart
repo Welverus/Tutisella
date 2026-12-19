@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `webkit-border-before` style property.
+///
+/// [🇹🇷] `webkit-border-before` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `webkit-border-before` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(webkitBorderBefore: WebkitBorderBefore.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class WebkitBorderBefore extends PageDecorationValue {
   const WebkitBorderBefore._(super.value) : super._();
   static const thin = WebkitBorderBefore._('thin');

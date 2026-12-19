@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `column-gap` style property.
+///
+/// [🇹🇷] `column-gap` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `column-gap` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(columnGap: ColumnGap.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ColumnGap extends PageDecorationValue {
   const ColumnGap._(super.value) : super._();
   static const normal = ColumnGap._('normal');

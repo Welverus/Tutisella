@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `scroll-padding-inline` style property.
+///
+/// [🇹🇷] `scroll-padding-inline` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `scroll-padding-inline` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(scrollPaddingInline: ScrollPaddingInline.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ScrollPaddingInline extends PageDecorationValue {
   const ScrollPaddingInline._(super.value) : super._();
   static const auto = ScrollPaddingInline._('auto');

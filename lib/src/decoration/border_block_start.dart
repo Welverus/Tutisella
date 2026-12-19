@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `border-block-start` style property.
+///
+/// [🇹🇷] `border-block-start` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `border-block-start` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(borderBlockStart: BorderBlockStart.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class BorderBlockStart extends PageDecorationValue {
   const BorderBlockStart._(super.value) : super._();
   static const thin = BorderBlockStart._('thin');

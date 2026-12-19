@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `corner-block-start-shape` style property.
+///
+/// [🇹🇷] `corner-block-start-shape` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `corner-block-start-shape` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(cornerBlockStartShape: CornerBlockStartShape.round)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class CornerBlockStartShape extends PageDecorationValue {
   const CornerBlockStartShape._(super.value) : super._();
   static const round = CornerBlockStartShape._('round');

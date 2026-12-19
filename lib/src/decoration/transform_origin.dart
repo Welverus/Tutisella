@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `transform-origin` style property.
+///
+/// [🇹🇷] `transform-origin` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `transform-origin` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(transformOrigin: TransformOrigin.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class TransformOrigin extends PageDecorationValue {
   const TransformOrigin._(super.value) : super._();
   static const left = TransformOrigin._('left');

@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `scroll-padding-left` style property.
+///
+/// [🇹🇷] `scroll-padding-left` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `scroll-padding-left` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(scrollPaddingLeft: ScrollPaddingLeft.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ScrollPaddingLeft extends PageDecorationValue {
   const ScrollPaddingLeft._(super.value) : super._();
   static const auto = ScrollPaddingLeft._('auto');

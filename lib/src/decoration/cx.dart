@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `cx` style property.
+///
+/// [🇹🇷] `cx` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `cx` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(cx: Cx.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Cx extends PageDecorationValue {
   const Cx._(super.value) : super._();
   static const inherit = Cx._('inherit');

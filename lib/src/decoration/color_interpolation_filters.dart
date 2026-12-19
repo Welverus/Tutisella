@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `color-interpolation-filters` style property.
+///
+/// [🇹🇷] `color-interpolation-filters` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `color-interpolation-filters` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(colorInterpolationFilters: ColorInterpolationFilters.auto)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ColorInterpolationFilters extends PageDecorationValue {
   const ColorInterpolationFilters._(super.value) : super._();
   static const auto = ColorInterpolationFilters._('auto');

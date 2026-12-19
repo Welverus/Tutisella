@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `border-right` style property.
+///
+/// [🇹🇷] `border-right` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `border-right` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(borderRight: BorderRight.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class BorderRight extends PageDecorationValue {
   const BorderRight._(super.value) : super._();
   static const thin = BorderRight._('thin');

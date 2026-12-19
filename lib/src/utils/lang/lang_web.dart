@@ -31,6 +31,19 @@ void _syncClientLang(web.Document document) {
   }
 }
 
+/// [🇬🇧] Provides multi-language translation lookups and client language switching.
+///
+/// [🇹🇷] Çoklu dil çeviri erişimi ve istemci tarafı dil değişimi sağlar.
+///
+/// [🇮🇳] बहु-भाषा अनुवाद और क्लाइंट-साइड भाषा बदलने की सुविधा प्रदान करता है।
+///
+/// Example:
+/// ```dart
+/// final label = Lang.get("nav_home");
+/// await Lang.set("en");
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 class Lang {
   Lang._();
   static String get current => _clientLang;

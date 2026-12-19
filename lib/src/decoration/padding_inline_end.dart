@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `padding-inline-end` style property.
+///
+/// [🇹🇷] `padding-inline-end` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `padding-inline-end` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(paddingInlineEnd: PaddingInlineEnd.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class PaddingInlineEnd extends PageDecorationValue {
   const PaddingInlineEnd._(super.value) : super._();
   static const inherit = PaddingInlineEnd._('inherit');

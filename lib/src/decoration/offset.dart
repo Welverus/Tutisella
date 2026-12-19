@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `offset` style property.
+///
+/// [🇹🇷] `offset` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `offset` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(offset: Offset.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Offset extends PageDecorationValue {
   const Offset._(super.value) : super._();
   static const normal = Offset._('normal');

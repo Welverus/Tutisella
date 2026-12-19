@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `z-index` style property.
+///
+/// [🇹🇷] `z-index` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `z-index` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(zIndex: ZIndex.auto)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ZIndex extends PageDecorationValue {
   const ZIndex._(super.value) : super._();
   static const auto = ZIndex._('auto');

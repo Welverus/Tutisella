@@ -1,5 +1,17 @@
 part of '../attributes.dart';
 
+/// [🇬🇧] Base value type for strongly-typed HTML attributes in [Attributes].
+///
+/// [🇹🇷] [Attributes] içindeki tipli HTML nitelikleri için temel değer sınıfıdır.
+///
+/// [🇮🇳] [Attributes] में टाइप किए गए HTML एट्रिब्यूट के लिए आधार मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Attributes(id: .value("hero"))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 abstract class HtmlAttributeValue {
   const HtmlAttributeValue._(this.value);
 

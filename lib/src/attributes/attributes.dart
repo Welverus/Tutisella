@@ -1,363 +1,2165 @@
 part of '../attributes.dart';
 
+/// [🇬🇧] Holds typed HTML attributes, `data-*` / `aria-*` maps, and DOM event callbacks for a [Block].
+///
+/// [🇹🇷] Bir [Block] için tipli HTML niteliklerini, `data-*` / `aria-*` haritalarını ve olayları tutar.
+///
+/// [🇮🇳] [Block] के लिए टाइप किए गए HTML एट्रिब्यूट, `data-*` / `aria-*` और DOM इवेंट्स रखता है।
+///
+/// Example:
+/// ```dart
+/// Attributes(id: .value("main"), onClick: HtmlOnClick((d) {}))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 class Attributes {
+  /// [🇬🇧] Custom raw HTML attribute overrides merged onto the element.
+  ///
+  /// [🇹🇷] Öğeye birleştirilen ham HTML nitelik haritasıdır.
+  ///
+  /// [🇮🇳] एलिमेंट पर मर्ज किए जाने वाले कस्टम कच्चे HTML एट्रिब्यूट हैं।
   final Map<String, Object?> raw;
+  /// [🇬🇧] Custom `data-*` attribute map attached to the HTML element.
+  ///
+  /// [🇹🇷] HTML öğesine eklenen özel `data-*` nitelik haritasıdır.
+  ///
+  /// [🇮🇳] HTML एलिमेंट से जुड़े कस्टम `data-*` एट्रिब्यूट का मैप है।
   final Map<String, HtmlDataValue> dataAttributes;
+  /// [🇬🇧] Custom `aria-*` accessibility attribute map attached to the HTML element.
+  ///
+  /// [🇹🇷] HTML öğesine eklenen özel `aria-*` erişilebilirlik nitelik haritasıdır.
+  ///
+  /// [🇮🇳] HTML एलिमेंट से जुड़े कस्टम `aria-*` एक्सेसिबिलिटी एट्रिब्यूट का मैप है।
   final Map<String, HtmlAriaValue> ariaAttributes;
+  /// [🇬🇧] Sets the HTML `abbr` attribute.
+  ///
+  /// [🇹🇷] HTML `abbr` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `abbr` एट्रिब्यूट सेट करता है।
   final HtmlAbbr? abbr;
+  /// [🇬🇧] Sets the HTML `accept` attribute.
+  ///
+  /// [🇹🇷] HTML `accept` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `accept` एट्रिब्यूट सेट करता है।
   final HtmlAccept? accept;
+  /// [🇬🇧] Sets the HTML `acceptcharset` attribute.
+  ///
+  /// [🇹🇷] HTML `acceptcharset` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `acceptcharset` एट्रिब्यूट सेट करता है।
   final HtmlAcceptCharset? acceptCharset;
+  /// [🇬🇧] Sets the HTML `accesskey` attribute.
+  ///
+  /// [🇹🇷] HTML `accesskey` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `accesskey` एट्रिब्यूट सेट करता है।
   final HtmlAccessKey? accessKey;
+  /// [🇬🇧] Sets the HTML `action` attribute.
+  ///
+  /// [🇹🇷] HTML `action` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `action` एट्रिब्यूट सेट करता है।
   final HtmlAction? action;
+  /// [🇬🇧] Sets the HTML `align` attribute.
+  ///
+  /// [🇹🇷] HTML `align` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `align` एट्रिब्यूट सेट करता है।
   final HtmlAlign? align;
+  /// [🇬🇧] Sets the HTML `alink` attribute.
+  ///
+  /// [🇹🇷] HTML `alink` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `alink` एट्रिब्यूट सेट करता है।
   final HtmlAlink? alink;
+  /// [🇬🇧] Sets the HTML `allow` attribute.
+  ///
+  /// [🇹🇷] HTML `allow` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `allow` एट्रिब्यूट सेट करता है।
   final HtmlAllow? allow;
+  /// [🇬🇧] Sets the HTML `allowfullscreen` attribute.
+  ///
+  /// [🇹🇷] HTML `allowfullscreen` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `allowfullscreen` एट्रिब्यूट सेट करता है।
   final HtmlAllowFullscreen? allowFullscreen;
+  /// [🇬🇧] Sets the HTML `allowpaymentrequest` attribute.
+  ///
+  /// [🇹🇷] HTML `allowpaymentrequest` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `allowpaymentrequest` एट्रिब्यूट सेट करता है।
   final HtmlAllowPaymentRequest? allowPaymentRequest;
+  /// [🇬🇧] Sets the HTML `alpha` attribute.
+  ///
+  /// [🇹🇷] HTML `alpha` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `alpha` एट्रिब्यूट सेट करता है।
   final HtmlAlpha? alpha;
+  /// [🇬🇧] Sets the HTML `alt` attribute.
+  ///
+  /// [🇹🇷] HTML `alt` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `alt` एट्रिब्यूट सेट करता है।
   final HtmlAlt? alt;
+  /// [🇬🇧] Sets the HTML `archive` attribute.
+  ///
+  /// [🇹🇷] HTML `archive` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `archive` एट्रिब्यूट सेट करता है।
   final HtmlArchive? archive;
+  /// [🇬🇧] Sets the `aria-activedescendant` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-activedescendant` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-activedescendant` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaActiveDescendant? ariaActiveDescendant;
+  /// [🇬🇧] Sets the `aria-atomic` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-atomic` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-atomic` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaAtomic? ariaAtomic;
+  /// [🇬🇧] Sets the `aria-autocomplete` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-autocomplete` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-autocomplete` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaAutoComplete? ariaAutoComplete;
+  /// [🇬🇧] Sets the `aria-braillelabel` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-braillelabel` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-braillelabel` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaBrailleLabel? ariaBrailleLabel;
+  /// [🇬🇧] Sets the `aria-brailleroledescription` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-brailleroledescription` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-brailleroledescription` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaBrailleRoleDescription? ariaBrailleRoleDescription;
+  /// [🇬🇧] Sets the `aria-busy` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-busy` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-busy` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaBusy? ariaBusy;
+  /// [🇬🇧] Sets the `aria-checked` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-checked` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-checked` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaChecked? ariaChecked;
+  /// [🇬🇧] Sets the `aria-colcount` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-colcount` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-colcount` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaColCount? ariaColCount;
+  /// [🇬🇧] Sets the `aria-colindex` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-colindex` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-colindex` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaColIndex? ariaColIndex;
+  /// [🇬🇧] Sets the `aria-colindextext` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-colindextext` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-colindextext` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaColIndexText? ariaColIndexText;
+  /// [🇬🇧] Sets the `aria-colspan` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-colspan` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-colspan` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaColSpan? ariaColSpan;
+  /// [🇬🇧] Sets the `aria-controls` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-controls` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-controls` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaControls? ariaControls;
+  /// [🇬🇧] Sets the `aria-current` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-current` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-current` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaCurrent? ariaCurrent;
+  /// [🇬🇧] Sets the `aria-describedby` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-describedby` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-describedby` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaDescribedBy? ariaDescribedBy;
+  /// [🇬🇧] Sets the `aria-description` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-description` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-description` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaDescription? ariaDescription;
+  /// [🇬🇧] Sets the `aria-details` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-details` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-details` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaDetails? ariaDetails;
+  /// [🇬🇧] Sets the `aria-disabled` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-disabled` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-disabled` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaDisabled? ariaDisabled;
+  /// [🇬🇧] Sets the `aria-dropeffect` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-dropeffect` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-dropeffect` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaDropeffect? ariaDropeffect;
+  /// [🇬🇧] Sets the `aria-errormessage` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-errormessage` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-errormessage` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaErrorMessage? ariaErrorMessage;
+  /// [🇬🇧] Sets the `aria-expanded` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-expanded` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-expanded` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaExpanded? ariaExpanded;
+  /// [🇬🇧] Sets the `aria-flowto` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-flowto` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-flowto` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaFlowTo? ariaFlowTo;
+  /// [🇬🇧] Sets the `aria-grabbed` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-grabbed` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-grabbed` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaGrabbed? ariaGrabbed;
+  /// [🇬🇧] Sets the `aria-haspopup` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-haspopup` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-haspopup` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaHasPopup? ariaHasPopup;
+  /// [🇬🇧] Sets the `aria-hidden` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-hidden` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-hidden` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaHidden? ariaHidden;
+  /// [🇬🇧] Sets the `aria-invalid` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-invalid` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-invalid` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaInvalid? ariaInvalid;
+  /// [🇬🇧] Sets the `aria-keyshortcuts` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-keyshortcuts` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-keyshortcuts` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaKeyShortcuts? ariaKeyShortcuts;
+  /// [🇬🇧] Sets the `aria-label` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-label` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-label` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaLabel? ariaLabel;
+  /// [🇬🇧] Sets the `aria-labelledby` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-labelledby` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-labelledby` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaLabelledBy? ariaLabelledBy;
+  /// [🇬🇧] Sets the `aria-level` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-level` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-level` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaLevel? ariaLevel;
+  /// [🇬🇧] Sets the `aria-live` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-live` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-live` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaLive? ariaLive;
+  /// [🇬🇧] Sets the `aria-modal` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-modal` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-modal` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaModal? ariaModal;
+  /// [🇬🇧] Sets the `aria-multiline` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-multiline` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-multiline` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaMultiLine? ariaMultiLine;
+  /// [🇬🇧] Sets the `aria-multiselectable` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-multiselectable` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-multiselectable` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaMultiSelectable? ariaMultiSelectable;
+  /// [🇬🇧] Sets the `aria-orientation` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-orientation` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-orientation` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaOrientation? ariaOrientation;
+  /// [🇬🇧] Sets the `aria-owns` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-owns` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-owns` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaOwns? ariaOwns;
+  /// [🇬🇧] Sets the `aria-placeholder` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-placeholder` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-placeholder` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaPlaceholder? ariaPlaceholder;
+  /// [🇬🇧] Sets the `aria-posinset` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-posinset` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-posinset` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaPosInSet? ariaPosInSet;
+  /// [🇬🇧] Sets the `aria-pressed` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-pressed` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-pressed` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaPressed? ariaPressed;
+  /// [🇬🇧] Sets the `aria-readonly` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-readonly` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-readonly` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaReadOnly? ariaReadOnly;
+  /// [🇬🇧] Sets the `aria-relevant` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-relevant` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-relevant` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaRelevant? ariaRelevant;
+  /// [🇬🇧] Sets the `aria-required` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-required` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-required` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaRequired? ariaRequired;
+  /// [🇬🇧] Sets the `aria-roledescription` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-roledescription` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-roledescription` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaRoleDescription? ariaRoleDescription;
+  /// [🇬🇧] Sets the `aria-rowcount` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-rowcount` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-rowcount` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaRowCount? ariaRowCount;
+  /// [🇬🇧] Sets the `aria-rowindex` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-rowindex` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-rowindex` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaRowIndex? ariaRowIndex;
+  /// [🇬🇧] Sets the `aria-rowindextext` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-rowindextext` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-rowindextext` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaRowIndexText? ariaRowIndexText;
+  /// [🇬🇧] Sets the `aria-rowspan` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-rowspan` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-rowspan` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaRowSpan? ariaRowSpan;
+  /// [🇬🇧] Sets the `aria-selected` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-selected` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-selected` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaSelected? ariaSelected;
+  /// [🇬🇧] Sets the `aria-setsize` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-setsize` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-setsize` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaSetSize? ariaSetSize;
+  /// [🇬🇧] Sets the `aria-sort` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-sort` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-sort` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaSort? ariaSort;
+  /// [🇬🇧] Sets the `aria-valuemax` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-valuemax` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-valuemax` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaValueMax? ariaValueMax;
+  /// [🇬🇧] Sets the `aria-valuemin` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-valuemin` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-valuemin` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaValueMin? ariaValueMin;
+  /// [🇬🇧] Sets the `aria-valuenow` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-valuenow` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-valuenow` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaValueNow? ariaValueNow;
+  /// [🇬🇧] Sets the `aria-valuetext` accessibility attribute.
+  ///
+  /// [🇹🇷] `aria-valuetext` erişilebilirlik niteliğini ayarlar.
+  ///
+  /// [🇮🇳] `aria-valuetext` एक्सेसिबिलिटी एट्रिब्यूट सेट करता है।
   final HtmlAriaValueText? ariaValueText;
+  /// [🇬🇧] Sets the HTML `asvalue` attribute.
+  ///
+  /// [🇹🇷] HTML `asvalue` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `asvalue` एट्रिब्यूट सेट करता है।
   final HtmlAs? asValue;
+  /// [🇬🇧] Sets the HTML `async` attribute.
+  ///
+  /// [🇹🇷] HTML `async` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `async` एट्रिब्यूट सेट करता है।
   final HtmlAsync? async;
+  /// [🇬🇧] Sets the HTML `autocapitalize` attribute.
+  ///
+  /// [🇹🇷] HTML `autocapitalize` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `autocapitalize` एट्रिब्यूट सेट करता है।
   final HtmlAutoCapitalize? autoCapitalize;
+  /// [🇬🇧] Sets the HTML `autocomplete` attribute.
+  ///
+  /// [🇹🇷] HTML `autocomplete` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `autocomplete` एट्रिब्यूट सेट करता है।
   final HtmlAutoComplete? autoComplete;
+  /// [🇬🇧] Sets the HTML `autocorrect` attribute.
+  ///
+  /// [🇹🇷] HTML `autocorrect` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `autocorrect` एट्रिब्यूट सेट करता है।
   final HtmlAutoCorrect? autoCorrect;
+  /// [🇬🇧] Sets the HTML `autofocus` attribute.
+  ///
+  /// [🇹🇷] HTML `autofocus` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `autofocus` एट्रिब्यूट सेट करता है।
   final HtmlAutoFocus? autoFocus;
+  /// [🇬🇧] Sets the HTML `autoplay` attribute.
+  ///
+  /// [🇹🇷] HTML `autoplay` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `autoplay` एट्रिब्यूट सेट करता है।
   final HtmlAutoPlay? autoPlay;
+  /// [🇬🇧] Sets the HTML `axis` attribute.
+  ///
+  /// [🇹🇷] HTML `axis` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `axis` एट्रिब्यूट सेट करता है।
   final HtmlAxis? axis;
+  /// [🇬🇧] Sets the HTML `background` attribute.
+  ///
+  /// [🇹🇷] HTML `background` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `background` एट्रिब्यूट सेट करता है।
   final HtmlBackground? background;
+  /// [🇬🇧] Sets the HTML `bgcolor` attribute.
+  ///
+  /// [🇹🇷] HTML `bgcolor` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `bgcolor` एट्रिब्यूट सेट करता है।
   final HtmlBgColor? bgColor;
+  /// [🇬🇧] Sets the HTML `blocking` attribute.
+  ///
+  /// [🇹🇷] HTML `blocking` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `blocking` एट्रिब्यूट सेट करता है।
   final HtmlBlocking? blocking;
+  /// [🇬🇧] Sets the HTML `border` attribute.
+  ///
+  /// [🇹🇷] HTML `border` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `border` एट्रिब्यूट सेट करता है।
   final HtmlBorder? border;
+  /// [🇬🇧] Sets the HTML `bottommargin` attribute.
+  ///
+  /// [🇹🇷] HTML `bottommargin` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `bottommargin` एट्रिब्यूट सेट करता है।
   final HtmlBottomMargin? bottomMargin;
+  /// [🇬🇧] Sets the HTML `capture` attribute.
+  ///
+  /// [🇹🇷] HTML `capture` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `capture` एट्रिब्यूट सेट करता है।
   final HtmlCapture? capture;
+  /// [🇬🇧] Sets the HTML `charset` attribute.
+  ///
+  /// [🇹🇷] HTML `charset` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `charset` एट्रिब्यूट सेट करता है।
   final HtmlCharSet? charSet;
+  /// [🇬🇧] Sets the HTML `checked` attribute.
+  ///
+  /// [🇹🇷] HTML `checked` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `checked` एट्रिब्यूट सेट करता है।
   final HtmlChecked? checked;
+  /// [🇬🇧] Sets the HTML `cite` attribute.
+  ///
+  /// [🇹🇷] HTML `cite` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `cite` एट्रिब्यूट सेट करता है।
   final HtmlCite? cite;
+  /// [🇬🇧] Sets the HTML `classname` attribute.
+  ///
+  /// [🇹🇷] HTML `classname` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `classname` एट्रिब्यूट सेट करता है।
   final HtmlClass? className;
+  /// [🇬🇧] Sets the HTML `classid` attribute.
+  ///
+  /// [🇹🇷] HTML `classid` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `classid` एट्रिब्यूट सेट करता है।
   final HtmlClassId? classId;
+  /// [🇬🇧] Sets the HTML `clear` attribute.
+  ///
+  /// [🇹🇷] HTML `clear` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `clear` एट्रिब्यूट सेट करता है।
   final HtmlClear? clear;
+  /// [🇬🇧] Sets the HTML `closedby` attribute.
+  ///
+  /// [🇹🇷] HTML `closedby` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `closedby` एट्रिब्यूट सेट करता है।
   final HtmlClosedBy? closedBy;
+  /// [🇬🇧] Sets the HTML `codebase` attribute.
+  ///
+  /// [🇹🇷] HTML `codebase` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `codebase` एट्रिब्यूट सेट करता है।
   final HtmlCodebase? codebase;
+  /// [🇬🇧] Sets the HTML `codetype` attribute.
+  ///
+  /// [🇹🇷] HTML `codetype` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `codetype` एट्रिब्यूट सेट करता है।
   final HtmlCodetype? codetype;
+  /// [🇬🇧] Sets the HTML `color` attribute.
+  ///
+  /// [🇹🇷] HTML `color` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `color` एट्रिब्यूट सेट करता है।
   final HtmlColor? color;
+  /// [🇬🇧] Sets the HTML `colorspace` attribute.
+  ///
+  /// [🇹🇷] HTML `colorspace` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `colorspace` एट्रिब्यूट सेट करता है।
   final HtmlColorSpace? colorSpace;
+  /// [🇬🇧] Sets the HTML `cols` attribute.
+  ///
+  /// [🇹🇷] HTML `cols` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `cols` एट्रिब्यूट सेट करता है।
   final HtmlCols? cols;
+  /// [🇬🇧] Sets the HTML `colspan` attribute.
+  ///
+  /// [🇹🇷] HTML `colspan` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `colspan` एट्रिब्यूट सेट करता है।
   final HtmlColSpan? colSpan;
+  /// [🇬🇧] Sets the HTML `command` attribute.
+  ///
+  /// [🇹🇷] HTML `command` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `command` एट्रिब्यूट सेट करता है।
   final HtmlCommand? command;
+  /// [🇬🇧] Sets the HTML `commandfor` attribute.
+  ///
+  /// [🇹🇷] HTML `commandfor` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `commandfor` एट्रिब्यूट सेट करता है।
   final HtmlCommandFor? commandFor;
+  /// [🇬🇧] Sets the HTML `compact` attribute.
+  ///
+  /// [🇹🇷] HTML `compact` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `compact` एट्रिब्यूट सेट करता है।
   final HtmlCompact? compact;
+  /// [🇬🇧] Sets the HTML `content` attribute.
+  ///
+  /// [🇹🇷] HTML `content` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `content` एट्रिब्यूट सेट करता है।
   final HtmlContent? content;
+  /// [🇬🇧] Sets the HTML `contenteditable` attribute.
+  ///
+  /// [🇹🇷] HTML `contenteditable` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `contenteditable` एट्रिब्यूट सेट करता है।
   final HtmlContentEditable? contentEditable;
+  /// [🇬🇧] Sets the HTML `contextmenu` attribute.
+  ///
+  /// [🇹🇷] HTML `contextmenu` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `contextmenu` एट्रिब्यूट सेट करता है।
   final HtmlContextMenu? contextMenu;
+  /// [🇬🇧] Sets the HTML `controls` attribute.
+  ///
+  /// [🇹🇷] HTML `controls` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `controls` एट्रिब्यूट सेट करता है।
   final HtmlControls? controls;
+  /// [🇬🇧] Sets the HTML `controlslist` attribute.
+  ///
+  /// [🇹🇷] HTML `controlslist` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `controlslist` एट्रिब्यूट सेट करता है।
   final HtmlControlsList? controlsList;
+  /// [🇬🇧] Sets the HTML `coords` attribute.
+  ///
+  /// [🇹🇷] HTML `coords` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `coords` एट्रिब्यूट सेट करता है।
   final HtmlCoords? coords;
+  /// [🇬🇧] Sets the HTML `crossorigin` attribute.
+  ///
+  /// [🇹🇷] HTML `crossorigin` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `crossorigin` एट्रिब्यूट सेट करता है।
   final HtmlCrossOrigin? crossOrigin;
+  /// [🇬🇧] Sets the HTML `csp` attribute.
+  ///
+  /// [🇹🇷] HTML `csp` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `csp` एट्रिब्यूट सेट करता है।
   final HtmlCsp? csp;
+  /// [🇬🇧] Sets the HTML `customelementregistry` attribute.
+  ///
+  /// [🇹🇷] HTML `customelementregistry` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `customelementregistry` एट्रिब्यूट सेट करता है।
   final HtmlCustomElementRegistry? customElementRegistry;
+  /// [🇬🇧] Sets the HTML `data` attribute.
+  ///
+  /// [🇹🇷] HTML `data` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `data` एट्रिब्यूट सेट करता है।
   final HtmlData? data;
+  /// [🇬🇧] Sets the HTML `datetime` attribute.
+  ///
+  /// [🇹🇷] HTML `datetime` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `datetime` एट्रिब्यूट सेट करता है।
   final HtmlDateTime? dateTime;
+  /// [🇬🇧] Sets the HTML `declare` attribute.
+  ///
+  /// [🇹🇷] HTML `declare` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `declare` एट्रिब्यूट सेट करता है।
   final HtmlDeclare? declare;
+  /// [🇬🇧] Sets the HTML `decoding` attribute.
+  ///
+  /// [🇹🇷] HTML `decoding` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `decoding` एट्रिब्यूट सेट करता है।
   final HtmlDecoding? decoding;
+  /// [🇬🇧] Sets the HTML `defaultvalue` attribute.
+  ///
+  /// [🇹🇷] HTML `defaultvalue` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `defaultvalue` एट्रिब्यूट सेट करता है।
   final HtmlDefault? defaultValue;
+  /// [🇬🇧] Sets the HTML `defer` attribute.
+  ///
+  /// [🇹🇷] HTML `defer` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `defer` एट्रिब्यूट सेट करता है।
   final HtmlDefer? defer;
+  /// [🇬🇧] Sets the HTML `dir` attribute.
+  ///
+  /// [🇹🇷] HTML `dir` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `dir` एट्रिब्यूट सेट करता है।
   final HtmlDir? dir;
+  /// [🇬🇧] Sets the HTML `dirname` attribute.
+  ///
+  /// [🇹🇷] HTML `dirname` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `dirname` एट्रिब्यूट सेट करता है।
   final HtmlDirName? dirName;
+  /// [🇬🇧] Sets the HTML `disabled` attribute.
+  ///
+  /// [🇹🇷] HTML `disabled` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `disabled` एट्रिब्यूट सेट करता है।
   final HtmlDisabled? disabled;
+  /// [🇬🇧] Sets the HTML `disablepictureinpicture` attribute.
+  ///
+  /// [🇹🇷] HTML `disablepictureinpicture` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `disablepictureinpicture` एट्रिब्यूट सेट करता है।
   final HtmlDisablePictureInPicture? disablePictureInPicture;
+  /// [🇬🇧] Sets the HTML `disableremoteplayback` attribute.
+  ///
+  /// [🇹🇷] HTML `disableremoteplayback` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `disableremoteplayback` एट्रिब्यूट सेट करता है।
   final HtmlDisableRemotePlayback? disableRemotePlayback;
+  /// [🇬🇧] Sets the HTML `download` attribute.
+  ///
+  /// [🇹🇷] HTML `download` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `download` एट्रिब्यूट सेट करता है।
   final HtmlDownload? download;
+  /// [🇬🇧] Sets the HTML `draggable` attribute.
+  ///
+  /// [🇹🇷] HTML `draggable` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `draggable` एट्रिब्यूट सेट करता है।
   final HtmlDraggable? draggable;
+  /// [🇬🇧] Sets the HTML `dropzone` attribute.
+  ///
+  /// [🇹🇷] HTML `dropzone` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `dropzone` एट्रिब्यूट सेट करता है।
   final HtmlDropZone? dropZone;
+  /// [🇬🇧] Sets the HTML `enctype` attribute.
+  ///
+  /// [🇹🇷] HTML `enctype` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `enctype` एट्रिब्यूट सेट करता है।
   final HtmlEncType? encType;
+  /// [🇬🇧] Sets the HTML `enterkeyhint` attribute.
+  ///
+  /// [🇹🇷] HTML `enterkeyhint` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `enterkeyhint` एट्रिब्यूट सेट करता है।
   final HtmlEnterKeyHint? enterKeyHint;
+  /// [🇬🇧] Sets the HTML `exportparts` attribute.
+  ///
+  /// [🇹🇷] HTML `exportparts` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `exportparts` एट्रिब्यूट सेट करता है।
   final HtmlExportParts? exportParts;
+  /// [🇬🇧] Sets the HTML `fetchpriority` attribute.
+  ///
+  /// [🇹🇷] HTML `fetchpriority` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `fetchpriority` एट्रिब्यूट सेट करता है।
   final HtmlFetchPriority? fetchPriority;
+  /// [🇬🇧] Sets the HTML `htmlfor` attribute.
+  ///
+  /// [🇹🇷] HTML `htmlfor` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `htmlfor` एट्रिब्यूट सेट करता है।
   final HtmlFor? htmlFor;
+  /// [🇬🇧] Sets the HTML `form` attribute.
+  ///
+  /// [🇹🇷] HTML `form` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `form` एट्रिब्यूट सेट करता है।
   final HtmlForm? form;
+  /// [🇬🇧] Sets the HTML `formaction` attribute.
+  ///
+  /// [🇹🇷] HTML `formaction` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `formaction` एट्रिब्यूट सेट करता है।
   final HtmlFormAction? formAction;
+  /// [🇬🇧] Sets the HTML `formenctype` attribute.
+  ///
+  /// [🇹🇷] HTML `formenctype` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `formenctype` एट्रिब्यूट सेट करता है।
   final HtmlFormEncType? formEncType;
+  /// [🇬🇧] Sets the HTML `formmethod` attribute.
+  ///
+  /// [🇹🇷] HTML `formmethod` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `formmethod` एट्रिब्यूट सेट करता है।
   final HtmlFormMethod? formMethod;
+  /// [🇬🇧] Sets the HTML `formnovalidate` attribute.
+  ///
+  /// [🇹🇷] HTML `formnovalidate` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `formnovalidate` एट्रिब्यूट सेट करता है।
   final HtmlFormNoValidate? formNoValidate;
+  /// [🇬🇧] Sets the HTML `formtarget` attribute.
+  ///
+  /// [🇹🇷] HTML `formtarget` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `formtarget` एट्रिब्यूट सेट करता है।
   final HtmlFormTarget? formTarget;
+  /// [🇬🇧] Sets the HTML `headers` attribute.
+  ///
+  /// [🇹🇷] HTML `headers` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `headers` एट्रिब्यूट सेट करता है।
   final HtmlHeaders? headers;
+  /// [🇬🇧] Sets the HTML `headingoffset` attribute.
+  ///
+  /// [🇹🇷] HTML `headingoffset` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `headingoffset` एट्रिब्यूट सेट करता है।
   final HtmlHeadingOffset? headingOffset;
+  /// [🇬🇧] Sets the HTML `headingreset` attribute.
+  ///
+  /// [🇹🇷] HTML `headingreset` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `headingreset` एट्रिब्यूट सेट करता है।
   final HtmlHeadingReset? headingReset;
+  /// [🇬🇧] Sets the HTML `height` attribute.
+  ///
+  /// [🇹🇷] HTML `height` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `height` एट्रिब्यूट सेट करता है।
   final HtmlHeight? height;
+  /// [🇬🇧] Sets the HTML `hidden` attribute.
+  ///
+  /// [🇹🇷] HTML `hidden` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `hidden` एट्रिब्यूट सेट करता है।
   final HtmlHidden? hidden;
+  /// [🇬🇧] Sets the HTML `high` attribute.
+  ///
+  /// [🇹🇷] HTML `high` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `high` एट्रिब्यूट सेट करता है।
   final HtmlHigh? high;
+  /// [🇬🇧] Sets the HTML `href` attribute.
+  ///
+  /// [🇹🇷] HTML `href` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `href` एट्रिब्यूट सेट करता है।
   final HtmlHref? href;
+  /// [🇬🇧] Sets the HTML `hreflang` attribute.
+  ///
+  /// [🇹🇷] HTML `hreflang` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `hreflang` एट्रिब्यूट सेट करता है।
   final HtmlHrefLang? hrefLang;
+  /// [🇬🇧] Sets the HTML `httpequiv` attribute.
+  ///
+  /// [🇹🇷] HTML `httpequiv` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `httpequiv` एट्रिब्यूट सेट करता है।
   final HtmlHttpEquiv? httpEquiv;
+  /// [🇬🇧] Sets the HTML `id` attribute.
+  ///
+  /// [🇹🇷] HTML `id` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `id` एट्रिब्यूट सेट करता है।
   final HtmlId? id;
+  /// [🇬🇧] Sets the HTML `imagesizes` attribute.
+  ///
+  /// [🇹🇷] HTML `imagesizes` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `imagesizes` एट्रिब्यूट सेट करता है।
   final HtmlImageSizes? imageSizes;
+  /// [🇬🇧] Sets the HTML `imagesrcset` attribute.
+  ///
+  /// [🇹🇷] HTML `imagesrcset` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `imagesrcset` एट्रिब्यूट सेट करता है।
   final HtmlImageSrcset? imageSrcset;
+  /// [🇬🇧] Sets the HTML `importance` attribute.
+  ///
+  /// [🇹🇷] HTML `importance` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `importance` एट्रिब्यूट सेट करता है।
   final HtmlImportance? importance;
+  /// [🇬🇧] Sets the HTML `inert` attribute.
+  ///
+  /// [🇹🇷] HTML `inert` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `inert` एट्रिब्यूट सेट करता है।
   final HtmlInert? inert;
+  /// [🇬🇧] Sets the HTML `inputmode` attribute.
+  ///
+  /// [🇹🇷] HTML `inputmode` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `inputmode` एट्रिब्यूट सेट करता है।
   final HtmlInputMode? inputMode;
+  /// [🇬🇧] Sets the HTML `integrity` attribute.
+  ///
+  /// [🇹🇷] HTML `integrity` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `integrity` एट्रिब्यूट सेट करता है।
   final HtmlIntegrity? integrity;
+  /// [🇬🇧] Sets the HTML `intrinsicsize` attribute.
+  ///
+  /// [🇹🇷] HTML `intrinsicsize` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `intrinsicsize` एट्रिब्यूट सेट करता है।
   final HtmlIntrinsicSize? intrinsicSize;
+  /// [🇬🇧] Sets the HTML `isvalue` attribute.
+  ///
+  /// [🇹🇷] HTML `isvalue` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `isvalue` एट्रिब्यूट सेट करता है।
   final HtmlIs? isValue;
+  /// [🇬🇧] Sets the HTML `ismap` attribute.
+  ///
+  /// [🇹🇷] HTML `ismap` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `ismap` एट्रिब्यूट सेट करता है।
   final HtmlIsMap? isMap;
+  /// [🇬🇧] Sets the HTML `itemid` attribute.
+  ///
+  /// [🇹🇷] HTML `itemid` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `itemid` एट्रिब्यूट सेट करता है।
   final HtmlItemId? itemId;
+  /// [🇬🇧] Sets the HTML `itemprop` attribute.
+  ///
+  /// [🇹🇷] HTML `itemprop` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `itemprop` एट्रिब्यूट सेट करता है।
   final HtmlItemProp? itemProp;
+  /// [🇬🇧] Sets the HTML `itemref` attribute.
+  ///
+  /// [🇹🇷] HTML `itemref` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `itemref` एट्रिब्यूट सेट करता है।
   final HtmlItemRef? itemRef;
+  /// [🇬🇧] Sets the HTML `itemscope` attribute.
+  ///
+  /// [🇹🇷] HTML `itemscope` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `itemscope` एट्रिब्यूट सेट करता है।
   final HtmlItemScope? itemScope;
+  /// [🇬🇧] Sets the HTML `itemtype` attribute.
+  ///
+  /// [🇹🇷] HTML `itemtype` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `itemtype` एट्रिब्यूट सेट करता है।
   final HtmlItemType? itemType;
+  /// [🇬🇧] Sets the HTML `kind` attribute.
+  ///
+  /// [🇹🇷] HTML `kind` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `kind` एट्रिब्यूट सेट करता है।
   final HtmlKind? kind;
+  /// [🇬🇧] Sets the HTML `label` attribute.
+  ///
+  /// [🇹🇷] HTML `label` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `label` एट्रिब्यूट सेट करता है।
   final HtmlLabel? label;
+  /// [🇬🇧] Sets the HTML `lang` attribute.
+  ///
+  /// [🇹🇷] HTML `lang` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `lang` एट्रिब्यूट सेट करता है।
   final HtmlLang? lang;
+  /// [🇬🇧] Sets the HTML `leftmargin` attribute.
+  ///
+  /// [🇹🇷] HTML `leftmargin` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `leftmargin` एट्रिब्यूट सेट करता है।
   final HtmlLeftMargin? leftMargin;
+  /// [🇬🇧] Sets the HTML `link` attribute.
+  ///
+  /// [🇹🇷] HTML `link` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `link` एट्रिब्यूट सेट करता है।
   final HtmlLink? link;
+  /// [🇬🇧] Sets the HTML `list` attribute.
+  ///
+  /// [🇹🇷] HTML `list` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `list` एट्रिब्यूट सेट करता है।
   final HtmlList? list;
+  /// [🇬🇧] Sets the HTML `loading` attribute.
+  ///
+  /// [🇹🇷] HTML `loading` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `loading` एट्रिब्यूट सेट करता है।
   final HtmlLoading? loading;
+  /// [🇬🇧] Sets the HTML `loop` attribute.
+  ///
+  /// [🇹🇷] HTML `loop` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `loop` एट्रिब्यूट सेट करता है।
   final HtmlLoop? loop;
+  /// [🇬🇧] Sets the HTML `low` attribute.
+  ///
+  /// [🇹🇷] HTML `low` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `low` एट्रिब्यूट सेट करता है।
   final HtmlLow? low;
+  /// [🇬🇧] Sets the HTML `manifest` attribute.
+  ///
+  /// [🇹🇷] HTML `manifest` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `manifest` एट्रिब्यूट सेट करता है।
   final HtmlManifest? manifest;
+  /// [🇬🇧] Sets the HTML `max` attribute.
+  ///
+  /// [🇹🇷] HTML `max` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `max` एट्रिब्यूट सेट करता है।
   final HtmlMax? max;
+  /// [🇬🇧] Sets the HTML `maxlength` attribute.
+  ///
+  /// [🇹🇷] HTML `maxlength` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `maxlength` एट्रिब्यूट सेट करता है।
   final HtmlMaxLength? maxLength;
+  /// [🇬🇧] Sets the HTML `media` attribute.
+  ///
+  /// [🇹🇷] HTML `media` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `media` एट्रिब्यूट सेट करता है।
   final HtmlMedia? media;
+  /// [🇬🇧] Sets the HTML `mediagroup` attribute.
+  ///
+  /// [🇹🇷] HTML `mediagroup` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `mediagroup` एट्रिब्यूट सेट करता है।
   final HtmlMediaGroup? mediaGroup;
+  /// [🇬🇧] Sets the HTML `method` attribute.
+  ///
+  /// [🇹🇷] HTML `method` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `method` एट्रिब्यूट सेट करता है।
   final HtmlMethod? method;
+  /// [🇬🇧] Sets the HTML `min` attribute.
+  ///
+  /// [🇹🇷] HTML `min` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `min` एट्रिब्यूट सेट करता है।
   final HtmlMin? min;
+  /// [🇬🇧] Sets the HTML `minlength` attribute.
+  ///
+  /// [🇹🇷] HTML `minlength` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `minlength` एट्रिब्यूट सेट करता है।
   final HtmlMinLength? minLength;
+  /// [🇬🇧] Sets the HTML `mozopaque` attribute.
+  ///
+  /// [🇹🇷] HTML `mozopaque` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `mozopaque` एट्रिब्यूट सेट करता है।
   final HtmlMozOpaque? mozOpaque;
+  /// [🇬🇧] Sets the HTML `multiple` attribute.
+  ///
+  /// [🇹🇷] HTML `multiple` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `multiple` एट्रिब्यूट सेट करता है।
   final HtmlMultiple? multiple;
+  /// [🇬🇧] Sets the HTML `muted` attribute.
+  ///
+  /// [🇹🇷] HTML `muted` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `muted` एट्रिब्यूट सेट करता है।
   final HtmlMuted? muted;
+  /// [🇬🇧] Sets the HTML `name` attribute.
+  ///
+  /// [🇹🇷] HTML `name` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `name` एट्रिब्यूट सेट करता है।
   final HtmlName? name;
+  /// [🇬🇧] Sets the HTML `nomodule` attribute.
+  ///
+  /// [🇹🇷] HTML `nomodule` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `nomodule` एट्रिब्यूट सेट करता है।
   final HtmlNoModule? noModule;
+  /// [🇬🇧] Sets the HTML `nonce` attribute.
+  ///
+  /// [🇹🇷] HTML `nonce` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `nonce` एट्रिब्यूट सेट करता है।
   final HtmlNonce? nonce;
+  /// [🇬🇧] Sets the HTML `noshade` attribute.
+  ///
+  /// [🇹🇷] HTML `noshade` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `noshade` एट्रिब्यूट सेट करता है।
   final HtmlNoShade? noShade;
+  /// [🇬🇧] Sets the HTML `novalidate` attribute.
+  ///
+  /// [🇹🇷] HTML `novalidate` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `novalidate` एट्रिब्यूट सेट करता है।
   final HtmlNoValidate? noValidate;
+  /// [🇬🇧] Sets the HTML `nowrap` attribute.
+  ///
+  /// [🇹🇷] HTML `nowrap` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `nowrap` एट्रिब्यूट सेट करता है।
   final HtmlNoWrap? noWrap;
+  /// [🇬🇧] Attaches a DOM `abort` event callback.
+  ///
+  /// [🇹🇷] DOM `abort` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `abort` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnAbort? onAbort;
+  /// [🇬🇧] Attaches a DOM `afterprint` event callback.
+  ///
+  /// [🇹🇷] DOM `afterprint` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `afterprint` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnAfterPrint? onAfterPrint;
+  /// [🇬🇧] Attaches a DOM `auxclick` event callback.
+  ///
+  /// [🇹🇷] DOM `auxclick` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `auxclick` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnAuxClick? onAuxClick;
+  /// [🇬🇧] Attaches a DOM `beforeinput` event callback.
+  ///
+  /// [🇹🇷] DOM `beforeinput` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `beforeinput` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnBeforeInput? onBeforeInput;
+  /// [🇬🇧] Attaches a DOM `beforematch` event callback.
+  ///
+  /// [🇹🇷] DOM `beforematch` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `beforematch` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnBeforeMatch? onBeforeMatch;
+  /// [🇬🇧] Attaches a DOM `beforeprint` event callback.
+  ///
+  /// [🇹🇷] DOM `beforeprint` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `beforeprint` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnBeforePrint? onBeforePrint;
+  /// [🇬🇧] Attaches a DOM `beforetoggle` event callback.
+  ///
+  /// [🇹🇷] DOM `beforetoggle` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `beforetoggle` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnBeforeToggle? onBeforeToggle;
+  /// [🇬🇧] Attaches a DOM `beforeunload` event callback.
+  ///
+  /// [🇹🇷] DOM `beforeunload` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `beforeunload` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnBeforeUnload? onBeforeUnload;
+  /// [🇬🇧] Attaches a DOM `blur` event callback.
+  ///
+  /// [🇹🇷] DOM `blur` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `blur` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnBlur? onBlur;
+  /// [🇬🇧] Attaches a DOM `cancel` event callback.
+  ///
+  /// [🇹🇷] DOM `cancel` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `cancel` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnCancel? onCancel;
+  /// [🇬🇧] Attaches a DOM `canplay` event callback.
+  ///
+  /// [🇹🇷] DOM `canplay` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `canplay` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnCanPlay? onCanPlay;
+  /// [🇬🇧] Attaches a DOM `canplaythrough` event callback.
+  ///
+  /// [🇹🇷] DOM `canplaythrough` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `canplaythrough` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnCanPlayThrough? onCanPlayThrough;
+  /// [🇬🇧] Attaches a DOM `change` event callback.
+  ///
+  /// [🇹🇷] DOM `change` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `change` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnChange? onChange;
+  /// [🇬🇧] Attaches a DOM `click` event callback.
+  ///
+  /// [🇹🇷] DOM `click` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `click` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnClick? onClick;
+  /// [🇬🇧] Attaches a DOM `close` event callback.
+  ///
+  /// [🇹🇷] DOM `close` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `close` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnClose? onClose;
+  /// [🇬🇧] Attaches a DOM `command` event callback.
+  ///
+  /// [🇹🇷] DOM `command` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `command` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnCommand? onCommand;
+  /// [🇬🇧] Attaches a DOM `contextlost` event callback.
+  ///
+  /// [🇹🇷] DOM `contextlost` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `contextlost` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnContextLost? onContextLost;
+  /// [🇬🇧] Attaches a DOM `contextmenu` event callback.
+  ///
+  /// [🇹🇷] DOM `contextmenu` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `contextmenu` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnContextMenu? onContextMenu;
+  /// [🇬🇧] Attaches a DOM `contextrestored` event callback.
+  ///
+  /// [🇹🇷] DOM `contextrestored` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `contextrestored` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnContextRestored? onContextRestored;
+  /// [🇬🇧] Attaches a DOM `copy` event callback.
+  ///
+  /// [🇹🇷] DOM `copy` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `copy` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnCopy? onCopy;
+  /// [🇬🇧] Attaches a DOM `cuechange` event callback.
+  ///
+  /// [🇹🇷] DOM `cuechange` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `cuechange` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnCueChange? onCueChange;
+  /// [🇬🇧] Attaches a DOM `cut` event callback.
+  ///
+  /// [🇹🇷] DOM `cut` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `cut` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnCut? onCut;
+  /// [🇬🇧] Attaches a DOM `dblclick` event callback.
+  ///
+  /// [🇹🇷] DOM `dblclick` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `dblclick` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnDblClick? onDblClick;
+  /// [🇬🇧] Attaches a DOM `drag` event callback.
+  ///
+  /// [🇹🇷] DOM `drag` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `drag` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnDrag? onDrag;
+  /// [🇬🇧] Attaches a DOM `dragend` event callback.
+  ///
+  /// [🇹🇷] DOM `dragend` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `dragend` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnDragEnd? onDragEnd;
+  /// [🇬🇧] Attaches a DOM `dragenter` event callback.
+  ///
+  /// [🇹🇷] DOM `dragenter` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `dragenter` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnDragEnter? onDragEnter;
+  /// [🇬🇧] Attaches a DOM `dragleave` event callback.
+  ///
+  /// [🇹🇷] DOM `dragleave` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `dragleave` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnDragLeave? onDragLeave;
+  /// [🇬🇧] Attaches a DOM `dragover` event callback.
+  ///
+  /// [🇹🇷] DOM `dragover` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `dragover` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnDragOver? onDragOver;
+  /// [🇬🇧] Attaches a DOM `dragstart` event callback.
+  ///
+  /// [🇹🇷] DOM `dragstart` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `dragstart` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnDragStart? onDragStart;
+  /// [🇬🇧] Attaches a DOM `drop` event callback.
+  ///
+  /// [🇹🇷] DOM `drop` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `drop` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnDrop? onDrop;
+  /// [🇬🇧] Attaches a DOM `durationchange` event callback.
+  ///
+  /// [🇹🇷] DOM `durationchange` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `durationchange` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnDurationChange? onDurationChange;
+  /// [🇬🇧] Attaches a DOM `emptied` event callback.
+  ///
+  /// [🇹🇷] DOM `emptied` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `emptied` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnEmptied? onEmptied;
+  /// [🇬🇧] Attaches a DOM `ended` event callback.
+  ///
+  /// [🇹🇷] DOM `ended` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `ended` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnEnded? onEnded;
+  /// [🇬🇧] Attaches a DOM `error` event callback.
+  ///
+  /// [🇹🇷] DOM `error` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `error` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnError? onError;
+  /// [🇬🇧] Attaches a DOM `focus` event callback.
+  ///
+  /// [🇹🇷] DOM `focus` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `focus` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnFocus? onFocus;
+  /// [🇬🇧] Attaches a DOM `formchange` event callback.
+  ///
+  /// [🇹🇷] DOM `formchange` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `formchange` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnFormChange? onFormChange;
+  /// [🇬🇧] Attaches a DOM `formdata` event callback.
+  ///
+  /// [🇹🇷] DOM `formdata` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `formdata` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnFormData? onFormData;
+  /// [🇬🇧] Attaches a DOM `forminput` event callback.
+  ///
+  /// [🇹🇷] DOM `forminput` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `forminput` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnFormInput? onFormInput;
+  /// [🇬🇧] Attaches a DOM `hashchange` event callback.
+  ///
+  /// [🇹🇷] DOM `hashchange` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `hashchange` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnHashChange? onHashChange;
+  /// [🇬🇧] Attaches a DOM `input` event callback.
+  ///
+  /// [🇹🇷] DOM `input` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `input` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnInput? onInput;
+  /// [🇬🇧] Attaches a DOM `invalid` event callback.
+  ///
+  /// [🇹🇷] DOM `invalid` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `invalid` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnInvalid? onInvalid;
+  /// [🇬🇧] Attaches a DOM `keydown` event callback.
+  ///
+  /// [🇹🇷] DOM `keydown` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `keydown` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnKeyDown? onKeyDown;
+  /// [🇬🇧] Attaches a DOM `keypress` event callback.
+  ///
+  /// [🇹🇷] DOM `keypress` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `keypress` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnKeyPress? onKeyPress;
+  /// [🇬🇧] Attaches a DOM `keyup` event callback.
+  ///
+  /// [🇹🇷] DOM `keyup` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `keyup` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnKeyUp? onKeyUp;
+  /// [🇬🇧] Attaches a DOM `languagechange` event callback.
+  ///
+  /// [🇹🇷] DOM `languagechange` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `languagechange` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnLanguageChange? onLanguageChange;
+  /// [🇬🇧] Attaches a DOM `load` event callback.
+  ///
+  /// [🇹🇷] DOM `load` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `load` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnLoad? onLoad;
+  /// [🇬🇧] Attaches a DOM `loadeddata` event callback.
+  ///
+  /// [🇹🇷] DOM `loadeddata` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `loadeddata` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnLoadedData? onLoadedData;
+  /// [🇬🇧] Attaches a DOM `loadedmetadata` event callback.
+  ///
+  /// [🇹🇷] DOM `loadedmetadata` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `loadedmetadata` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnLoadedMetadata? onLoadedMetadata;
+  /// [🇬🇧] Attaches a DOM `loadstart` event callback.
+  ///
+  /// [🇹🇷] DOM `loadstart` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `loadstart` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnLoadStart? onLoadStart;
+  /// [🇬🇧] Attaches a DOM `message` event callback.
+  ///
+  /// [🇹🇷] DOM `message` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `message` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnMessage? onMessage;
+  /// [🇬🇧] Attaches a DOM `messageerror` event callback.
+  ///
+  /// [🇹🇷] DOM `messageerror` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `messageerror` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnMessageError? onMessageError;
+  /// [🇬🇧] Attaches a DOM `mousedown` event callback.
+  ///
+  /// [🇹🇷] DOM `mousedown` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `mousedown` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnMouseDown? onMouseDown;
+  /// [🇬🇧] Attaches a DOM `mouseenter` event callback.
+  ///
+  /// [🇹🇷] DOM `mouseenter` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `mouseenter` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnMouseEnter? onMouseEnter;
+  /// [🇬🇧] Attaches a DOM `mouseleave` event callback.
+  ///
+  /// [🇹🇷] DOM `mouseleave` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `mouseleave` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnMouseLeave? onMouseLeave;
+  /// [🇬🇧] Attaches a DOM `mousemove` event callback.
+  ///
+  /// [🇹🇷] DOM `mousemove` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `mousemove` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnMouseMove? onMouseMove;
+  /// [🇬🇧] Attaches a DOM `mouseout` event callback.
+  ///
+  /// [🇹🇷] DOM `mouseout` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `mouseout` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnMouseOut? onMouseOut;
+  /// [🇬🇧] Attaches a DOM `mouseover` event callback.
+  ///
+  /// [🇹🇷] DOM `mouseover` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `mouseover` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnMouseOver? onMouseOver;
+  /// [🇬🇧] Attaches a DOM `mouseup` event callback.
+  ///
+  /// [🇹🇷] DOM `mouseup` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `mouseup` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnMouseUp? onMouseUp;
+  /// [🇬🇧] Attaches a DOM `mousewheel` event callback.
+  ///
+  /// [🇹🇷] DOM `mousewheel` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `mousewheel` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnMouseWheel? onMouseWheel;
+  /// [🇬🇧] Attaches a DOM `offline` event callback.
+  ///
+  /// [🇹🇷] DOM `offline` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `offline` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnOffline? onOffline;
+  /// [🇬🇧] Attaches a DOM `online` event callback.
+  ///
+  /// [🇹🇷] DOM `online` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `online` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnOnline? onOnline;
+  /// [🇬🇧] Attaches a DOM `pagehide` event callback.
+  ///
+  /// [🇹🇷] DOM `pagehide` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `pagehide` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnPageHide? onPageHide;
+  /// [🇬🇧] Attaches a DOM `pagereveal` event callback.
+  ///
+  /// [🇹🇷] DOM `pagereveal` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `pagereveal` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnPageReveal? onPageReveal;
+  /// [🇬🇧] Attaches a DOM `pageshow` event callback.
+  ///
+  /// [🇹🇷] DOM `pageshow` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `pageshow` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnPageShow? onPageShow;
+  /// [🇬🇧] Attaches a DOM `pageswap` event callback.
+  ///
+  /// [🇹🇷] DOM `pageswap` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `pageswap` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnPageSwap? onPageSwap;
+  /// [🇬🇧] Attaches a DOM `paste` event callback.
+  ///
+  /// [🇹🇷] DOM `paste` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `paste` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnPaste? onPaste;
+  /// [🇬🇧] Attaches a DOM `pause` event callback.
+  ///
+  /// [🇹🇷] DOM `pause` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `pause` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnPause? onPause;
+  /// [🇬🇧] Attaches a DOM `play` event callback.
+  ///
+  /// [🇹🇷] DOM `play` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `play` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnPlay? onPlay;
+  /// [🇬🇧] Attaches a DOM `playing` event callback.
+  ///
+  /// [🇹🇷] DOM `playing` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `playing` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnPlaying? onPlaying;
+  /// [🇬🇧] Attaches a DOM `pointercancel` event callback.
+  ///
+  /// [🇹🇷] DOM `pointercancel` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `pointercancel` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnPointerCancel? onPointerCancel;
+  /// [🇬🇧] Attaches a DOM `pointerdown` event callback.
+  ///
+  /// [🇹🇷] DOM `pointerdown` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `pointerdown` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnPointerDown? onPointerDown;
+  /// [🇬🇧] Attaches a DOM `pointerenter` event callback.
+  ///
+  /// [🇹🇷] DOM `pointerenter` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `pointerenter` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnPointerEnter? onPointerEnter;
+  /// [🇬🇧] Attaches a DOM `pointerleave` event callback.
+  ///
+  /// [🇹🇷] DOM `pointerleave` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `pointerleave` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnPointerLeave? onPointerLeave;
+  /// [🇬🇧] Attaches a DOM `pointerlockchange` event callback.
+  ///
+  /// [🇹🇷] DOM `pointerlockchange` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `pointerlockchange` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnPointerLockChange? onPointerLockChange;
+  /// [🇬🇧] Attaches a DOM `pointerlockerror` event callback.
+  ///
+  /// [🇹🇷] DOM `pointerlockerror` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `pointerlockerror` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnPointerLockError? onPointerLockError;
+  /// [🇬🇧] Attaches a DOM `pointermove` event callback.
+  ///
+  /// [🇹🇷] DOM `pointermove` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `pointermove` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnPointerMove? onPointerMove;
+  /// [🇬🇧] Attaches a DOM `pointerout` event callback.
+  ///
+  /// [🇹🇷] DOM `pointerout` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `pointerout` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnPointerOut? onPointerOut;
+  /// [🇬🇧] Attaches a DOM `pointerover` event callback.
+  ///
+  /// [🇹🇷] DOM `pointerover` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `pointerover` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnPointerOver? onPointerOver;
+  /// [🇬🇧] Attaches a DOM `pointerup` event callback.
+  ///
+  /// [🇹🇷] DOM `pointerup` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `pointerup` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnPointerUp? onPointerUp;
+  /// [🇬🇧] Attaches a DOM `popstate` event callback.
+  ///
+  /// [🇹🇷] DOM `popstate` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `popstate` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnPopState? onPopState;
+  /// [🇬🇧] Attaches a DOM `progress` event callback.
+  ///
+  /// [🇹🇷] DOM `progress` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `progress` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnProgress? onProgress;
+  /// [🇬🇧] Attaches a DOM `ratechange` event callback.
+  ///
+  /// [🇹🇷] DOM `ratechange` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `ratechange` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnRateChange? onRateChange;
+  /// [🇬🇧] Attaches a DOM `readystatechange` event callback.
+  ///
+  /// [🇹🇷] DOM `readystatechange` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `readystatechange` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnReadyStateChange? onReadyStateChange;
+  /// [🇬🇧] Attaches a DOM `redo` event callback.
+  ///
+  /// [🇹🇷] DOM `redo` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `redo` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnRedo? onRedo;
+  /// [🇬🇧] Attaches a DOM `rejectionhandled` event callback.
+  ///
+  /// [🇹🇷] DOM `rejectionhandled` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `rejectionhandled` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnRejectionHandled? onRejectionHandled;
+  /// [🇬🇧] Attaches a DOM `reset` event callback.
+  ///
+  /// [🇹🇷] DOM `reset` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `reset` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnReset? onReset;
+  /// [🇬🇧] Attaches a DOM `resize` event callback.
+  ///
+  /// [🇹🇷] DOM `resize` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `resize` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnResize? onResize;
+  /// [🇬🇧] Attaches a DOM `scroll` event callback.
+  ///
+  /// [🇹🇷] DOM `scroll` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `scroll` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnScroll? onScroll;
+  /// [🇬🇧] Attaches a DOM `scrollend` event callback.
+  ///
+  /// [🇹🇷] DOM `scrollend` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `scrollend` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnScrollEnd? onScrollEnd;
+  /// [🇬🇧] Attaches a DOM `securitypolicyviolation` event callback.
+  ///
+  /// [🇹🇷] DOM `securitypolicyviolation` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `securitypolicyviolation` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnSecurityPolicyViolation? onSecurityPolicyViolation;
+  /// [🇬🇧] Attaches a DOM `seeked` event callback.
+  ///
+  /// [🇹🇷] DOM `seeked` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `seeked` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnSeeked? onSeeked;
+  /// [🇬🇧] Attaches a DOM `seeking` event callback.
+  ///
+  /// [🇹🇷] DOM `seeking` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `seeking` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnSeeking? onSeeking;
+  /// [🇬🇧] Attaches a DOM `select` event callback.
+  ///
+  /// [🇹🇷] DOM `select` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `select` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnSelect? onSelect;
+  /// [🇬🇧] Attaches a DOM `show` event callback.
+  ///
+  /// [🇹🇷] DOM `show` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `show` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnShow? onShow;
+  /// [🇬🇧] Attaches a DOM `slotchange` event callback.
+  ///
+  /// [🇹🇷] DOM `slotchange` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `slotchange` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnSlotChange? onSlotChange;
+  /// [🇬🇧] Attaches a DOM `stalled` event callback.
+  ///
+  /// [🇹🇷] DOM `stalled` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `stalled` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnStalled? onStalled;
+  /// [🇬🇧] Attaches a DOM `storage` event callback.
+  ///
+  /// [🇹🇷] DOM `storage` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `storage` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnStorage? onStorage;
+  /// [🇬🇧] Attaches a DOM `submit` event callback.
+  ///
+  /// [🇹🇷] DOM `submit` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `submit` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnSubmit? onSubmit;
+  /// [🇬🇧] Attaches a DOM `suspend` event callback.
+  ///
+  /// [🇹🇷] DOM `suspend` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `suspend` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnSuspend? onSuspend;
+  /// [🇬🇧] Attaches a DOM `timeupdate` event callback.
+  ///
+  /// [🇹🇷] DOM `timeupdate` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `timeupdate` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnTimeUpdate? onTimeUpdate;
+  /// [🇬🇧] Attaches a DOM `toggle` event callback.
+  ///
+  /// [🇹🇷] DOM `toggle` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `toggle` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnToggle? onToggle;
+  /// [🇬🇧] Attaches a DOM `undo` event callback.
+  ///
+  /// [🇹🇷] DOM `undo` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `undo` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnUndo? onUndo;
+  /// [🇬🇧] Attaches a DOM `unhandledrejection` event callback.
+  ///
+  /// [🇹🇷] DOM `unhandledrejection` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `unhandledrejection` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnUnhandledRejection? onUnhandledRejection;
+  /// [🇬🇧] Attaches a DOM `unload` event callback.
+  ///
+  /// [🇹🇷] DOM `unload` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `unload` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnUnload? onUnload;
+  /// [🇬🇧] Attaches a DOM `volumechange` event callback.
+  ///
+  /// [🇹🇷] DOM `volumechange` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `volumechange` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnVolumeChange? onVolumeChange;
+  /// [🇬🇧] Attaches a DOM `waiting` event callback.
+  ///
+  /// [🇹🇷] DOM `waiting` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `waiting` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnWaiting? onWaiting;
+  /// [🇬🇧] Attaches a DOM `wheel` event callback.
+  ///
+  /// [🇹🇷] DOM `wheel` olay dinleyicisini bağlar.
+  ///
+  /// [🇮🇳] DOM `wheel` इवेंट कॉलबैक जोड़ता है।
   final HtmlOnWheel? onWheel;
+  /// [🇬🇧] Sets the HTML `open` attribute.
+  ///
+  /// [🇹🇷] HTML `open` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `open` एट्रिब्यूट सेट करता है।
   final HtmlOpen? open;
+  /// [🇬🇧] Sets the HTML `optimum` attribute.
+  ///
+  /// [🇹🇷] HTML `optimum` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `optimum` एट्रिब्यूट सेट करता है।
   final HtmlOptimum? optimum;
+  /// [🇬🇧] Sets the HTML `part` attribute.
+  ///
+  /// [🇹🇷] HTML `part` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `part` एट्रिब्यूट सेट करता है।
   final HtmlPart? part;
+  /// [🇬🇧] Sets the HTML `pattern` attribute.
+  ///
+  /// [🇹🇷] HTML `pattern` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `pattern` एट्रिब्यूट सेट करता है।
   final HtmlPattern? pattern;
+  /// [🇬🇧] Sets the HTML `ping` attribute.
+  ///
+  /// [🇹🇷] HTML `ping` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `ping` एट्रिब्यूट सेट करता है।
   final HtmlPing? ping;
+  /// [🇬🇧] Sets the HTML `placeholder` attribute.
+  ///
+  /// [🇹🇷] HTML `placeholder` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `placeholder` एट्रिब्यूट सेट करता है।
   final HtmlPlaceholder? placeholder;
+  /// [🇬🇧] Sets the HTML `playsinline` attribute.
+  ///
+  /// [🇹🇷] HTML `playsinline` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `playsinline` एट्रिब्यूट सेट करता है।
   final HtmlPlaysInline? playsInline;
+  /// [🇬🇧] Sets the HTML `popover` attribute.
+  ///
+  /// [🇹🇷] HTML `popover` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `popover` एट्रिब्यूट सेट करता है।
   final HtmlPopover? popover;
+  /// [🇬🇧] Sets the HTML `popovertarget` attribute.
+  ///
+  /// [🇹🇷] HTML `popovertarget` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `popovertarget` एट्रिब्यूट सेट करता है।
   final HtmlPopoverTarget? popoverTarget;
+  /// [🇬🇧] Sets the HTML `popovertargetaction` attribute.
+  ///
+  /// [🇹🇷] HTML `popovertargetaction` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `popovertargetaction` एट्रिब्यूट सेट करता है।
   final HtmlPopoverTargetAction? popoverTargetAction;
+  /// [🇬🇧] Sets the HTML `poster` attribute.
+  ///
+  /// [🇹🇷] HTML `poster` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `poster` एट्रिब्यूट सेट करता है।
   final HtmlPoster? poster;
+  /// [🇬🇧] Sets the HTML `preload` attribute.
+  ///
+  /// [🇹🇷] HTML `preload` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `preload` एट्रिब्यूट सेट करता है।
   final HtmlPreload? preload;
+  /// [🇬🇧] Sets the HTML `profile` attribute.
+  ///
+  /// [🇹🇷] HTML `profile` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `profile` एट्रिब्यूट सेट करता है।
   final HtmlProfile? profile;
+  /// [🇬🇧] Sets the HTML `readonly` attribute.
+  ///
+  /// [🇹🇷] HTML `readonly` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `readonly` एट्रिब्यूट सेट करता है।
   final HtmlReadOnly? readOnly;
+  /// [🇬🇧] Sets the HTML `referrerpolicy` attribute.
+  ///
+  /// [🇹🇷] HTML `referrerpolicy` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `referrerpolicy` एट्रिब्यूट सेट करता है।
   final HtmlReferrerPolicy? referrerPolicy;
+  /// [🇬🇧] Sets the HTML `rel` attribute.
+  ///
+  /// [🇹🇷] HTML `rel` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `rel` एट्रिब्यूट सेट करता है।
   final HtmlRel? rel;
+  /// [🇬🇧] Sets the HTML `required` attribute.
+  ///
+  /// [🇹🇷] HTML `required` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `required` एट्रिब्यूट सेट करता है।
   final HtmlRequired? required;
+  /// [🇬🇧] Sets the HTML `reversed` attribute.
+  ///
+  /// [🇹🇷] HTML `reversed` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `reversed` एट्रिब्यूट सेट करता है।
   final HtmlReversed? reversed;
+  /// [🇬🇧] Sets the HTML `rightmargin` attribute.
+  ///
+  /// [🇹🇷] HTML `rightmargin` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `rightmargin` एट्रिब्यूट सेट करता है।
   final HtmlRightMargin? rightMargin;
+  /// [🇬🇧] Sets the HTML `role` attribute.
+  ///
+  /// [🇹🇷] HTML `role` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `role` एट्रिब्यूट सेट करता है।
   final HtmlRole? role;
+  /// [🇬🇧] Sets the HTML `rows` attribute.
+  ///
+  /// [🇹🇷] HTML `rows` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `rows` एट्रिब्यूट सेट करता है।
   final HtmlRows? rows;
+  /// [🇬🇧] Sets the HTML `rowspan` attribute.
+  ///
+  /// [🇹🇷] HTML `rowspan` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `rowspan` एट्रिब्यूट सेट करता है।
   final HtmlRowSpan? rowSpan;
+  /// [🇬🇧] Sets the HTML `sandbox` attribute.
+  ///
+  /// [🇹🇷] HTML `sandbox` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `sandbox` एट्रिब्यूट सेट करता है।
   final HtmlSandbox? sandbox;
+  /// [🇬🇧] Sets the HTML `scheme` attribute.
+  ///
+  /// [🇹🇷] HTML `scheme` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `scheme` एट्रिब्यूट सेट करता है।
   final HtmlScheme? scheme;
+  /// [🇬🇧] Sets the HTML `scope` attribute.
+  ///
+  /// [🇹🇷] HTML `scope` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `scope` एट्रिब्यूट सेट करता है।
   final HtmlScope? scope;
+  /// [🇬🇧] Sets the HTML `scoped` attribute.
+  ///
+  /// [🇹🇷] HTML `scoped` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `scoped` एट्रिब्यूट सेट करता है।
   final HtmlScoped? scoped;
+  /// [🇬🇧] Sets the HTML `seamless` attribute.
+  ///
+  /// [🇹🇷] HTML `seamless` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `seamless` एट्रिब्यूट सेट करता है।
   final HtmlSeamless? seamless;
+  /// [🇬🇧] Sets the HTML `selected` attribute.
+  ///
+  /// [🇹🇷] HTML `selected` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `selected` एट्रिब्यूट सेट करता है।
   final HtmlSelected? selected;
+  /// [🇬🇧] Sets the HTML `shadowrootclonable` attribute.
+  ///
+  /// [🇹🇷] HTML `shadowrootclonable` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `shadowrootclonable` एट्रिब्यूट सेट करता है।
   final HtmlShadowRootClonable? shadowRootClonable;
+  /// [🇬🇧] Sets the HTML `shadowrootcustomelementregistry` attribute.
+  ///
+  /// [🇹🇷] HTML `shadowrootcustomelementregistry` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `shadowrootcustomelementregistry` एट्रिब्यूट सेट करता है।
   final HtmlShadowRootCustomElementRegistry? shadowRootCustomElementRegistry;
+  /// [🇬🇧] Sets the HTML `shadowrootdelegatesfocus` attribute.
+  ///
+  /// [🇹🇷] HTML `shadowrootdelegatesfocus` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `shadowrootdelegatesfocus` एट्रिब्यूट सेट करता है।
   final HtmlShadowRootDelegatesFocus? shadowRootDelegatesFocus;
+  /// [🇬🇧] Sets the HTML `shadowrootmode` attribute.
+  ///
+  /// [🇹🇷] HTML `shadowrootmode` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `shadowrootmode` एट्रिब्यूट सेट करता है।
   final HtmlShadowRootMode? shadowRootMode;
+  /// [🇬🇧] Sets the HTML `shadowrootserializable` attribute.
+  ///
+  /// [🇹🇷] HTML `shadowrootserializable` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `shadowrootserializable` एट्रिब्यूट सेट करता है।
   final HtmlShadowRootSerializable? shadowRootSerializable;
+  /// [🇬🇧] Sets the HTML `shadowrootslotassignment` attribute.
+  ///
+  /// [🇹🇷] HTML `shadowrootslotassignment` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `shadowrootslotassignment` एट्रिब्यूट सेट करता है।
   final HtmlShadowRootSlotAssignment? shadowRootSlotAssignment;
+  /// [🇬🇧] Sets the HTML `shape` attribute.
+  ///
+  /// [🇹🇷] HTML `shape` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `shape` एट्रिब्यूट सेट करता है।
   final HtmlShape? shape;
+  /// [🇬🇧] Sets the HTML `size` attribute.
+  ///
+  /// [🇹🇷] HTML `size` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `size` एट्रिब्यूट सेट करता है।
   final HtmlSize? size;
+  /// [🇬🇧] Sets the HTML `sizes` attribute.
+  ///
+  /// [🇹🇷] HTML `sizes` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `sizes` एट्रिब्यूट सेट करता है।
   final HtmlSizes? sizes;
+  /// [🇬🇧] Sets the HTML `slot` attribute.
+  ///
+  /// [🇹🇷] HTML `slot` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `slot` एट्रिब्यूट सेट करता है।
   final HtmlSlot? slot;
+  /// [🇬🇧] Sets the HTML `sorted` attribute.
+  ///
+  /// [🇹🇷] HTML `sorted` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `sorted` एट्रिब्यूट सेट करता है।
   final HtmlSorted? sorted;
+  /// [🇬🇧] Sets the HTML `span` attribute.
+  ///
+  /// [🇹🇷] HTML `span` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `span` एट्रिब्यूट सेट करता है।
   final HtmlSpan? span;
+  /// [🇬🇧] Sets the HTML `spellcheck` attribute.
+  ///
+  /// [🇹🇷] HTML `spellcheck` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `spellcheck` एट्रिब्यूट सेट करता है।
   final HtmlSpellcheck? spellcheck;
+  /// [🇬🇧] Sets the HTML `src` attribute.
+  ///
+  /// [🇹🇷] HTML `src` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `src` एट्रिब्यूट सेट करता है।
   final HtmlSrc? src;
+  /// [🇬🇧] Sets the HTML `srcdoc` attribute.
+  ///
+  /// [🇹🇷] HTML `srcdoc` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `srcdoc` एट्रिब्यूट सेट करता है।
   final HtmlSrcDoc? srcDoc;
+  /// [🇬🇧] Sets the HTML `srclang` attribute.
+  ///
+  /// [🇹🇷] HTML `srclang` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `srclang` एट्रिब्यूट सेट करता है।
   final HtmlSrcLang? srcLang;
+  /// [🇬🇧] Sets the HTML `srcset` attribute.
+  ///
+  /// [🇹🇷] HTML `srcset` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `srcset` एट्रिब्यूट सेट करता है।
   final HtmlSrcSet? srcSet;
+  /// [🇬🇧] Sets the HTML `standby` attribute.
+  ///
+  /// [🇹🇷] HTML `standby` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `standby` एट्रिब्यूट सेट करता है।
   final HtmlStandby? standby;
+  /// [🇬🇧] Sets the HTML `start` attribute.
+  ///
+  /// [🇹🇷] HTML `start` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `start` एट्रिब्यूट सेट करता है।
   final HtmlStart? start;
+  /// [🇬🇧] Sets the HTML `step` attribute.
+  ///
+  /// [🇹🇷] HTML `step` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `step` एट्रिब्यूट सेट करता है।
   final HtmlStep? step;
+  /// [🇬🇧] Sets the HTML `style` attribute.
+  ///
+  /// [🇹🇷] HTML `style` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `style` एट्रिब्यूट सेट करता है।
   final HtmlStyle? style;
+  /// [🇬🇧] Sets the HTML `switchvalue` attribute.
+  ///
+  /// [🇹🇷] HTML `switchvalue` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `switchvalue` एट्रिब्यूट सेट करता है।
   final HtmlSwitch? switchValue;
+  /// [🇬🇧] Sets the HTML `tabindex` attribute.
+  ///
+  /// [🇹🇷] HTML `tabindex` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `tabindex` एट्रिब्यूट सेट करता है।
   final HtmlTabIndex? tabIndex;
+  /// [🇬🇧] Sets the HTML `target` attribute.
+  ///
+  /// [🇹🇷] HTML `target` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `target` एट्रिब्यूट सेट करता है।
   final HtmlTarget? target;
+  /// [🇬🇧] Sets the HTML `text` attribute.
+  ///
+  /// [🇹🇷] HTML `text` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `text` एट्रिब्यूट सेट करता है।
   final HtmlText? text;
+  /// [🇬🇧] Sets the HTML `title` attribute.
+  ///
+  /// [🇹🇷] HTML `title` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `title` एट्रिब्यूट सेट करता है।
   final HtmlTitle? title;
+  /// [🇬🇧] Sets the HTML `topmargin` attribute.
+  ///
+  /// [🇹🇷] HTML `topmargin` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `topmargin` एट्रिब्यूट सेट करता है।
   final HtmlTopMargin? topMargin;
+  /// [🇬🇧] Sets the HTML `translate` attribute.
+  ///
+  /// [🇹🇷] HTML `translate` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `translate` एट्रिब्यूट सेट करता है।
   final HtmlTranslate? translate;
+  /// [🇬🇧] Sets the HTML `type` attribute.
+  ///
+  /// [🇹🇷] HTML `type` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `type` एट्रिब्यूट सेट करता है।
   final HtmlType? type;
+  /// [🇬🇧] Sets the HTML `typemustmatch` attribute.
+  ///
+  /// [🇹🇷] HTML `typemustmatch` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `typemustmatch` एट्रिब्यूट सेट करता है।
   final HtmlTypeMustMatch? typeMustMatch;
+  /// [🇬🇧] Sets the HTML `usemap` attribute.
+  ///
+  /// [🇹🇷] HTML `usemap` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `usemap` एट्रिब्यूट सेट करता है।
   final HtmlUseMap? useMap;
+  /// [🇬🇧] Sets the HTML `value` attribute.
+  ///
+  /// [🇹🇷] HTML `value` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `value` एट्रिब्यूट सेट करता है।
   final HtmlValue? value;
+  /// [🇬🇧] Sets the HTML `valuetype` attribute.
+  ///
+  /// [🇹🇷] HTML `valuetype` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `valuetype` एट्रिब्यूट सेट करता है।
   final HtmlValueType? valueType;
+  /// [🇬🇧] Sets the HTML `version` attribute.
+  ///
+  /// [🇹🇷] HTML `version` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `version` एट्रिब्यूट सेट करता है।
   final HtmlVersion? version;
+  /// [🇬🇧] Sets the HTML `virtualkeyboardpolicy` attribute.
+  ///
+  /// [🇹🇷] HTML `virtualkeyboardpolicy` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `virtualkeyboardpolicy` एट्रिब्यूट सेट करता है।
   final HtmlVirtualKeyboardPolicy? virtualKeyboardPolicy;
+  /// [🇬🇧] Sets the HTML `vlink` attribute.
+  ///
+  /// [🇹🇷] HTML `vlink` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `vlink` एट्रिब्यूट सेट करता है।
   final HtmlVlink? vlink;
+  /// [🇬🇧] Sets the HTML `width` attribute.
+  ///
+  /// [🇹🇷] HTML `width` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `width` एट्रिब्यूट सेट करता है।
   final HtmlWidth? width;
+  /// [🇬🇧] Sets the HTML `wrap` attribute.
+  ///
+  /// [🇹🇷] HTML `wrap` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `wrap` एट्रिब्यूट सेट करता है।
   final HtmlWrap? wrap;
+  /// [🇬🇧] Sets the HTML `writingsuggestions` attribute.
+  ///
+  /// [🇹🇷] HTML `writingsuggestions` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `writingsuggestions` एट्रिब्यूट सेट करता है।
   final HtmlWritingSuggestions? writingSuggestions;
+  /// [🇬🇧] Sets the HTML `xmlns` attribute.
+  ///
+  /// [🇹🇷] HTML `xmlns` niteliğini ayarlar.
+  ///
+  /// [🇮🇳] HTML `xmlns` एट्रिब्यूट सेट करता है।
   final HtmlXmlns? xmlns;
 
   const Attributes({

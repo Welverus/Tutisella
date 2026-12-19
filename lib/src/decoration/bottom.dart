@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `bottom` style property.
+///
+/// [🇹🇷] `bottom` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `bottom` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(bottom: Bottom.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Bottom extends PageDecorationValue {
   const Bottom._(super.value) : super._();
   static const auto = Bottom._('auto');

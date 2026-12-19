@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `mask-repeat` style property.
+///
+/// [🇹🇷] `mask-repeat` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `mask-repeat` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(maskRepeat: MaskRepeat.repeatX)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class MaskRepeat extends PageDecorationValue {
   const MaskRepeat._(super.value) : super._();
   static const repeatX = MaskRepeat._('repeat-x');

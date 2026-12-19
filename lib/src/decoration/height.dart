@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `height` style property.
+///
+/// [🇹🇷] `height` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `height` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(height: Height.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Height extends PageDecorationValue {
   const Height._(super.value) : super._();
   static const auto = Height._('auto');

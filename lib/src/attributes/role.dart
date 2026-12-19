@@ -1,5 +1,17 @@
 part of '../attributes.dart';
 
+/// [🇬🇧] Typed HTML `role` attribute value.
+///
+/// [🇹🇷] HTML `role` niteliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] HTML `role` एट्रिब्यूट के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Attributes(role: HtmlRole.alert)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class HtmlRole extends HtmlAttributeValue {
   const HtmlRole._(super.value) : super._();
   static const alert = HtmlRole._("alert");

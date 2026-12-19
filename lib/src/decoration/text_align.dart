@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `text-align` style property.
+///
+/// [🇹🇷] `text-align` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `text-align` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(textAlign: TextAlign.start)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class TextAlign extends PageDecorationValue {
   const TextAlign._(super.value) : super._();
   static const start = TextAlign._('start');

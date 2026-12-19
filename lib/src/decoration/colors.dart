@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Collection of standard named CSS color constants such as [Colors.turquoise] and [Colors.white].
+///
+/// [🇹🇷] [Colors.turquoise] ve [Colors.white] gibi standart isimlendirilmiş CSS renk sabitlerini içerir.
+///
+/// [🇮🇳] [Colors.turquoise] और [Colors.white] जैसे मानक नामित CSS रंग स्थिरांकों का संग्रह है।
+///
+/// Example:
+/// ```dart
+/// Decoration(color: Colors.turquoise)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 abstract final class Colors {
   static const transparent = Color.transparent;
   static const currentColor = Color.currentColor;

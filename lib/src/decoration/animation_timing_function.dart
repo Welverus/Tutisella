@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `animation-timing-function` style property.
+///
+/// [🇹🇷] `animation-timing-function` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `animation-timing-function` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(animationTimingFunction: AnimationTimingFunction.linear)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class AnimationTimingFunction extends PageDecorationValue {
   const AnimationTimingFunction._(super.value) : super._();
   static const linear = AnimationTimingFunction._('linear');

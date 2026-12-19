@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `border-top-width` style property.
+///
+/// [🇹🇷] `border-top-width` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `border-top-width` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(borderTopWidth: BorderTopWidth.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class BorderTopWidth extends PageDecorationValue {
   const BorderTopWidth._(super.value) : super._();
   static const thin = BorderTopWidth._('thin');

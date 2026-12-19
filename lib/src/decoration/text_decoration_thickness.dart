@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `text-decoration-thickness` style property.
+///
+/// [🇹🇷] `text-decoration-thickness` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `text-decoration-thickness` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(textDecorationThickness: TextDecorationThickness.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class TextDecorationThickness extends PageDecorationValue {
   const TextDecorationThickness._(super.value) : super._();
   static const auto = TextDecorationThickness._('auto');

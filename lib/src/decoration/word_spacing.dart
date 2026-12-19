@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `word-spacing` style property.
+///
+/// [🇹🇷] `word-spacing` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `word-spacing` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(wordSpacing: WordSpacing.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class WordSpacing extends PageDecorationValue {
   const WordSpacing._(super.value) : super._();
   static const normal = WordSpacing._('normal');

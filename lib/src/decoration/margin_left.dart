@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `margin-left` style property.
+///
+/// [🇹🇷] `margin-left` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `margin-left` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(marginLeft: MarginLeft.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class MarginLeft extends PageDecorationValue {
   const MarginLeft._(super.value) : super._();
   static const auto = MarginLeft._('auto');

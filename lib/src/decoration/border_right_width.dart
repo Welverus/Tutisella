@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `border-right-width` style property.
+///
+/// [🇹🇷] `border-right-width` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `border-right-width` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(borderRightWidth: BorderRightWidth.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class BorderRightWidth extends PageDecorationValue {
   const BorderRightWidth._(super.value) : super._();
   static const thin = BorderRightWidth._('thin');

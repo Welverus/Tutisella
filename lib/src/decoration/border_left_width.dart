@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `border-left-width` style property.
+///
+/// [🇹🇷] `border-left-width` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `border-left-width` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(borderLeftWidth: BorderLeftWidth.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class BorderLeftWidth extends PageDecorationValue {
   const BorderLeftWidth._(super.value) : super._();
   static const thin = BorderLeftWidth._('thin');

@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `scroll-padding-top` style property.
+///
+/// [🇹🇷] `scroll-padding-top` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `scroll-padding-top` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(scrollPaddingTop: ScrollPaddingTop.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ScrollPaddingTop extends PageDecorationValue {
   const ScrollPaddingTop._(super.value) : super._();
   static const auto = ScrollPaddingTop._('auto');

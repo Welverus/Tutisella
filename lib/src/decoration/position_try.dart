@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `position-try` style property.
+///
+/// [🇹🇷] `position-try` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `position-try` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(positionTry: PositionTry.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class PositionTry extends PageDecorationValue {
   const PositionTry._(super.value) : super._();
   static const none = PositionTry._('none');

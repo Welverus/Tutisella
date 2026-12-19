@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `list-style` style property.
+///
+/// [🇹🇷] `list-style` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `list-style` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(listStyle: ListStyle.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ListStyle extends PageDecorationValue {
   const ListStyle._(super.value) : super._();
   static const none = ListStyle._('none');

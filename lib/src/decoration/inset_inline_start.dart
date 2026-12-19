@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `inset-inline-start` style property.
+///
+/// [🇹🇷] `inset-inline-start` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `inset-inline-start` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(insetInlineStart: InsetInlineStart.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class InsetInlineStart extends PageDecorationValue {
   const InsetInlineStart._(super.value) : super._();
   static const auto = InsetInlineStart._('auto');

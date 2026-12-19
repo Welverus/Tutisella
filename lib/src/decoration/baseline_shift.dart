@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `baseline-shift` style property.
+///
+/// [🇹🇷] `baseline-shift` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `baseline-shift` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(baselineShift: BaselineShift.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class BaselineShift extends PageDecorationValue {
   const BaselineShift._(super.value) : super._();
   static const baseline = BaselineShift._('baseline');

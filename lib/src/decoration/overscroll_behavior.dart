@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `overscroll-behavior` style property.
+///
+/// [🇹🇷] `overscroll-behavior` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `overscroll-behavior` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(overscrollBehavior: OverscrollBehavior.contain)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class OverscrollBehavior extends PageDecorationValue {
   const OverscrollBehavior._(super.value) : super._();
   static const contain = OverscrollBehavior._('contain');

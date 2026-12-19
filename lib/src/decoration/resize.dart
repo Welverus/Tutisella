@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `resize` style property.
+///
+/// [🇹🇷] `resize` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `resize` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(resize: Resize.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Resize extends PageDecorationValue {
   const Resize._(super.value) : super._();
   static const none = Resize._('none');

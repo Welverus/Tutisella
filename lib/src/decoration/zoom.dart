@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `zoom` style property.
+///
+/// [🇹🇷] `zoom` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `zoom` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(zoom: Zoom.number(1))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Zoom extends PageDecorationValue {
   const Zoom._(super.value) : super._();
   static const normal = Zoom._('normal');

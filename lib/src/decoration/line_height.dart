@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `line-height` style property.
+///
+/// [🇹🇷] `line-height` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `line-height` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(lineHeight: LineHeight.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class LineHeight extends PageDecorationValue {
   const LineHeight._(super.value) : super._();
   static const normal = LineHeight._('normal');

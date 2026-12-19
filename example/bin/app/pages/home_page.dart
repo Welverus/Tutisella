@@ -25,10 +25,10 @@ Page homePage() {
         .sizedBox(height: 100),
         .center(content: .image("assets/maskot.png", width: 170)),
         .h2(
-          "Bir web uygulamasını baştan sona,\nyalnızca Dart ile geliştirin.",
+          Lang.get("home_title"),
           decoration: Decoration(textAlign: .center, fontWeight: .bolder),
         ),
-        .p("Tutisella! ile salt Dart kodu yazın!"),
+        .p(Lang.get("home_subtitle")),
         .sizedBox(height: 8),
         .column(
           decoration: Decoration(

@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `border-left-style` style property.
+///
+/// [🇹🇷] `border-left-style` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `border-left-style` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(borderLeftStyle: BorderLeftStyle.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class BorderLeftStyle extends PageDecorationValue {
   const BorderLeftStyle._(super.value) : super._();
   static const none = BorderLeftStyle._('none');

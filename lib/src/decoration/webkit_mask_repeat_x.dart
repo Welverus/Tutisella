@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `webkit-mask-repeat-x` style property.
+///
+/// [🇹🇷] `webkit-mask-repeat-x` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `webkit-mask-repeat-x` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(webkitMaskRepeatX: WebkitMaskRepeatX.repeat)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class WebkitMaskRepeatX extends PageDecorationValue {
   const WebkitMaskRepeatX._(super.value) : super._();
   static const repeat = WebkitMaskRepeatX._('repeat');

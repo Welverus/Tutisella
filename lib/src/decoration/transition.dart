@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `transition` style property.
+///
+/// [🇹🇷] `transition` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `transition` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(transition: Transition.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Transition extends PageDecorationValue {
   const Transition._(super.value) : super._();
   static const none = Transition._('none');

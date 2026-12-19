@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `column-height` style property.
+///
+/// [🇹🇷] `column-height` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `column-height` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(columnHeight: ColumnHeight.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ColumnHeight extends PageDecorationValue {
   const ColumnHeight._(super.value) : super._();
   static const auto = ColumnHeight._('auto');

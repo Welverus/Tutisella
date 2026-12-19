@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `contain-intrinsic-width` style property.
+///
+/// [🇹🇷] `contain-intrinsic-width` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `contain-intrinsic-width` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(containIntrinsicWidth: ContainIntrinsicWidth.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ContainIntrinsicWidth extends PageDecorationValue {
   const ContainIntrinsicWidth._(super.value) : super._();
   static const none = ContainIntrinsicWidth._('none');

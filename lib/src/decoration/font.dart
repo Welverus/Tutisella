@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `font` style property.
+///
+/// [🇹🇷] `font` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `font` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(font: Font.caption)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Font extends PageDecorationValue {
   const Font._(super.value) : super._();
   static const caption = Font._('caption');

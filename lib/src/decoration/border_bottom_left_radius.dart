@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `border-bottom-left-radius` style property.
+///
+/// [🇹🇷] `border-bottom-left-radius` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `border-bottom-left-radius` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(borderBottomLeftRadius: BorderBottomLeftRadius.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class BorderBottomLeftRadius extends PageDecorationValue {
   const BorderBottomLeftRadius._(super.value) : super._();
   static const inherit = BorderBottomLeftRadius._('inherit');

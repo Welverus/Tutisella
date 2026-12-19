@@ -14,6 +14,19 @@ class _Particle {
   String color = "#FFFFFF";
 }
 
+/// [🇬🇧] Pooled 2D particle emitter for bursts, explosions, confetti, and effects on [GameCanvas].
+///
+/// [🇹🇷] [GameCanvas] üzerinde patlama, konfeti ve efektler için havuzlanmış 2B parçacık yayıcıdır.
+///
+/// [🇮🇳] [GameCanvas] पर विस्फोट, कन्फ़ेटी और प्रभावों के लिए पूल्ड 2D पार्टिकल एमिटर है।
+///
+/// Example:
+/// ```dart
+/// final emitter = ParticleEmitter();
+/// emitter.explosion(200, 150);
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 class ParticleEmitter {
   final int capacity;
   final math.Random _random = math.Random();

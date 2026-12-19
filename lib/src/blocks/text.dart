@@ -1,5 +1,17 @@
 import 'package:tutisella/tutisella.dart';
 
+/// [🇬🇧] Typography block builders for headings, paragraphs, code, quotes, spans, and rich text.
+///
+/// [🇹🇷] Başlık, paragraf, kod, alıntı, span ve zengin metin tipografi blokları oluşturur.
+///
+/// [🇮🇳] शीर्षक, अनुच्छेद, कोड, उद्धरण, स्पैन और रिच टेक्स्ट टाइपोग्राफी ब्लॉक बनाता है।
+///
+/// Example:
+/// ```dart
+/// Text.h1("Welcome")
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 class Text {
   static Block _build(
     String tag,

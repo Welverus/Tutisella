@@ -1,12 +1,59 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Configures custom scrollbar visibility, dimensions, colors, and corner radius.
+///
+/// [🇹🇷] Özel kaydırma çubuğu görünürlüğünü, boyutlarını, renklerini ve köşe yarıçapını ayarlar.
+///
+/// [🇮🇳] कस्टम स्क्रॉलबार दृश्यता, आकार, रंग और कोने की गोलाई कॉन्फ़िगर करता है।
+///
+/// Example:
+/// ```dart
+/// Decoration(scrollBar: ScrollBar(visible: false))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ScrollBar {
+  /// [🇬🇧] Shows or hides the scrollbar (`true` shows, `false` hides).
+  ///
+  /// [🇹🇷] Kaydırma çubuğunu gösterir veya gizler (`true` gösterir, `false` gizler).
+  ///
+  /// [🇮🇳] स्क्रॉलबार दिखाता या छिपाता है (`true` दिखाता है, `false` छिपाता है)।
   final bool visible;
+  /// [🇬🇧] Width of the vertical scrollbar track and thumb.
+  ///
+  /// [🇹🇷] Dikey kaydırma çubuğunun genişliğidir.
+  ///
+  /// [🇮🇳] ऊर्ध्वाधर स्क्रॉलबार की चौड़ाई है।
   final Width? width;
+  /// [🇬🇧] Height of the horizontal scrollbar track and thumb.
+  ///
+  /// [🇹🇷] Yatay kaydırma çubuğunun yüksekliğidir.
+  ///
+  /// [🇮🇳] क्षैतिज स्क्रॉलबार की ऊँचाई है।
   final Height? height;
+  /// [🇬🇧] Default color of the draggable scrollbar thumb.
+  ///
+  /// [🇹🇷] Kaydırma çubuğu tutamacının varsayılan rengidir.
+  ///
+  /// [🇮🇳] स्क्रॉलबार थंब का डिफ़ॉल्ट रंग है।
   final Color? color;
+  /// [🇬🇧] Background color of the scrollbar track.
+  ///
+  /// [🇹🇷] Kaydırma çubuğu yolunun arka plan rengidir.
+  ///
+  /// [🇮🇳] स्क्रॉलबार ट्रैक का बैकग्राउंड रंग है।
   final Color? backgroundColor;
+  /// [🇬🇧] Scrollbar thumb color when hovered by the pointer.
+  ///
+  /// [🇹🇷] Fare üzerine geldiğinde kaydırma çubuğu tutamacının rengidir.
+  ///
+  /// [🇮🇳] होवर करने पर स्क्रॉलबार थंब का रंग है।
   final Color? hoverColor;
+  /// [🇬🇧] Corner radius applied to the scrollbar thumb and track.
+  ///
+  /// [🇹🇷] Kaydırma çubuğu tutamacına uygulanan köşe yarıçapıdır.
+  ///
+  /// [🇮🇳] स्क्रॉलबार थंब पर लागू होने वाली कोने की गोलाई है।
   final BorderRadius? borderRadius;
   const ScrollBar({
     this.visible = true,

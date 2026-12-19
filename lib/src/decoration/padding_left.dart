@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `padding-left` style property.
+///
+/// [🇹🇷] `padding-left` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `padding-left` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(paddingLeft: PaddingLeft.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class PaddingLeft extends PageDecorationValue {
   const PaddingLeft._(super.value) : super._();
   static const inherit = PaddingLeft._('inherit');

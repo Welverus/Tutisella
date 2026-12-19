@@ -1,7 +1,31 @@
 import 'dart:math' as math;
 
+/// [🇬🇧] Collision geometry shape for a [PhysicsBody].
+///
+/// [🇹🇷] Bir [PhysicsBody] nesnesinin çarpışma geometrisi şeklidir.
+///
+/// [🇮🇳] [PhysicsBody] के लिए टकराव ज्यामिति आकार है।
+///
+/// Example:
+/// ```dart
+/// PhysicsBody(x: 0, y: 0, shape: PhysicsShape.rectangle)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 enum PhysicsShape { rectangle, circle }
 
+/// [🇬🇧] Rigid 2D body simulated inside a [PhysicsWorld] with velocity, mass, bounce, and friction.
+///
+/// [🇹🇷] [PhysicsWorld] içinde hız, kütle, sekme ve sürtünmeyle simüle edilen 2B katı cisimdir.
+///
+/// [🇮🇳] [PhysicsWorld] के भीतर वेग, द्रव्यमान, उछाल और घर्षण के साथ सिम्युलेट किया गया 2D पिंड है।
+///
+/// Example:
+/// ```dart
+/// final ball = PhysicsBody.circle(x: 100, y: 50, radius: 16);
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 class PhysicsBody {
   double x;
   double y;
@@ -122,6 +146,18 @@ class PhysicsBody {
   }
 }
 
+/// [🇬🇧] Contact data reported when two [PhysicsBody] objects collide in [PhysicsWorld].
+///
+/// [🇹🇷] [PhysicsWorld] içinde iki [PhysicsBody] çarpıştığında bildirilen temas bilgisidir.
+///
+/// [🇮🇳] [PhysicsWorld] में दो [PhysicsBody] के टकराने पर दी जाने वाली संपर्क जानकारी है।
+///
+/// Example:
+/// ```dart
+/// PhysicsWorld(onCollision: (c) => print(c.depth));
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 class PhysicsCollision {
   final PhysicsBody first;
   final PhysicsBody second;
@@ -139,6 +175,19 @@ class PhysicsCollision {
 
 typedef _Contact = ({double x, double y, double depth});
 
+/// [🇬🇧] Lightweight 2D physics simulation managing gravity, boundaries, and body collisions.
+///
+/// [🇹🇷] Yer çekimini, sınırları ve cisim çarpışmalarını yöneten hafif 2B fizik simülasyonudur.
+///
+/// [🇮🇳] गुरुत्वाकर्षण, सीमाओं और पिंड टकराव का प्रबंधन करने वाला हल्का 2D भौतिकी सिमुलेशन है।
+///
+/// Example:
+/// ```dart
+/// final world = PhysicsWorld(gravityY: 980);
+/// world.step(0.016);
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 class PhysicsWorld {
   double gravityX;
   double gravityY;

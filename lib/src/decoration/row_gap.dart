@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `row-gap` style property.
+///
+/// [🇹🇷] `row-gap` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `row-gap` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(rowGap: RowGap.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class RowGap extends PageDecorationValue {
   const RowGap._(super.value) : super._();
   static const normal = RowGap._('normal');

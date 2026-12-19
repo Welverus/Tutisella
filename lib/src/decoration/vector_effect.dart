@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `vector-effect` style property.
+///
+/// [🇹🇷] `vector-effect` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `vector-effect` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(vectorEffect: VectorEffect.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class VectorEffect extends PageDecorationValue {
   const VectorEffect._(super.value) : super._();
   static const none = VectorEffect._('none');

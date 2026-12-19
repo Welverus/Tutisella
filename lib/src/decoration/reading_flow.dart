@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `reading-flow` style property.
+///
+/// [🇹🇷] `reading-flow` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `reading-flow` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(readingFlow: ReadingFlow.normal)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ReadingFlow extends PageDecorationValue {
   const ReadingFlow._(super.value) : super._();
   static const normal = ReadingFlow._('normal');

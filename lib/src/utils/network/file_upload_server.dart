@@ -8,8 +8,32 @@ import 'package:shelf/shelf.dart';
 import '../helpers/print.dart' as log;
 import 'file_rules.dart';
 
+/// [🇬🇧] Access level for an uploaded file (`public` or `conditional`).
+///
+/// [🇹🇷] Yüklenen dosyanın erişim düzeyidir (`public` veya `conditional`).
+///
+/// [🇮🇳] अपलोड की गई फ़ाइल का एक्सेस स्तर (`public` या `conditional`) है।
+///
+/// Example:
+/// ```dart
+/// const approval = UploadApproval(access: FileAccess.public);
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 enum FileAccess { public, conditional }
 
+/// [🇬🇧] Approval decision returned from [FileUpload.onApprove] with access mode and metadata.
+///
+/// [🇹🇷] [FileUpload.onApprove] içinden erişim kipi ve ek verilerle döndürülen onay kararıdır.
+///
+/// [🇮🇳] [FileUpload.onApprove] से एक्सेस मोड और मेटाडेटा के साथ लौटाया गया स्वीकृति निर्णय है।
+///
+/// Example:
+/// ```dart
+/// return const UploadApproval(access: FileAccess.public);
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 class UploadApproval {
   final FileAccess access;
   final Map<String, dynamic> data;
@@ -19,6 +43,18 @@ class UploadApproval {
   });
 }
 
+/// [🇬🇧] Represents an incoming temporary upload waiting for validation in [FileUpload.onApprove].
+///
+/// [🇹🇷] [FileUpload.onApprove] içinde doğrulama bekleyen geçici yükleme dosyasını temsil eder.
+///
+/// [🇮🇳] [FileUpload.onApprove] में सत्यापन की प्रतीक्षा कर रही अस्थायी अपलोड फ़ाइल को दर्शाता है।
+///
+/// Example:
+/// ```dart
+/// if (file.extension == "png") return const UploadApproval();
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 class UploadCandidate {
   final String name;
   final int size;
@@ -29,6 +65,18 @@ class UploadCandidate {
   Stream<List<int>> read() => _file.openRead();
 }
 
+/// [🇬🇧] Metadata record of a stored uploaded file served by [FileUpload].
+///
+/// [🇹🇷] [FileUpload] tarafından saklanan ve sunulan yüklenmiş dosyanın kayıt bilgisidir.
+///
+/// [🇮🇳] [FileUpload] द्वारा संग्रहीत और परोसी गई अपलोड की गई फ़ाइल का मेटाडेटा रिकॉर्ड है।
+///
+/// Example:
+/// ```dart
+/// print(file.url);
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 class UploadedFile {
   final String id;
   final String name;
@@ -79,20 +127,85 @@ class UploadedFile {
 
 typedef _UploadResult = ({int status, String? url, String message});
 
+/// [🇬🇧] Configures server-side file upload storage, limits, authorization, and serving rules.
+///
+/// [🇹🇷] Sunucu tarafında dosya yükleme depolamasını, sınırlarını, yetkisini ve sunum kurallarını ayarlar.
+///
+/// [🇮🇳] सर्वर-साइड फ़ाइल अपलोड स्टोरेज, सीमाएँ, अनुमति और सर्विंग नियम कॉन्फ़िगर करता है।
+///
+/// Example:
+/// ```dart
+/// FileUpload(
+///   onAuthorize: (req) => true,
+///   onApprove: (req, file) => const UploadApproval(),
+/// )
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 class FileUpload {
+  /// [🇬🇧] Filesystem directory path where uploaded files and metadata are stored.
+  ///
+  /// [🇹🇷] Yüklenen dosyaların ve kayıtların saklandığı sunucu klasör yoludur.
+  ///
+  /// [🇮🇳] अपलोड की गई फ़ाइलों और मेटाडेटा को सहेजने वाला सर्वर फ़ोल्डर पथ है।
   final String directory;
+  /// [🇬🇧] Allowed request origin enforcing same-origin upload security.
+  ///
+  /// [🇹🇷] Yükleme güvenliği için izin verilen kaynak adresidir (`origin`).
+  ///
+  /// [🇮🇳] अपलोड सुरक्षा के लिए अनुमत स्रोत (`origin`) पता है।
   final String? origin;
+  /// [🇬🇧] Maximum allowed size in bytes for a single uploaded file.
+  ///
+  /// [🇹🇷] Tek bir yüklenen dosya için izin verilen en yüksek bayt boyutudur.
+  ///
+  /// [🇮🇳] एक अपलोड की गई फ़ाइल के लिए अधिकतम अनुमत आकार (बाइट्स में) है।
   final int maxFileSize;
+  /// [🇬🇧] Maximum total storage size in bytes across all uploaded files.
+  ///
+  /// [🇹🇷] Tüm yüklenen dosyalar için toplam depolama sınırıdır (bayt).
+  ///
+  /// [🇮🇳] सभी अपलोड की गई फ़ाइलों के लिए कुल स्टोरेज सीमा (बाइट्स में) है।
   final int maxTotalSize;
+  /// [🇬🇧] Maximum number of stored files permitted in [directory].
+  ///
+  /// [🇹🇷] [directory] içinde saklanmasına izin verilen en yüksek dosya sayısıdır.
+  ///
+  /// [🇮🇳] [directory] में संग्रहीत की जा सकने वाली अधिकतम फ़ाइल संख्या है।
   final int maxFiles;
+  /// [🇬🇧] Maximum concurrent uploads processed at the same time.
+  ///
+  /// [🇹🇷] Aynı anda işlenen en yüksek eşzamanlı yükleme sayısıdır.
+  ///
+  /// [🇮🇳] एक साथ प्रोसेस होने वाले अधिकतम समवर्ती अपलोड की संख्या है।
   final int maxConcurrentUploads;
+  /// [🇬🇧] Timeout limit for reading a single uploaded file stream.
+  ///
+  /// [🇹🇷] Tek bir dosya yükleme akışını okumak için zaman aşımı süresidir.
+  ///
+  /// [🇮🇳] एक फ़ाइल अपलोड स्ट्रीम पढ़ने की समय-सीमा है।
   final Duration uploadTimeout;
+  /// [🇬🇧] Authorization callback checking whether the request is allowed to upload.
+  ///
+  /// [🇹🇷] İsteğin dosya yükleme yetkisine sahip olup olmadığını doğrulayan geri çağrıdır.
+  ///
+  /// [🇮🇳] अनुरोध को फ़ाइल अपलोड करने की अनुमति है या नहीं, यह जाँचने वाला कॉलबैक है।
   final FutureOr<bool> Function(Request request) onAuthorize;
+  /// [🇬🇧] Validation callback approving or rejecting a temporary [UploadCandidate].
+  ///
+  /// [🇹🇷] Geçici [UploadCandidate] dosyasını onaylayan veya reddeden geri çağrıdır.
+  ///
+  /// [🇮🇳] अस्थायी [UploadCandidate] को स्वीकृत या अस्वीकृत करने वाला कॉलबैक है।
   final FutureOr<UploadApproval?> Function(
     Request request,
     UploadCandidate file,
   )
   onApprove;
+  /// [🇬🇧] Access callback evaluated when requesting conditional uploaded files.
+  ///
+  /// [🇹🇷] Koşullu erişime sahip dosyalar istendiğinde çalışan yetki kontrolüdür.
+  ///
+  /// [🇮🇳] सशर्त फ़ाइलों का अनुरोध करते समय चलने वाला एक्सेस कॉलबैक है।
   final FutureOr<bool> Function(Request request, UploadedFile file)? onAccess;
   final Set<String> _allowed;
   final Set<String> _blocked;

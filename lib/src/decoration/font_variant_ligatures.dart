@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `font-variant-ligatures` style property.
+///
+/// [🇹🇷] `font-variant-ligatures` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `font-variant-ligatures` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(fontVariantLigatures: FontVariantLigatures.normal)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class FontVariantLigatures extends PageDecorationValue {
   const FontVariantLigatures._(super.value) : super._();
   static const normal = FontVariantLigatures._('normal');

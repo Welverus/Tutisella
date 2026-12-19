@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `margin-trim` style property.
+///
+/// [🇹🇷] `margin-trim` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `margin-trim` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(marginTrim: MarginTrim.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class MarginTrim extends PageDecorationValue {
   const MarginTrim._(super.value) : super._();
   static const none = MarginTrim._('none');

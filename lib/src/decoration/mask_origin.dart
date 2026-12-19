@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `mask-origin` style property.
+///
+/// [🇹🇷] `mask-origin` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `mask-origin` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(maskOrigin: MaskOrigin.contentBox)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class MaskOrigin extends PageDecorationValue {
   const MaskOrigin._(super.value) : super._();
   static const contentBox = MaskOrigin._('content-box');

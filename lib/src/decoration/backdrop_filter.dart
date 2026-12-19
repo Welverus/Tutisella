@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `backdrop-filter` style property.
+///
+/// [🇹🇷] `backdrop-filter` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `backdrop-filter` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(backdropFilter: BackdropFilter.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class BackdropFilter extends PageDecorationValue {
   const BackdropFilter._(super.value) : super._();
   static const none = BackdropFilter._('none');

@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `dominant-baseline` style property.
+///
+/// [🇹🇷] `dominant-baseline` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `dominant-baseline` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(dominantBaseline: DominantBaseline.auto)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class DominantBaseline extends PageDecorationValue {
   const DominantBaseline._(super.value) : super._();
   static const auto = DominantBaseline._('auto');

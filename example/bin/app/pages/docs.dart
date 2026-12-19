@@ -23,11 +23,11 @@ Page docPage() {
         topBar(page: 1, info: Page.info),
         .sizedBox(height: 40),
         .h2(
-          "Tutisella! Dökümanlarına Hoş Geldin!",
+          Lang.get("docs_welcome_title"),
           decoration: Decoration(textAlign: .center, fontWeight: .bolder),
         ),
         .p(
-          "Tutisella!'yı en iyi şekilde anlamanız ve kullanmanız için detaylı bir döküman hazırladık. Hadi başlayalım!",
+          Lang.get("docs_welcome_description"),
           decoration: Decoration(maxWidth: .px(500), textAlign: .center),
         ),
         .sizedBox(height: 22),
@@ -41,14 +41,14 @@ Page docPage() {
             contents: [
               _selectCard(
                 Icons.user,
-                "Ben bir insanım",
-                "Ben bir insanım ve bu dökümanı okumak için inanılmaz uzun bir vaktim var. Bu yüzden bana tüm dökümanları ver!",
+                Lang.get("docs_human_card_title"),
+                Lang.get("docs_human_card_description"),
                 "/docs/human",
               ),
               _selectCard(
                 Icons.robot,
-                "Ben bir yapay zekayım",
-                "Ben bir AI'ım ve çok fazla hata yapacağım. Hata yapmamam için inanılmaz hızlı bir paket kursuna ihtiyacım var.",
+                Lang.get("docs_ai_card_title"),
+                Lang.get("docs_ai_card_description"),
                 "/docs/ai",
               ),
             ],
@@ -61,23 +61,23 @@ Page docPage() {
             contents: [
               _selectCard(
                 Icons.user,
-                "Ben bir insanım",
-                "Ben bir insanım ve bu dökümanı okumak için inanılmaz uzun bir vaktim var. Bu yüzden bana tüm dökümanları ver!",
+                Lang.get("docs_human_card_title"),
+                Lang.get("docs_human_card_description"),
                 "/docs/human",
               ),
               _selectCard(
                 Icons.robot,
-                "Ben bir yapay zekayım",
-                "Ben bir AI'ım ve çok fazla hata yapacağım. Hata yapmamam için inanılmaz hızlı bir paket kursuna ihtiyacım var.",
+                Lang.get("docs_ai_card_title"),
+                Lang.get("docs_ai_card_description"),
                 "/docs/for-ai",
               ),
             ],
           ),
 
         .sizedBox(height: 22),
-        .h2("Gerçekten bir AI mısın?"),
+        .h2(Lang.get("docs_ai_hint_title")),
         .p(
-          "Öncelikle 'Ben bir yapay zekayım' butonuna tıkla ve orada sana verdiğimiz talimatları oku ve uygula. Eğer oradaki açıklamalar yetersiz gelirse (zannetmiyorum tabii ama öyle olursa) insanlar için olan metinleri okuyabilirsin. Orada detaylı bir klavuz bulabilirsin.",
+          Lang.get("docs_ai_hint_description"),
           decoration: Decoration(maxWidth: .px(500), textAlign: .center),
         ),
         .sizedBox(height: 120),
@@ -111,7 +111,7 @@ Block _selectCard(IconData icon, String title, String about, String path) {
       ),
       .sizedBox(height: 4),
       .p(
-        "Devam Et",
+        Lang.get("continue"),
         decoration: Decoration(
           paddingLeft: .px(10),
           paddingRight: .px(10),

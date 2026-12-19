@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `padding-bottom` style property.
+///
+/// [🇹🇷] `padding-bottom` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `padding-bottom` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(paddingBottom: PaddingBottom.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class PaddingBottom extends PageDecorationValue {
   const PaddingBottom._(super.value) : super._();
   static const inherit = PaddingBottom._('inherit');

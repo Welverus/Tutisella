@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `webkit-mask-composite` style property.
+///
+/// [🇹🇷] `webkit-mask-composite` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `webkit-mask-composite` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(webkitMaskComposite: WebkitMaskComposite.clear)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class WebkitMaskComposite extends PageDecorationValue {
   const WebkitMaskComposite._(super.value) : super._();
   static const clear = WebkitMaskComposite._('clear');

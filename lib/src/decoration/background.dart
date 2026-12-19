@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `background` style property.
+///
+/// [🇹🇷] `background` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `background` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(background: Background.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Background extends PageDecorationValue {
   const Background._(super.value) : super._();
   static const left = Background._('left');

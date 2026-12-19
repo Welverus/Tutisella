@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `contain-intrinsic-size` style property.
+///
+/// [🇹🇷] `contain-intrinsic-size` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `contain-intrinsic-size` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(containIntrinsicSize: ContainIntrinsicSize.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ContainIntrinsicSize extends PageDecorationValue {
   const ContainIntrinsicSize._(super.value) : super._();
   static const none = ContainIntrinsicSize._('none');

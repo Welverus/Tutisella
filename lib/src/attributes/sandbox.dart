@@ -1,5 +1,17 @@
 part of '../attributes.dart';
 
+/// [🇬🇧] Typed HTML `sandbox` attribute value.
+///
+/// [🇹🇷] HTML `sandbox` niteliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] HTML `sandbox` एट्रिब्यूट के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Attributes(sandbox: HtmlSandbox.allowDownloads)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class HtmlSandbox extends HtmlAttributeValue {
   const HtmlSandbox._(super.value) : super._();
   static const allowDownloads = HtmlSandbox._("allow-downloads");

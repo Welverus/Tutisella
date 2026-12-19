@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `translate` style property.
+///
+/// [🇹🇷] `translate` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `translate` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(translate: Translate.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Translate extends PageDecorationValue {
   const Translate._(super.value) : super._();
   static const none = Translate._('none');

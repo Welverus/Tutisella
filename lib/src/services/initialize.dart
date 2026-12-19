@@ -20,9 +20,37 @@ import 'package:tutisella/src/utils/build/page_renderer.dart';
 import 'package:tutisella/src/utils/lang/lang_core.dart';
 import 'package:tutisella/src/utils/lang/lang_server.dart';
 
+/// [🇬🇧] Main entry point used to start and configure a Tutisella web server and client build.
+///
+/// [🇹🇷] Tutisella web sunucusunu ve istemci derlemesini başlatıp yapılandırmak için kullanılan ana sınıftır.
+///
+/// [🇮🇳] Tutisella वेब सर्वर और क्लाइंट बिल्ड को शुरू और कॉन्फ़िगर करने के लिए उपयोग किया जाने वाला मुख्य वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Tutisella().init(pages, isDebugMode: true);
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 class Tutisella {
   final Stopwatch _clientLogWindow = Stopwatch()..start();
   int _clientLogCount = 0;
+  /// [🇬🇧] Initializes routes, assets, languages, SEO, and starts the HTTP server.
+  ///
+  /// [🇹🇷] Sayfa yollarını, varlıkları, dilleri, SEO ayarlarını hazırlar ve HTTP sunucusunu başlatır.
+  ///
+  /// [🇮🇳] रूट्स, एसेट्स, भाषाओं और SEO को तैयार करता है तथा HTTP सर्वर शुरू करता है।
+  ///
+  /// Example:
+  /// ```dart
+  /// await Tutisella().init(
+  ///   pages,
+  ///   languages: ["en", "tr"],
+  ///   defaultLanguage: "en",
+  /// );
+  /// ```
+  ///
+  /// Reference: https://github.com/Welverus/Tutisella
   Future<void> init(
     List<Page> Function() pages, {
     PrintLang systemLanguage = PrintLang.enEN,

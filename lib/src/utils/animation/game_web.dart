@@ -340,6 +340,18 @@ void _scheduleGameFrame() {
   _gameFrame = web.window.requestAnimationFrame(_gameFrameCallback);
 }
 
+/// [🇬🇧] Starts a fixed-timestep 2D game loop attached to a [GameBlock.surface] canvas by [id].
+///
+/// [🇹🇷] [id] ile belirtilen [GameBlock.surface] tuvaline bağlı sabit adımlı 2B oyun döngüsü başlatır.
+///
+/// [🇮🇳] [id] से जुड़े [GameBlock.surface] कैनवास पर एक फिक्स्ड-टाइमस्टेप 2D गेम लूप शुरू करता है।
+///
+/// Example:
+/// ```dart
+/// startGame("game", update: (g, dt) {}, draw: (g) {});
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 GameLoop? startGame(
   String id, {
   required GameUpdate update,
@@ -376,16 +388,52 @@ GameLoop? startGame(
   return game;
 }
 
+/// [🇬🇧] Returns the active [GameLoop] instance for [id], if running.
+///
+/// [🇹🇷] Çalışıyorsa [id] için etkin [GameLoop] örneğini döndürür.
+///
+/// [🇮🇳] यदि चल रहा हो, तो [id] के लिए सक्रिय [GameLoop] उदाहरण लौटाता है।
+///
+/// Example:
+/// ```dart
+/// final game = getGame("game");
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 GameLoop? getGame(String id) {
   if (!_isCurrentNavigationScope) return null;
   return _games[id];
 }
 
+/// [🇬🇧] Stops and detaches the active game loop matching [id].
+///
+/// [🇹🇷] [id] ile eşleşen etkin oyun döngüsünü durdurur ve ayırır.
+///
+/// [🇮🇳] [id] से मेल खाने वाले सक्रिय गेम लूप को रोकता और अलग करता है।
+///
+/// Example:
+/// ```dart
+/// stopGame("game");
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 void stopGame(String id) {
   if (!_isCurrentNavigationScope) return;
   _games[id]?.stop();
 }
 
+/// [🇬🇧] Stops all running game loops on the current page.
+///
+/// [🇹🇷] Geçerli sayfada çalışan tüm oyun döngülerini durdurur.
+///
+/// [🇮🇳] वर्तमान पेज पर चल रहे सभी गेम लूप रोकता है।
+///
+/// Example:
+/// ```dart
+/// stopAllGames();
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 void stopAllGames() {
   if (!_isCurrentNavigationScope) return;
   _clearGames();

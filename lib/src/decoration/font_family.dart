@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `font-family` style property.
+///
+/// [🇹🇷] `font-family` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `font-family` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(fontFamily: FontFamily.named("custom"))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class FontFamily extends PageDecorationValue {
   const FontFamily._(super.value) : super._();
   static const kai = FontFamily._('kai');

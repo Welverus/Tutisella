@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `scroll-snap-stop` style property.
+///
+/// [🇹🇷] `scroll-snap-stop` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `scroll-snap-stop` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(scrollSnapStop: ScrollSnapStop.normal)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ScrollSnapStop extends PageDecorationValue {
   const ScrollSnapStop._(super.value) : super._();
   static const normal = ScrollSnapStop._('normal');

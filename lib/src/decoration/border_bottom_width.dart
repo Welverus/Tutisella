@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `border-bottom-width` style property.
+///
+/// [🇹🇷] `border-bottom-width` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `border-bottom-width` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(borderBottomWidth: BorderBottomWidth.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class BorderBottomWidth extends PageDecorationValue {
   const BorderBottomWidth._(super.value) : super._();
   static const thin = BorderBottomWidth._('thin');

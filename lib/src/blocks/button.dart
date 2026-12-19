@@ -2,6 +2,18 @@ import 'package:tutisella/tutisella.dart';
 
 import 'block_builder.dart';
 
+/// [🇬🇧] Factory builders for HTML `<button>` blocks including normal, submit, and reset variants.
+///
+/// [🇹🇷] Normal, gönderme (`submit`) ve sıfırlama (`reset`) dahil `<button>` blokları oluşturur.
+///
+/// [🇮🇳] सामान्य, सबमिट और रीसेट सहित HTML `<button>` ब्लॉक बनाने के लिए फ़ैक्टरी बिल्डर है।
+///
+/// Example:
+/// ```dart
+/// Button.normal("Save", onClick: (details) {})
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 class Button {
   static Block create({
     String type = "button",

@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `transform` style property.
+///
+/// [🇹🇷] `transform` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `transform` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(transform: Transform.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Transform extends PageDecorationValue {
   const Transform._(super.value) : super._();
   static const none = Transform._('none');

@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `line-height-step` style property.
+///
+/// [🇹🇷] `line-height-step` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `line-height-step` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(lineHeightStep: LineHeightStep.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class LineHeightStep extends PageDecorationValue {
   const LineHeightStep._(super.value) : super._();
   static const inherit = LineHeightStep._('inherit');

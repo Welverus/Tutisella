@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `stroke` style property.
+///
+/// [🇹🇷] `stroke` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `stroke` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(stroke: Stroke.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Stroke extends PageDecorationValue {
   const Stroke._(super.value) : super._();
   static const none = Stroke._('none');

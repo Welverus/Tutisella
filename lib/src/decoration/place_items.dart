@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `place-items` style property.
+///
+/// [🇹🇷] `place-items` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `place-items` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(placeItems: PlaceItems.normal)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class PlaceItems extends PageDecorationValue {
   const PlaceItems._(super.value) : super._();
   static const normal = PlaceItems._('normal');

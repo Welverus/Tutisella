@@ -11,8 +11,7 @@ import '../pickers/picker_types.dart';
 import '../helpers/print.dart' as log;
 import '../lang/lang_core.dart';
 import '../animation/motion.dart';
-// ignore: library_prefixes
-import '../core/page_info_web.dart' as pageInfo;
+import '../core/page_info_web.dart' as page_info;
 import 'toast_position.dart';
 import '../animation/animation_types.dart';
 import '../animation/game_types.dart';
@@ -94,7 +93,7 @@ void initReactiveClient(List<Page> Function() pages, {String buildId = ""}) {
   }
   _syncClientLang(web.document);
   _pages = pages;
-  pageInfo.initPageInfo(setState);
+  page_info.initPageInfo(setState);
   final page = _renderCurrentPage(initial: true);
   _initNavigator(buildId);
   _runPageLifecycle(page?.pageStarted, _navigationScope, defer: true);
@@ -115,6 +114,18 @@ Page? _currentPage() {
   return null;
 }
 
+/// [🇬🇧] Triggers a reactive re-render of the active client page.
+///
+/// [🇹🇷] Etkin istemci sayfasının tepkisel olarak yeniden çizilmesini tetikler.
+///
+/// [🇮🇳] सक्रिय क्लाइंट पेज के रिएक्टिव री-रेंडर को ट्रिगर करता है।
+///
+/// Example:
+/// ```dart
+/// setState();
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 void setState() {
   if (!_isCurrentNavigationScope) return;
   _renderCurrentPage();
@@ -141,7 +152,7 @@ Page? _renderCurrentPage({bool initial = false}) {
   if (_pages == null) return null;
   final body = web.document.body;
   if (body == null) return null;
-  return pageInfo.trackPageInfo(() {
+  return page_info.trackPageInfo(() {
     final page = _currentPage();
     final scrollbarCSS = page?.decoration?.scrollBar?.toRootCSS() ?? "";
     final scrollbarStyle = web.document.getElementById(
@@ -156,7 +167,7 @@ Page? _renderCurrentPage({bool initial = false}) {
     for (int i = 0; i < contents.length; i++) {
       html.write(contents[i].toHTML(path: "$i"));
     }
-    if (!initial || pageInfo.hasPageInfoReads) {
+    if (!initial || page_info.hasPageInfoReads) {
       if (body.getAttribute("style") != style) {
         body.setAttribute("style", style);
       }

@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `path-length` style property.
+///
+/// [🇹🇷] `path-length` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `path-length` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(pathLength: PathLength.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class PathLength extends PageDecorationValue {
   const PathLength._(super.value) : super._();
   static const none = PathLength._('none');

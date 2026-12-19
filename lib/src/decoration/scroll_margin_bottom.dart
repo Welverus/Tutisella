@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `scroll-margin-bottom` style property.
+///
+/// [🇹🇷] `scroll-margin-bottom` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `scroll-margin-bottom` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(scrollMarginBottom: ScrollMarginBottom.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ScrollMarginBottom extends PageDecorationValue {
   const ScrollMarginBottom._(super.value) : super._();
   static const inherit = ScrollMarginBottom._('inherit');

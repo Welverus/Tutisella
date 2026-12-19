@@ -1,7 +1,31 @@
 part of '../attributes.dart';
 
+/// [🇬🇧] Callback signature invoked when a DOM event fires on a [Block] or [Page].
+///
+/// [🇹🇷] Bir [Block] veya [Page] üzerinde DOM olayı tetiklendiğinde çağrılan işlev türüdür.
+///
+/// [🇮🇳] किसी [Block] या [Page] पर DOM इवेंट ट्रिगर होने पर कॉल होने वाला कॉलबैक प्रकार है।
+///
+/// Example:
+/// ```dart
+/// EventCallback onTap = (details) => details.preventDefault();
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 typedef EventCallback = void Function(EventDetails details);
 
+/// [🇬🇧] Exposes DOM element properties for the target or currentTarget of an [EventDetails].
+///
+/// [🇹🇷] Bir [EventDetails] olayındaki `target` veya `currentTarget` öğesinin özelliklerini okur.
+///
+/// [🇮🇳] [EventDetails] के `target` या `currentTarget` एलिमेंट के गुण पढ़ने की सुविधा देता है।
+///
+/// Example:
+/// ```dart
+/// final input = details.target.value;
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 class EventTargetDetails {
   final Object? Function(String property) _read;
   EventTargetDetails(this._read);
@@ -25,6 +49,18 @@ class EventTargetDetails {
   num? get clientWidth => get<num>("clientWidth");
 }
 
+/// [🇬🇧] Event payload passed to [EventCallback] handlers with target data and propagation controls.
+///
+/// [🇹🇷] Hedef verileri ve yayılım kontrolleriyle [EventCallback] işleyicilerine iletilen olay nesnesidir.
+///
+/// [🇮🇳] लक्ष्य डेटा और प्रोपेगेशन नियंत्रण के साथ [EventCallback] हैंडलर को भेजा जाने वाला इवेंट विवरण है।
+///
+/// Example:
+/// ```dart
+/// onClick: (details) => details.stopPropagation()
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 class EventDetails {
   final String type;
   final EventTargetDetails target;

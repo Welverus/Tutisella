@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `vertical-align` style property.
+///
+/// [🇹🇷] `vertical-align` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `vertical-align` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(verticalAlign: VerticalAlign.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class VerticalAlign extends PageDecorationValue {
   const VerticalAlign._(super.value) : super._();
   static const baseline = VerticalAlign._('baseline');

@@ -1,5 +1,17 @@
 part of '../attributes.dart';
 
+/// [🇬🇧] Typed HTML `rel` attribute value.
+///
+/// [🇹🇷] HTML `rel` niteliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] HTML `rel` एट्रिब्यूट के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Attributes(rel: HtmlRel.alternate)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class HtmlRel extends HtmlAttributeValue {
   const HtmlRel._(super.value) : super._();
   static const alternate = HtmlRel._("alternate");

@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `webkit-backdrop-filter` style property.
+///
+/// [🇹🇷] `webkit-backdrop-filter` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `webkit-backdrop-filter` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(webkitBackdropFilter: WebkitBackdropFilter.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class WebkitBackdropFilter extends PageDecorationValue {
   const WebkitBackdropFilter._(super.value) : super._();
   static const none = WebkitBackdropFilter._('none');

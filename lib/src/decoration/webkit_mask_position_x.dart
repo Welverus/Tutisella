@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `webkit-mask-position-x` style property.
+///
+/// [🇹🇷] `webkit-mask-position-x` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `webkit-mask-position-x` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(webkitMaskPositionX: WebkitMaskPositionX.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class WebkitMaskPositionX extends PageDecorationValue {
   const WebkitMaskPositionX._(super.value) : super._();
   static const left = WebkitMaskPositionX._('left');

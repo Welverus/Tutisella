@@ -1,55 +1,312 @@
 import '../../decoration.dart';
 import '../pickers/picker_options.dart';
 
+/// [🇬🇧] Defines global colors, typography, color scheme, and default block decorations for pages.
+///
+/// [🇹🇷] Sayfalar için genel renkleri, yazı tipini, renk düzenini ve varsayılan blok stillerini tanımlar.
+///
+/// [🇮🇳] पेजों के लिए ग्लोबल रंग, फ़ॉन्ट, कलर स्कीम और डिफ़ॉल्ट ब्लॉक स्टाइल परिभाषित करता है।
+///
+/// Example:
+/// ```dart
+/// final theme = TutisellaTheme(colorScheme: .dark);
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 class TutisellaTheme {
+  /// [🇬🇧] Includes Tutisella's built-in base CSS styles for HTML elements when `true`.
+  ///
+  /// [🇹🇷] `true` olduğunda HTML öğeleri için Tutisella'nın yerleşik temel CSS stillerini ekler.
+  ///
+  /// [🇮🇳] `true` होने पर HTML तत्वों के लिए Tutisella की अंतर्निहित बेस CSS स्टाइल शामिल करता है।
   final bool useDefaults;
+  /// [🇬🇧] Default page background color token (`--tutisella-background`).
+  ///
+  /// [🇹🇷] Varsayılan sayfa arka plan rengi belirtecidir (`--tutisella-background`).
+  ///
+  /// [🇮🇳] डिफ़ॉल्ट पेज बैकग्राउंड रंग टोकन (`--tutisella-background`) है।
   final Color? background;
+  /// [🇬🇧] Primary brand accent color token (`--tutisella-primary`).
+  ///
+  /// [🇹🇷] Ana marka vurgu rengi belirtecidir (`--tutisella-primary`).
+  ///
+  /// [🇮🇳] प्राथमिक ब्रांड एक्सेंट रंग टोकन (`--tutisella-primary`) है।
   final Color? primary;
+  /// [🇬🇧] Foreground text or icon color placed on top of [primary] (`--tutisella-on-primary`).
+  ///
+  /// [🇹🇷] [primary] rengi üzerinde kullanılan ön plan metin veya simge rengidir (`--tutisella-on-primary`).
+  ///
+  /// [🇮🇳] [primary] रंग के ऊपर उपयोग होने वाला टेक्स्ट या आइकन रंग (`--tutisella-on-primary`) है।
   final Color? onPrimary;
+  /// [🇬🇧] Elevated surface or card background color token (`--tutisella-surface`).
+  ///
+  /// [🇹🇷] Kart veya panel yüzeyi arka plan rengi belirtecidir (`--tutisella-surface`).
+  ///
+  /// [🇮🇳] कार्ड या पैनल सतह का बैकग्राउंड रंग टोकन (`--tutisella-surface`) है।
   final Color? surface;
+  /// [🇬🇧] Secondary surface and subtle border background token (`--tutisella-second-surface`).
+  ///
+  /// [🇹🇷] İkincil yüzey ve yumuşak arka plan rengi belirtecidir (`--tutisella-second-surface`).
+  ///
+  /// [🇮🇳] द्वितीयक सतह और हल्का बैकग्राउंड रंग टोकन (`--tutisella-second-surface`) है।
   final Color? secondSurface;
+  /// [🇬🇧] Default foreground text color token (`--tutisella-text`).
+  ///
+  /// [🇹🇷] Varsayılan ana metin rengi belirtecidir (`--tutisella-text`).
+  ///
+  /// [🇮🇳] डिफ़ॉल्ट मुख्य टेक्स्ट रंग टोकन (`--tutisella-text`) है।
   final Color? textColor;
+  /// [🇬🇧] Muted or secondary text color token (`--tutisella-secondary-text`).
+  ///
+  /// [🇹🇷] İkincil veya soluk metin rengi belirtecidir (`--tutisella-secondary-text`).
+  ///
+  /// [🇮🇳] हल्के या द्वितीयक टेक्स्ट का रंग टोकन (`--tutisella-secondary-text`) है।
   final Color? secondaryTextColor;
+  /// [🇬🇧] Default border color token (`--tutisella-border`).
+  ///
+  /// [🇹🇷] Varsayılan kenarlık rengi belirtecidir (`--tutisella-border`).
+  ///
+  /// [🇮🇳] डिफ़ॉल्ट बॉर्डर रंग टोकन (`--tutisella-border`) है।
   final Color? borderColor;
+  /// [🇬🇧] Default font family applied across the themed page.
+  ///
+  /// [🇹🇷] Temalı sayfa genelinde uygulanan varsayılan yazı tipidir.
+  ///
+  /// [🇮🇳] थीम वाले पूरे पेज पर लागू होने वाला डिफ़ॉल्ट फ़ॉन्ट परिवार है।
   final FontFamily? fontFamily;
+  /// [🇬🇧] Explicit CSS `color-scheme` preference (`light`, `dark`, etc.).
+  ///
+  /// [🇹🇷] Açık veya koyu renk şeması tercihidir (`ColorScheme.light`, `ColorScheme.dark` vb.).
+  ///
+  /// [🇮🇳] स्पष्ट CSS `color-scheme` प्राथमिकता (`light`, `dark` आदि) है।
   final ColorScheme? colorScheme;
+  /// [🇬🇧] Base [Decoration] applied to `<body>`.
+  ///
+  /// [🇹🇷] `<body>` öğesine uygulanan temel [Decoration] stilidir.
+  ///
+  /// [🇮🇳] `<body>` पर लागू होने वाला बेस [Decoration] है।
   final Decoration? body;
+  /// [🇬🇧] Base [Decoration] applied to inline text spans (`<span>`).
+  ///
+  /// [🇹🇷] Satır içi metinlere (`<span>`) uygulanan temel [Decoration] stilidir.
+  ///
+  /// [🇮🇳] इनलाइन टेक्स्ट (`<span>`) पर लागू होने वाला बेस [Decoration] है।
   final Decoration? text;
+  /// [🇬🇧] Base [Decoration] applied to `<h1>` headings.
+  ///
+  /// [🇹🇷] `<h1>` başlıklarına uygulanan temel [Decoration] stilidir.
+  ///
+  /// [🇮🇳] `<h1>` शीर्षकों पर लागू होने वाला बेस [Decoration] है।
   final Decoration? h1;
+  /// [🇬🇧] Base [Decoration] applied to `<h2>` headings.
+  ///
+  /// [🇹🇷] `<h2>` başlıklarına uygulanan temel [Decoration] stilidir.
+  ///
+  /// [🇮🇳] `<h2>` शीर्षकों पर लागू होने वाला बेस [Decoration] है।
   final Decoration? h2;
+  /// [🇬🇧] Base [Decoration] applied to `<h3>` headings.
+  ///
+  /// [🇹🇷] `<h3>` başlıklarına uygulanan temel [Decoration] stilidir.
+  ///
+  /// [🇮🇳] `<h3>` शीर्षकों पर लागू होने वाला बेस [Decoration] है।
   final Decoration? h3;
+  /// [🇬🇧] Base [Decoration] applied to `<h4>` headings.
+  ///
+  /// [🇹🇷] `<h4>` başlıklarına uygulanan temel [Decoration] stilidir.
+  ///
+  /// [🇮🇳] `<h4>` शीर्षकों पर लागू होने वाला बेस [Decoration] है।
   final Decoration? h4;
+  /// [🇬🇧] Base [Decoration] applied to `<h5>` headings.
+  ///
+  /// [🇹🇷] `<h5>` başlıklarına uygulanan temel [Decoration] stilidir.
+  ///
+  /// [🇮🇳] `<h5>` शीर्षकों पर लागू होने वाला बेस [Decoration] है।
   final Decoration? h5;
+  /// [🇬🇧] Base [Decoration] applied to `<h6>` headings.
+  ///
+  /// [🇹🇷] `<h6>` başlıklarına uygulanan temel [Decoration] stilidir.
+  ///
+  /// [🇮🇳] `<h6>` शीर्षकों पर लागू होने वाला बेस [Decoration] है।
   final Decoration? h6;
+  /// [🇬🇧] Base [Decoration] applied to `<p>` paragraph elements.
+  ///
+  /// [🇹🇷] `<p>` paragraf öğelerine uygulanan temel [Decoration] stilidir.
+  ///
+  /// [🇮🇳] `<p>` पैराग्राफ तत्वों पर लागू होने वाला बेस [Decoration] है।
   final Decoration? paragraph;
+  /// [🇬🇧] Base [Decoration] applied to `<img>` image elements.
+  ///
+  /// [🇹🇷] `<img>` görsel öğelerine uygulanan temel [Decoration] stilidir.
+  ///
+  /// [🇮🇳] `<img>` इमेज तत्वों पर लागू होने वाला बेस [Decoration] है।
   final Decoration? image;
+  /// [🇬🇧] Base [Decoration] applied to `<video>` elements.
+  ///
+  /// [🇹🇷] `<video>` öğelerine uygulanan temel [Decoration] stilidir.
+  ///
+  /// [🇮🇳] `<video>` तत्वों पर लागू होने वाला बेस [Decoration] है।
   final Decoration? video;
+  /// [🇬🇧] Base [Decoration] applied to `<audio>` elements.
+  ///
+  /// [🇹🇷] `<audio>` öğelerine uygulanan temel [Decoration] stilidir.
+  ///
+  /// [🇮🇳] `<audio>` तत्वों पर लागू होने वाला बेस [Decoration] है।
   final Decoration? audio;
+  /// [🇬🇧] Base [Decoration] applied to `<button>` elements.
+  ///
+  /// [🇹🇷] `<button>` düğmelerine uygulanan temel [Decoration] stilidir.
+  ///
+  /// [🇮🇳] `<button>` तत्वों पर लागू होने वाला बेस [Decoration] है।
   final Decoration? button;
+  /// [🇬🇧] Base [Decoration] applied to `<input>` fields.
+  ///
+  /// [🇹🇷] `<input>` giriş alanlarına uygulanan temel [Decoration] stilidir.
+  ///
+  /// [🇮🇳] `<input>` फ़ील्ड्स पर लागू होने वाला बेस [Decoration] है।
   final Decoration? input;
+  /// [🇬🇧] Base [Decoration] applied to `<input type="checkbox">` elements.
+  ///
+  /// [🇹🇷] `<input type="checkbox">` onay kutularına uygulanan temel [Decoration] stilidir.
+  ///
+  /// [🇮🇳] `<input type="checkbox">` तत्वों पर लागू होने वाला बेस [Decoration] है।
   final Decoration? checkbox;
+  /// [🇬🇧] Base [Decoration] applied to `<input type="radio">` elements.
+  ///
+  /// [🇹🇷] `<input type="radio">` seçenek düğmelerine uygulanan temel [Decoration] stilidir.
+  ///
+  /// [🇮🇳] `<input type="radio">` तत्वों पर लागू होने वाला बेस [Decoration] है।
   final Decoration? radio;
+  /// [🇬🇧] Base [Decoration] applied to `<input type="range">` sliders.
+  ///
+  /// [🇹🇷] `<input type="range">` kaydırıcılarına uygulanan temel [Decoration] stilidir.
+  ///
+  /// [🇮🇳] `<input type="range">` स्लाइडर्स पर लागू होने वाला बेस [Decoration] है।
   final Decoration? range;
+  /// [🇬🇧] Base [Decoration] applied to `<select>` dropdowns.
+  ///
+  /// [🇹🇷] `<select>` açılır listelerine uygulanan temel [Decoration] stilidir.
+  ///
+  /// [🇮🇳] `<select>` ड्रॉपडाउन पर लागू होने वाला बेस [Decoration] है।
   final Decoration? select;
+  /// [🇬🇧] Base [Decoration] applied to `<textarea>` elements.
+  ///
+  /// [🇹🇷] `<textarea>` çok satırlı metin alanlarına uygulanan temel [Decoration] stilidir.
+  ///
+  /// [🇮🇳] `<textarea>` तत्वों पर लागू होने वाला बेस [Decoration] है।
   final Decoration? textarea;
+  /// [🇬🇧] Base [Decoration] applied to `<form>` containers.
+  ///
+  /// [🇹🇷] `<form>` kapsayıcılarına uygulanan temel [Decoration] stilidir.
+  ///
+  /// [🇮🇳] `<form>` कंटेनर पर लागू होने वाला बेस [Decoration] है।
   final Decoration? form;
+  /// [🇬🇧] Base [Decoration] applied to `<label>` elements.
+  ///
+  /// [🇹🇷] `<label>` etiketlerine uygulanan temel [Decoration] stilidir.
+  ///
+  /// [🇮🇳] `<label>` तत्वों पर लागू होने वाला बेस [Decoration] है।
   final Decoration? label;
+  /// [🇬🇧] Base [Decoration] applied to `<table>` elements.
+  ///
+  /// [🇹🇷] `<table>` tablolarına uygulanan temel [Decoration] stilidir.
+  ///
+  /// [🇮🇳] `<table>` तत्वों पर लागू होने वाला बेस [Decoration] है।
   final Decoration? table;
+  /// [🇬🇧] Base [Decoration] applied to `<th>` table header cells.
+  ///
+  /// [🇹🇷] `<th>` tablo başlık hücrelerine uygulanan temel [Decoration] stilidir.
+  ///
+  /// [🇮🇳] `<th>` टेबल हेडर सेल पर लागू होने वाला बेस [Decoration] है।
   final Decoration? tableHeader;
+  /// [🇬🇧] Base [Decoration] applied to `<tr>` table rows.
+  ///
+  /// [🇹🇷] `<tr>` tablo satırlarına uygulanan temel [Decoration] stilidir.
+  ///
+  /// [🇮🇳] `<tr>` टेबल पंक्तियों पर लागू होने वाला बेस [Decoration] है।
   final Decoration? tableRow;
+  /// [🇬🇧] Base [Decoration] applied to `<td>` table data cells.
+  ///
+  /// [🇹🇷] `<td>` tablo veri hücrelerine uygulanan temel [Decoration] stilidir.
+  ///
+  /// [🇮🇳] `<td>` टेबल डेटा सेल पर लागू होने वाला बेस [Decoration] है।
   final Decoration? tableCell;
+  /// [🇬🇧] Base [Decoration] applied to `<a>` links.
+  ///
+  /// [🇹🇷] `<a>` bağlantılarına uygulanan temel [Decoration] stilidir.
+  ///
+  /// [🇮🇳] `<a>` लिंक पर लागू होने वाला बेस [Decoration] है।
   final Decoration? link;
+  /// [🇬🇧] Base [Decoration] applied to `<nav>` navigation landmarks.
+  ///
+  /// [🇹🇷] `<nav>` gezinme bölgelerine uygulanan temel [Decoration] stilidir.
+  ///
+  /// [🇮🇳] `<nav>` नेविगेशन तत्वों पर लागू होने वाला बेस [Decoration] है।
   final Decoration? navigation;
+  /// [🇬🇧] Base [Decoration] applied to `<ul>` and `<ol>` lists.
+  ///
+  /// [🇹🇷] `<ul>` ve `<ol>` listelerine uygulanan temel [Decoration] stilidir.
+  ///
+  /// [🇮🇳] `<ul>` और `<ol>` सूचियों पर लागू होने वाला बेस [Decoration] है।
   final Decoration? list;
+  /// [🇬🇧] Base [Decoration] applied to `<li>` list items.
+  ///
+  /// [🇹🇷] `<li>` liste öğelerine uygulanan temel [Decoration] stilidir.
+  ///
+  /// [🇮🇳] `<li>` सूची आइटम पर लागू होने वाला बेस [Decoration] है।
   final Decoration? listItem;
+  /// [🇬🇧] Base [Decoration] applied to centered dialogs opened by [showDialog].
+  ///
+  /// [🇹🇷] [showDialog] ile açılan ortalı pencerelere uygulanan temel [Decoration] stilidir.
+  ///
+  /// [🇮🇳] [showDialog] द्वारा खोले गए डायलॉग पर लागू होने वाला बेस [Decoration] है।
   final Decoration? dialog;
+  /// [🇬🇧] Base [Decoration] applied to bottom modals opened by [showModal].
+  ///
+  /// [🇹🇷] [showModal] ile açılan alt pencerelere uygulanan temel [Decoration] stilidir.
+  ///
+  /// [🇮🇳] [showModal] द्वारा खोले गए मोडल पर लागू होने वाला बेस [Decoration] है।
   final Decoration? modal;
+  /// [🇬🇧] Base [Decoration] applied to toast notifications opened by [showToast].
+  ///
+  /// [🇹🇷] [showToast] bildirimlerine uygulanan temel [Decoration] stilidir.
+  ///
+  /// [🇮🇳] [showToast] सूचनाओं पर लागू होने वाला बेस [Decoration] है।
   final Decoration? toast;
+  /// [🇬🇧] Base [Decoration] applied to `.tutisella-popup` popup containers.
+  ///
+  /// [🇹🇷] `.tutisella-popup` açılır kutularına uygulanan temel [Decoration] stilidir.
+  ///
+  /// [🇮🇳] `.tutisella-popup` पॉपअप कंटेनरों पर लागू होने वाला बेस [Decoration] है।
   final Decoration? popup;
+  /// [🇬🇧] Base [Decoration] applied to `.tutisella-card` card containers.
+  ///
+  /// [🇹🇷] `.tutisella-card` kart kutularına uygulanan temel [Decoration] stilidir.
+  ///
+  /// [🇮🇳] `.tutisella-card` कार्ड कंटेनरों पर लागू होने वाला बेस [Decoration] है।
   final Decoration? card;
+  /// [🇬🇧] Additional raw CSS selector-to-[Decoration] rules appended to the theme stylesheet.
+  ///
+  /// [🇹🇷] Tema stil dosyasına eklenen ek CSS seçici ve [Decoration] kurallarıdır.
+  ///
+  /// [🇮🇳] थीम स्टाइलशीट में जोड़े जाने वाले अतिरिक्त CSS सेलेक्टर और [Decoration] नियम हैं।
   final Map<String, Decoration> cssRules;
+  /// [🇬🇧] Default visual styling theme applied to Tutisella pickers.
+  ///
+  /// [🇹🇷] Tutisella seçicilerine uygulanan varsayılan görsel tema ayarlarıdır.
+  ///
+  /// [🇮🇳] Tutisella पिकर्स पर लागू होने वाली डिफ़ॉल्ट विज़ुअल थीम सेटिंग्स हैं।
   final PickerTheme pickerTheme;
+  /// [🇬🇧] Default localized text labels applied to Tutisella pickers.
+  ///
+  /// [🇹🇷] Tutisella seçicilerine uygulanan varsayılan yerelleştirilmiş metinlerdir.
+  ///
+  /// [🇮🇳] Tutisella पिकर्स पर लागू होने वाले डिफ़ॉल्ट टेक्स्ट लेबल हैं।
   final PickerTexts pickerTexts;
+  /// [🇬🇧] Default behavioral configuration applied to Tutisella pickers.
+  ///
+  /// [🇹🇷] Tutisella seçicilerine uygulanan varsayılan davranış ayarlarıdır.
+  ///
+  /// [🇮🇳] Tutisella पिकर्स पर लागू होने वाली डिफ़ॉल्ट व्यवहार सेटिंग्स हैं।
   final PickerSettings pickerSettings;
   const TutisellaTheme({
     this.useDefaults = true,

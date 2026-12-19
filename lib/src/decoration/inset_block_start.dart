@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `inset-block-start` style property.
+///
+/// [🇹🇷] `inset-block-start` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `inset-block-start` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(insetBlockStart: InsetBlockStart.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class InsetBlockStart extends PageDecorationValue {
   const InsetBlockStart._(super.value) : super._();
   static const auto = InsetBlockStart._('auto');

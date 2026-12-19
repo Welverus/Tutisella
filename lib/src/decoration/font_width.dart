@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `font-width` style property.
+///
+/// [🇹🇷] `font-width` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `font-width` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(fontWidth: FontWidth.percent(100))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class FontWidth extends PageDecorationValue {
   const FontWidth._(super.value) : super._();
   static const normal = FontWidth._('normal');

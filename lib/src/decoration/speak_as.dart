@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `speak-as` style property.
+///
+/// [🇹🇷] `speak-as` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `speak-as` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(speakAs: SpeakAs.normal)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class SpeakAs extends PageDecorationValue {
   const SpeakAs._(super.value) : super._();
   static const normal = SpeakAs._('normal');

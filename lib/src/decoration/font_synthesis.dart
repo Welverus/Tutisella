@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `font-synthesis` style property.
+///
+/// [🇹🇷] `font-synthesis` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `font-synthesis` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(fontSynthesis: FontSynthesis.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class FontSynthesis extends PageDecorationValue {
   const FontSynthesis._(super.value) : super._();
   static const none = FontSynthesis._('none');

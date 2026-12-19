@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `text-anchor` style property.
+///
+/// [🇹🇷] `text-anchor` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `text-anchor` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(textAnchor: TextAnchor.start)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class TextAnchor extends PageDecorationValue {
   const TextAnchor._(super.value) : super._();
   static const start = TextAnchor._('start');

@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `scroll-margin-block-start` style property.
+///
+/// [🇹🇷] `scroll-margin-block-start` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `scroll-margin-block-start` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(scrollMarginBlockStart: ScrollMarginBlockStart.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ScrollMarginBlockStart extends PageDecorationValue {
   const ScrollMarginBlockStart._(super.value) : super._();
   static const inherit = ScrollMarginBlockStart._('inherit');

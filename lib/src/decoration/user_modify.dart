@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `user-modify` style property.
+///
+/// [🇹🇷] `user-modify` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `user-modify` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(userModify: UserModify.readOnly)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class UserModify extends PageDecorationValue {
   const UserModify._(super.value) : super._();
   static const readOnly = UserModify._('read-only');

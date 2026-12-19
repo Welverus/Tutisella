@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `ry` style property.
+///
+/// [🇹🇷] `ry` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `ry` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(ry: Ry.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Ry extends PageDecorationValue {
   const Ry._(super.value) : super._();
   static const inherit = Ry._('inherit');

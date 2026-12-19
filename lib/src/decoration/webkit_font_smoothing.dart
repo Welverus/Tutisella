@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `webkit-font-smoothing` style property.
+///
+/// [🇹🇷] `webkit-font-smoothing` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `webkit-font-smoothing` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(webkitFontSmoothing: WebkitFontSmoothing.auto)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class WebkitFontSmoothing extends PageDecorationValue {
   const WebkitFontSmoothing._(super.value) : super._();
   static const auto = WebkitFontSmoothing._('auto');

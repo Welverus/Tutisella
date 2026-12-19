@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `column-fill` style property.
+///
+/// [🇹🇷] `column-fill` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `column-fill` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(columnFill: ColumnFill.auto)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ColumnFill extends PageDecorationValue {
   const ColumnFill._(super.value) : super._();
   static const auto = ColumnFill._('auto');

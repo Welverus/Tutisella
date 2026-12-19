@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `stroke-linejoin` style property.
+///
+/// [🇹🇷] `stroke-linejoin` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `stroke-linejoin` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(strokeLinejoin: StrokeLinejoin.miter)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class StrokeLinejoin extends PageDecorationValue {
   const StrokeLinejoin._(super.value) : super._();
   static const miter = StrokeLinejoin._('miter');

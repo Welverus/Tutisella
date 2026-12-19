@@ -2,6 +2,18 @@ import 'package:tutisella/tutisella.dart';
 
 import 'block_builder.dart';
 
+/// [🇬🇧] Media block builders for icons, images, video, audio, iframes, canvas, and inline SVG.
+///
+/// [🇹🇷] Simge, görsel, video, ses, iframe, canvas ve satır içi SVG medya blokları oluşturur.
+///
+/// [🇮🇳] आइकन, इमेज, वीडियो, ऑडियो, iframe, कैनवास और इनलाइन SVG मीडिया ब्लॉक बनाता है।
+///
+/// Example:
+/// ```dart
+/// Media.image("/assets/logo.svg", width: 64)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 class Media {
   static Block icon(
     IconData icon, {

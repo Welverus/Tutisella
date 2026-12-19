@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `transition-timing-function` style property.
+///
+/// [🇹🇷] `transition-timing-function` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `transition-timing-function` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(transitionTimingFunction: TransitionTimingFunction.linear)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class TransitionTimingFunction extends PageDecorationValue {
   const TransitionTimingFunction._(super.value) : super._();
   static const linear = TransitionTimingFunction._('linear');

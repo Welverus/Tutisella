@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `border-image-width` style property.
+///
+/// [🇹🇷] `border-image-width` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `border-image-width` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(borderImageWidth: BorderImageWidth.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class BorderImageWidth extends PageDecorationValue {
   const BorderImageWidth._(super.value) : super._();
   static const auto = BorderImageWidth._('auto');

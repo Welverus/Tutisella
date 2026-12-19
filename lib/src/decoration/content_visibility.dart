@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `content-visibility` style property.
+///
+/// [🇹🇷] `content-visibility` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `content-visibility` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(contentVisibility: ContentVisibility.visible)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ContentVisibility extends PageDecorationValue {
   const ContentVisibility._(super.value) : super._();
   static const visible = ContentVisibility._('visible');

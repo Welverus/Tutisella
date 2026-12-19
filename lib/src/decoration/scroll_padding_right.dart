@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `scroll-padding-right` style property.
+///
+/// [🇹🇷] `scroll-padding-right` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `scroll-padding-right` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(scrollPaddingRight: ScrollPaddingRight.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ScrollPaddingRight extends PageDecorationValue {
   const ScrollPaddingRight._(super.value) : super._();
   static const auto = ScrollPaddingRight._('auto');

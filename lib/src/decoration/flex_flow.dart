@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `flex-flow` style property.
+///
+/// [🇹🇷] `flex-flow` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `flex-flow` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(flexFlow: FlexFlow.row)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class FlexFlow extends PageDecorationValue {
   const FlexFlow._(super.value) : super._();
   static const row = FlexFlow._('row');

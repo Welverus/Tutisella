@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `content` style property.
+///
+/// [🇹🇷] `content` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `content` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(content: Content.normal)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Content extends PageDecorationValue {
   const Content._(super.value) : super._();
   static const normal = Content._('normal');

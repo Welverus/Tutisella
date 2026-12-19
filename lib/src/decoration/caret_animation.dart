@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `caret-animation` style property.
+///
+/// [🇹🇷] `caret-animation` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `caret-animation` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(caretAnimation: CaretAnimation.auto)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class CaretAnimation extends PageDecorationValue {
   const CaretAnimation._(super.value) : super._();
   static const auto = CaretAnimation._('auto');

@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `image-orientation` style property.
+///
+/// [🇹🇷] `image-orientation` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `image-orientation` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(imageOrientation: ImageOrientation.fromImage)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ImageOrientation extends PageDecorationValue {
   const ImageOrientation._(super.value) : super._();
   static const fromImage = ImageOrientation._('from-image');

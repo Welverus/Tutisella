@@ -1,5 +1,17 @@
 import 'package:tutisella/tutisella.dart';
 
+/// [🇬🇧] Layout block builders such as `row`, `column`, `stack`, `grid`, `wrap`, `center`, and `sizedBox`.
+///
+/// [🇹🇷] `row`, `column`, `stack`, `grid`, `wrap`, `center` ve `sizedBox` gibi düzen bloklarını oluşturur.
+///
+/// [🇮🇳] `row`, `column`, `stack`, `grid`, `wrap`, `center` और `sizedBox` जैसे लेआउट ब्लॉक बनाता है।
+///
+/// Example:
+/// ```dart
+/// Layout.column(contents: [.h1("Title"), .p("Body")])
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 class Layout {
   static Block row({
     required List<Block> contents,

@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `webkit-text-security` style property.
+///
+/// [🇹🇷] `webkit-text-security` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `webkit-text-security` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(webkitTextSecurity: WebkitTextSecurity.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class WebkitTextSecurity extends PageDecorationValue {
   const WebkitTextSecurity._(super.value) : super._();
   static const none = WebkitTextSecurity._('none');

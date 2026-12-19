@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `border-inline-end-style` style property.
+///
+/// [🇹🇷] `border-inline-end-style` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `border-inline-end-style` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(borderInlineEndStyle: BorderInlineEndStyle.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class BorderInlineEndStyle extends PageDecorationValue {
   const BorderInlineEndStyle._(super.value) : super._();
   static const none = BorderInlineEndStyle._('none');

@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `stroke-dashoffset` style property.
+///
+/// [🇹🇷] `stroke-dashoffset` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `stroke-dashoffset` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(strokeDashoffset: StrokeDashoffset.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class StrokeDashoffset extends PageDecorationValue {
   const StrokeDashoffset._(super.value) : super._();
   static const inherit = StrokeDashoffset._('inherit');

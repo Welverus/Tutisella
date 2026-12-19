@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `mask-clip` style property.
+///
+/// [🇹🇷] `mask-clip` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `mask-clip` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(maskClip: MaskClip.contentBox)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class MaskClip extends PageDecorationValue {
   const MaskClip._(super.value) : super._();
   static const contentBox = MaskClip._('content-box');

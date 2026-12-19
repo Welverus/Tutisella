@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `font-variant-caps` style property.
+///
+/// [🇹🇷] `font-variant-caps` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `font-variant-caps` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(fontVariantCaps: FontVariantCaps.normal)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class FontVariantCaps extends PageDecorationValue {
   const FontVariantCaps._(super.value) : super._();
   static const normal = FontVariantCaps._('normal');

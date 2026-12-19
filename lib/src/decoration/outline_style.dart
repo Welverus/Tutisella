@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `outline-style` style property.
+///
+/// [🇹🇷] `outline-style` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `outline-style` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(outlineStyle: OutlineStyle.auto)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class OutlineStyle extends PageDecorationValue {
   const OutlineStyle._(super.value) : super._();
   static const auto = OutlineStyle._('auto');

@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `empty-cells` style property.
+///
+/// [🇹🇷] `empty-cells` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `empty-cells` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(emptyCells: EmptyCells.show)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class EmptyCells extends PageDecorationValue {
   const EmptyCells._(super.value) : super._();
   static const show = EmptyCells._('show');

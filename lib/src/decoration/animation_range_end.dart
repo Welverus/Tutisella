@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `animation-range-end` style property.
+///
+/// [🇹🇷] `animation-range-end` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `animation-range-end` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(animationRangeEnd: AnimationRangeEnd.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class AnimationRangeEnd extends PageDecorationValue {
   const AnimationRangeEnd._(super.value) : super._();
   static const normal = AnimationRangeEnd._('normal');

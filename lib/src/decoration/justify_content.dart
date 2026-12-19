@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `justify-content` style property.
+///
+/// [🇹🇷] `justify-content` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `justify-content` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(justifyContent: JustifyContent.normal)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class JustifyContent extends PageDecorationValue {
   const JustifyContent._(super.value) : super._();
   static const normal = JustifyContent._('normal');

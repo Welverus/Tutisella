@@ -1,5 +1,17 @@
 part of '../attributes.dart';
 
+/// [🇬🇧] Typed HTML `referrer-policy` attribute value.
+///
+/// [🇹🇷] HTML `referrer-policy` niteliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] HTML `referrer-policy` एट्रिब्यूट के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Attributes(referrerPolicy: HtmlReferrerPolicy.noReferrer)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class HtmlReferrerPolicy extends HtmlAttributeValue {
   const HtmlReferrerPolicy._(super.value) : super._();
   static const noReferrer = HtmlReferrerPolicy._("no-referrer");

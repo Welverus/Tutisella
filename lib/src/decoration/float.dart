@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `float` style property.
+///
+/// [🇹🇷] `float` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `float` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(float: Float.left)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Float extends PageDecorationValue {
   const Float._(super.value) : super._();
   static const left = Float._('left');

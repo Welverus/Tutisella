@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `padding-top` style property.
+///
+/// [🇹🇷] `padding-top` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `padding-top` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(paddingTop: PaddingTop.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class PaddingTop extends PageDecorationValue {
   const PaddingTop._(super.value) : super._();
   static const inherit = PaddingTop._('inherit');

@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `unicode-bidi` style property.
+///
+/// [🇹🇷] `unicode-bidi` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `unicode-bidi` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(unicodeBidi: UnicodeBidi.normal)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class UnicodeBidi extends PageDecorationValue {
   const UnicodeBidi._(super.value) : super._();
   static const normal = UnicodeBidi._('normal');

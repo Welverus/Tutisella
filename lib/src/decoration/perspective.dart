@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `perspective` style property.
+///
+/// [🇹🇷] `perspective` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `perspective` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(perspective: Perspective.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Perspective extends PageDecorationValue {
   const Perspective._(super.value) : super._();
   static const none = Perspective._('none');

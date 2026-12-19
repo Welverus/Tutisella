@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `line-break` style property.
+///
+/// [🇹🇷] `line-break` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `line-break` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(lineBreak: LineBreak.auto)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class LineBreak extends PageDecorationValue {
   const LineBreak._(super.value) : super._();
   static const auto = LineBreak._('auto');

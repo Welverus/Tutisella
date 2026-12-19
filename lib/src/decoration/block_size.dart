@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `block-size` style property.
+///
+/// [🇹🇷] `block-size` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `block-size` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(blockSize: BlockSize.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class BlockSize extends PageDecorationValue {
   const BlockSize._(super.value) : super._();
   static const auto = BlockSize._('auto');

@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `user-select` style property.
+///
+/// [🇹🇷] `user-select` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `user-select` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(userSelect: UserSelect.auto)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class UserSelect extends PageDecorationValue {
   const UserSelect._(super.value) : super._();
   static const auto = UserSelect._('auto');

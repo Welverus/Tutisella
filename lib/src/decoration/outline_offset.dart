@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `outline-offset` style property.
+///
+/// [🇹🇷] `outline-offset` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `outline-offset` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(outlineOffset: OutlineOffset.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class OutlineOffset extends PageDecorationValue {
   const OutlineOffset._(super.value) : super._();
   static const inherit = OutlineOffset._('inherit');

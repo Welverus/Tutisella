@@ -23,7 +23,7 @@ Page docsHuman() {
       final docs = await Assets.readJson("docs.json") as List;
       Set<String> categories = {};
       for (Map<String, dynamic> element in docs) {
-        categories.add(element["category"] ?? "Unknown");
+        categories.add(element["category"] ?? Lang.get("unknown"));
       }
       for (var category in categories) {
         docsBlocks.add(.h2(category));
@@ -49,10 +49,10 @@ Page docsHuman() {
       topBar(page: 1, info: Page.info),
       .sizedBox(height: 40),
       .h2(
-        "Tutisella! Dökümanları",
+        Lang.get("docs_human_title"),
         decoration: Decoration(textAlign: .center, fontWeight: .bolder),
       ),
-      .p("İnsanlar için!"),
+      .p(Lang.get("docs_human_subtitle")),
       .column(
         crossAlignment: .start,
         mainAlignment: .start,

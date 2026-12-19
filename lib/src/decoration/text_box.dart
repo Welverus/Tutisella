@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `text-box` style property.
+///
+/// [🇹🇷] `text-box` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `text-box` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(textBox: TextBox.normal)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class TextBox extends PageDecorationValue {
   const TextBox._(super.value) : super._();
   static const normal = TextBox._('normal');

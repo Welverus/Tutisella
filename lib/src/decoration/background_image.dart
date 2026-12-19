@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `background-image` style property.
+///
+/// [🇹🇷] `background-image` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `background-image` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(backgroundImage: BackgroundImage.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class BackgroundImage extends PageDecorationValue {
   const BackgroundImage._(super.value, {this.opacity, this.filter}) : super._();
 

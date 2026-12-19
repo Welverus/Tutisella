@@ -23,6 +23,18 @@ String? _messageToast(
   );
 }
 
+/// [🇬🇧] Displays a green success toast notification at the selected screen position.
+///
+/// [🇹🇷] Seçilen ekran konumunda yeşil bir başarı bildirimi gösterir.
+///
+/// [🇮🇳] चुनी हुई स्क्रीन स्थिति पर एक हरा सफलता टोस्ट दिखाता है।
+///
+/// Example:
+/// ```dart
+/// showSuccessToast("Saved successfully.");
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 String? showSuccessToast(
   String message, {
   ToastPosition position = ToastPosition.bottomCenter,
@@ -36,6 +48,18 @@ String? showSuccessToast(
   );
 }
 
+/// [🇬🇧] Displays a red error toast notification at the selected screen position.
+///
+/// [🇹🇷] Seçilen ekran konumunda kırmızı bir hata bildirimi gösterir.
+///
+/// [🇮🇳] चुनी हुई स्क्रीन स्थिति पर एक लाल त्रुटि टोस्ट दिखाता है।
+///
+/// Example:
+/// ```dart
+/// showErrorToast("Something went wrong.");
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 String? showErrorToast(
   String message, {
   ToastPosition position = ToastPosition.bottomCenter,
@@ -49,6 +73,18 @@ String? showErrorToast(
   );
 }
 
+/// [🇬🇧] Displays an amber warning toast notification at the selected screen position.
+///
+/// [🇹🇷] Seçilen ekran konumunda sarı bir uyarı bildirimi gösterir.
+///
+/// [🇮🇳] चुनी हुई स्क्रीन स्थिति पर एक पीला चेतावनी टोस्ट दिखाता है।
+///
+/// Example:
+/// ```dart
+/// showWarningToast("Check your input.");
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 String? showWarningToast(
   String message, {
   ToastPosition position = ToastPosition.bottomCenter,
@@ -62,6 +98,18 @@ String? showWarningToast(
   );
 }
 
+/// [🇬🇧] Displays a blue informational toast notification at the selected screen position.
+///
+/// [🇹🇷] Seçilen ekran konumunda mavi bir bilgilendirme bildirimi gösterir.
+///
+/// [🇮🇳] चुनी हुई स्क्रीन स्थिति पर एक नीला जानकारी टोस्ट दिखाता है।
+///
+/// Example:
+/// ```dart
+/// showInfoToast("New update available.");
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 String? showInfoToast(
   String message, {
   ToastPosition position = ToastPosition.bottomCenter,

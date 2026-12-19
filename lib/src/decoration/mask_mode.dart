@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `mask-mode` style property.
+///
+/// [🇹🇷] `mask-mode` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `mask-mode` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(maskMode: MaskMode.alpha)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class MaskMode extends PageDecorationValue {
   const MaskMode._(super.value) : super._();
   static const alpha = MaskMode._('alpha');

@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `border` style property.
+///
+/// [🇹🇷] `border` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `border` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(border: Border.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Border extends PageDecorationValue {
   const Border._(super.value) : super._();
   static const thin = Border._('thin');

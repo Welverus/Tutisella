@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `mask` style property.
+///
+/// [🇹🇷] `mask` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `mask` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(mask: Mask.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Mask extends PageDecorationValue {
   const Mask._(super.value) : super._();
   static const none = Mask._('none');

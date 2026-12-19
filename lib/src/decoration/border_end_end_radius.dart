@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `border-end-end-radius` style property.
+///
+/// [🇹🇷] `border-end-end-radius` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `border-end-end-radius` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(borderEndEndRadius: BorderEndEndRadius.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class BorderEndEndRadius extends PageDecorationValue {
   const BorderEndEndRadius._(super.value) : super._();
   static const inherit = BorderEndEndRadius._('inherit');

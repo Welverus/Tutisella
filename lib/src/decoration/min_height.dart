@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `min-height` style property.
+///
+/// [🇹🇷] `min-height` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `min-height` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(minHeight: MinHeight.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class MinHeight extends PageDecorationValue {
   const MinHeight._(super.value) : super._();
   static const auto = MinHeight._('auto');

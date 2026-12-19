@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `inset-inline-end` style property.
+///
+/// [🇹🇷] `inset-inline-end` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `inset-inline-end` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(insetInlineEnd: InsetInlineEnd.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class InsetInlineEnd extends PageDecorationValue {
   const InsetInlineEnd._(super.value) : super._();
   static const auto = InsetInlineEnd._('auto');

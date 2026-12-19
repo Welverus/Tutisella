@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `direction` style property.
+///
+/// [🇹🇷] `direction` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `direction` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(direction: Direction.ltr)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Direction extends PageDecorationValue {
   const Direction._(super.value) : super._();
   static const ltr = Direction._('ltr');

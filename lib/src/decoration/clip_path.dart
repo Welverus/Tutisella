@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `clip-path` style property.
+///
+/// [🇹🇷] `clip-path` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `clip-path` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(clipPath: ClipPath.contentBox)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ClipPath extends PageDecorationValue {
   const ClipPath._(super.value) : super._();
   static const contentBox = ClipPath._('content-box');

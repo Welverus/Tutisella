@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Base value type for strongly-typed CSS decoration properties in [Decoration].
+///
+/// [🇹🇷] [Decoration] içindeki tipli CSS stil özellikleri için temel değer sınıfıdır.
+///
+/// [🇮🇳] [Decoration] में टाइप किए गए CSS स्टाइल गुणों के लिए आधार मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// final css = Colors.turquoise.toCss();
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 abstract class PageDecorationValue {
   const PageDecorationValue._(this.value);
   final String value;

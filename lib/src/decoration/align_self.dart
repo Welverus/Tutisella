@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `align-self` style property.
+///
+/// [🇹🇷] `align-self` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `align-self` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(alignSelf: AlignSelf.auto)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class AlignSelf extends PageDecorationValue {
   const AlignSelf._(super.value) : super._();
   static const auto = AlignSelf._('auto');

@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `marker-start` style property.
+///
+/// [🇹🇷] `marker-start` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `marker-start` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(markerStart: MarkerStart.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class MarkerStart extends PageDecorationValue {
   const MarkerStart._(super.value) : super._();
   static const none = MarkerStart._('none');

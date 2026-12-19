@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `display` style property.
+///
+/// [🇹🇷] `display` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `display` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(display: Display.block)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Display extends PageDecorationValue {
   const Display._(super.value) : super._();
   static const block = Display._('block');

@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `background-attachment` style property.
+///
+/// [🇹🇷] `background-attachment` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `background-attachment` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(backgroundAttachment: BackgroundAttachment.scroll)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class BackgroundAttachment extends PageDecorationValue {
   const BackgroundAttachment._(super.value) : super._();
   static const scroll = BackgroundAttachment._('scroll');

@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `font-smooth` style property.
+///
+/// [🇹🇷] `font-smooth` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `font-smooth` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(fontSmooth: FontSmooth.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class FontSmooth extends PageDecorationValue {
   const FontSmooth._(super.value) : super._();
   static const auto = FontSmooth._('auto');

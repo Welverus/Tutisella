@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `background-size` style property.
+///
+/// [🇹🇷] `background-size` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `background-size` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(backgroundSize: BackgroundSize.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class BackgroundSize extends PageDecorationValue {
   const BackgroundSize._(super.value) : super._();
   static const auto = BackgroundSize._('auto');

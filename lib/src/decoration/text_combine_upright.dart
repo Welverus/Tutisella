@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `text-combine-upright` style property.
+///
+/// [🇹🇷] `text-combine-upright` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `text-combine-upright` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(textCombineUpright: TextCombineUpright.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class TextCombineUpright extends PageDecorationValue {
   const TextCombineUpright._(super.value) : super._();
   static const none = TextCombineUpright._('none');

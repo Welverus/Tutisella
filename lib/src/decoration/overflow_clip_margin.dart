@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `overflow-clip-margin` style property.
+///
+/// [🇹🇷] `overflow-clip-margin` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `overflow-clip-margin` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(overflowClipMargin: OverflowClipMargin.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class OverflowClipMargin extends PageDecorationValue {
   const OverflowClipMargin._(super.value) : super._();
   static const contentBox = OverflowClipMargin._('content-box');

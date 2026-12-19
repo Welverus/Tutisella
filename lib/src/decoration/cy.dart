@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `cy` style property.
+///
+/// [🇹🇷] `cy` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `cy` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(cy: Cy.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Cy extends PageDecorationValue {
   const Cy._(super.value) : super._();
   static const inherit = Cy._('inherit');

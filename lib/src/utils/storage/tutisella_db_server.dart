@@ -1,5 +1,18 @@
 import '../helpers/print.dart' as log;
 
+/// [🇬🇧] Persistent browser IndexedDB key-value store organized into named boxes.
+///
+/// [🇹🇷] İsimlendirilmiş kutular halinde çalışan kalıcı tarayıcı IndexedDB veri deposudur.
+///
+/// [🇮🇳] नामित बॉक्स में व्यवस्थित स्थायी ब्राउज़र IndexedDB कुंजी-मान डेटा स्टोर है।
+///
+/// Example:
+/// ```dart
+/// final db = TutisellaDB();
+/// await db.add(box: "settings", tag: "theme", value: "dark");
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 class TutisellaDB {
   final String name;
   TutisellaDB([this.name = "default"]);

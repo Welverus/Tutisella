@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `stroke-opacity` style property.
+///
+/// [🇹🇷] `stroke-opacity` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `stroke-opacity` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(strokeOpacity: StrokeOpacity.number(1))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class StrokeOpacity extends PageDecorationValue {
   const StrokeOpacity._(super.value) : super._();
   static const inherit = StrokeOpacity._('inherit');

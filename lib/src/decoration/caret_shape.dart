@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `caret-shape` style property.
+///
+/// [🇹🇷] `caret-shape` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `caret-shape` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(caretShape: CaretShape.auto)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class CaretShape extends PageDecorationValue {
   const CaretShape._(super.value) : super._();
   static const auto = CaretShape._('auto');

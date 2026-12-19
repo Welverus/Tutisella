@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `fill` style property.
+///
+/// [🇹🇷] `fill` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `fill` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(fill: Fill.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Fill extends PageDecorationValue {
   const Fill._(super.value) : super._();
   static const none = Fill._('none');

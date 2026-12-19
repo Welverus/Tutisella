@@ -83,6 +83,21 @@ class _NativeMotionPlayer implements MotionPlayer {
   }
 }
 
+/// [🇬🇧] Runs a Web Animations API keyframe animation on the element matching [id].
+///
+/// [🇹🇷] [id] değerine sahip öğe üzerinde Web Animations API kare animasyonu çalıştırır.
+///
+/// [🇮🇳] [id] वाले एलिमेंट पर Web Animations API कीफ़्रेम एनीमेशन चलाता है।
+///
+/// Example:
+/// ```dart
+/// await animate("box", frames: [
+///   MotionFrame(styles: {"opacity": "0"}),
+///   MotionFrame(styles: {"opacity": "1"}),
+/// ]);
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 Future<MotionPlayer?> animate(
   String id, {
   required List<MotionFrame> frames,
@@ -151,12 +166,36 @@ MotionPlayer? _animateElement(
   }
 }
 
+/// [🇬🇧] Stops any active [animate] playback on the element matching [id].
+///
+/// [🇹🇷] [id] değerine sahip öğedeki etkin [animate] oynatmasını durdurur.
+///
+/// [🇮🇳] [id] वाले एलिमेंट पर चल रहे सक्रिय [animate] को रोकता है।
+///
+/// Example:
+/// ```dart
+/// stopAnimation("box");
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 void stopAnimation(String id) {
   if (!_isCurrentNavigationScope) return;
   final node = web.document.getElementById(id);
   if (node != null) _motionPlayers[node]?.cancel();
 }
 
+/// [🇬🇧] Stops and cancels all running element animations on the current page.
+///
+/// [🇹🇷] Geçerli sayfada çalışan tüm öğe animasyonlarını durdurur ve iptal eder.
+///
+/// [🇮🇳] वर्तमान पेज पर चल रहे सभी एलिमेंट एनीमेशन रोकता और रद्द करता है।
+///
+/// Example:
+/// ```dart
+/// stopAllAnimations();
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 void stopAllAnimations() {
   if (!_isCurrentNavigationScope) return;
   _clearMotionPlayers();

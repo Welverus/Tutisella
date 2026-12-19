@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `scroll-margin-block-end` style property.
+///
+/// [🇹🇷] `scroll-margin-block-end` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `scroll-margin-block-end` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(scrollMarginBlockEnd: ScrollMarginBlockEnd.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ScrollMarginBlockEnd extends PageDecorationValue {
   const ScrollMarginBlockEnd._(super.value) : super._();
   static const inherit = ScrollMarginBlockEnd._('inherit');

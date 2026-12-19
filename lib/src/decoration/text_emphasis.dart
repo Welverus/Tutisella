@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `text-emphasis` style property.
+///
+/// [🇹🇷] `text-emphasis` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `text-emphasis` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(textEmphasis: TextEmphasis.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class TextEmphasis extends PageDecorationValue {
   const TextEmphasis._(super.value) : super._();
   static const none = TextEmphasis._('none');

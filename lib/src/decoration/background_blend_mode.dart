@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `background-blend-mode` style property.
+///
+/// [🇹🇷] `background-blend-mode` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `background-blend-mode` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(backgroundBlendMode: BackgroundBlendMode.normal)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class BackgroundBlendMode extends PageDecorationValue {
   const BackgroundBlendMode._(super.value) : super._();
   static const normal = BackgroundBlendMode._('normal');

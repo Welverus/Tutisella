@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `margin-right` style property.
+///
+/// [🇹🇷] `margin-right` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `margin-right` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(marginRight: MarginRight.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class MarginRight extends PageDecorationValue {
   const MarginRight._(super.value) : super._();
   static const auto = MarginRight._('auto');

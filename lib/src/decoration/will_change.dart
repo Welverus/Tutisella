@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `will-change` style property.
+///
+/// [🇹🇷] `will-change` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `will-change` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(willChange: WillChange.auto)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class WillChange extends PageDecorationValue {
   const WillChange._(super.value) : super._();
   static const auto = WillChange._('auto');

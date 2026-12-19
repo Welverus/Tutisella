@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `outline-width` style property.
+///
+/// [🇹🇷] `outline-width` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `outline-width` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(outlineWidth: OutlineWidth.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class OutlineWidth extends PageDecorationValue {
   const OutlineWidth._(super.value) : super._();
   static const thin = OutlineWidth._('thin');

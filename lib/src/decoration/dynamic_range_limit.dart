@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `dynamic-range-limit` style property.
+///
+/// [🇹🇷] `dynamic-range-limit` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `dynamic-range-limit` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(dynamicRangeLimit: DynamicRangeLimit.standard)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class DynamicRangeLimit extends PageDecorationValue {
   const DynamicRangeLimit._(super.value) : super._();
   static const standard = DynamicRangeLimit._('standard');

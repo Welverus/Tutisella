@@ -1,5 +1,17 @@
 part of '../attributes.dart';
 
+/// [🇬🇧] Typed HTML `aria-current` attribute value.
+///
+/// [🇹🇷] HTML `aria-current` niteliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] HTML `aria-current` एट्रिब्यूट के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Attributes(ariaCurrent: HtmlAriaCurrent.date)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class HtmlAriaCurrent extends HtmlAttributeValue {
   const HtmlAriaCurrent._(super.value) : super._();
   static const date = HtmlAriaCurrent._("date");

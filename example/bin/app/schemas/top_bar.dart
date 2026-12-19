@@ -1,5 +1,7 @@
 import 'package:tutisella/tutisella.dart';
 
+import '../../constants/country.dart';
+
 String? hoveredPath;
 Block _item(
   int page, {
@@ -81,11 +83,16 @@ Block topBar({required int page, required PageInfo info}) {
                           ], angle: 100),
                         ),
                       ),
-                      _item(page, path: "/", name: "Ana Sayfa", thisPage: 0),
+                      _item(
+                        page,
+                        path: "/",
+                        name: Lang.get("nav_home"),
+                        thisPage: 0,
+                      ),
                       _item(
                         page,
                         path: "/docs",
-                        name: "Dökümanlar",
+                        name: Lang.get("nav_docs"),
                         thisPage: 1,
                       ),
 
@@ -95,12 +102,6 @@ Block topBar({required int page, required PageInfo info}) {
                         name: "Welverus",
                         thisPage: 3,
                       ),
-                      // _item(
-                      //   page,
-                      //   path: "/schemas",
-                      //   name: "Şemalar",
-                      //   thisPage: 4,
-                      // ),
                     ],
                   ),
                 );
@@ -125,11 +126,44 @@ Block topBar({required int page, required PageInfo info}) {
         mainAlignment: .end,
         gap: .px(16),
         contents: [
-          _item(page, path: "/", name: "Ana Sayfa", thisPage: 0),
-          _item(page, path: "/docs", name: "Dökümanlar", thisPage: 1),
+          _item(page, path: "/", name: Lang.get("nav_home"), thisPage: 0),
+          _item(page, path: "/docs", name: Lang.get("nav_docs"), thisPage: 1),
           _item(page, path: "/welverus", name: "Welverus", thisPage: 3),
-          //_item(page, path: "/schemas", name: "Şemalar", thisPage: 4),
-          .row(contents: [.icon(Icons.githubLogo)]),
+          .row(
+            gap: .px(12),
+            contents: [
+              .icon(Icons.githubLogo),
+              .strong(
+                langFlags[Lang.current] ?? "🏴‍☠️",
+                decoration: Decoration(cursor: .pointer),
+                attributes: Attributes(
+                  onClick: HtmlOnClick((details) {
+                    showModal(
+                      decoration: Decoration(
+                        alignSelf: .center,
+                        width: .pxResponsive(
+                          isDesktop: 500,
+                          isMobile: Page.info.width * 0.9,
+                          isTablet: 500,
+                        ),
+                      ),
+                      title: "Bayrak Seç",
+                      buttons: [
+                        ...getCountryNames().map((e) {
+                          return modalButton(
+                            e,
+                            onTap: () async {
+                              await Lang.set(getLangCode(e) ?? Lang.current);
+                            },
+                          );
+                        }),
+                      ],
+                    );
+                  }),
+                ),
+              ),
+            ],
+          ),
         ],
       ),
     ],

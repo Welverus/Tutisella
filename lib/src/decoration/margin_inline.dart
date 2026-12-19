@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `margin-inline` style property.
+///
+/// [🇹🇷] `margin-inline` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `margin-inline` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(marginInline: MarginInline.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class MarginInline extends PageDecorationValue {
   const MarginInline._(super.value) : super._();
   static const auto = MarginInline._('auto');

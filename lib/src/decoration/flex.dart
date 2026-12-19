@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `flex` style property.
+///
+/// [🇹🇷] `flex` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `flex` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(flex: Flex.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Flex extends PageDecorationValue {
   const Flex._(super.value) : super._();
   static const none = Flex._('none');

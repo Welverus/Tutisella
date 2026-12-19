@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `gap` style property.
+///
+/// [🇹🇷] `gap` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `gap` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(gap: Gap.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Gap extends PageDecorationValue {
   const Gap._(super.value) : super._();
   static const normal = Gap._('normal');

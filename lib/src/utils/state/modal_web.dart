@@ -21,6 +21,21 @@ class _ModalEntry {
   });
 }
 
+/// [🇬🇧] Opens a bottom-sheet modal with a title and action [buttons], returning the chosen result.
+///
+/// [🇹🇷] Başlık ve işlem düğmeleriyle alttan açılan bir pencere (modal) açar ve seçilen sonucu döndürür.
+///
+/// [🇮🇳] शीर्षक और एक्शन [buttons] के साथ एक बॉटम मोडल खोलता है और चुना गया परिणाम लौटाता है।
+///
+/// Example:
+/// ```dart
+/// final choice = await showModal(
+///   title: "Select",
+///   buttons: [modalButton("OK", result: true)],
+/// );
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 Future<dynamic> showModal({
   required String title,
   required List<Block> buttons,
@@ -179,6 +194,18 @@ Future<dynamic> showModal({
   return entry.result.future;
 }
 
+/// [🇬🇧] Closes the active modal and resolves its future with [result].
+///
+/// [🇹🇷] Etkin modal pencereyi kapatır ve sonucunu [result] ile tamamlar.
+///
+/// [🇮🇳] सक्रिय मोडल को बंद करता है और उसका परिणाम [result] के साथ पूरा करता है।
+///
+/// Example:
+/// ```dart
+/// await closeModal(true);
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 Future<void> closeModal([dynamic result]) async {
   if (!_isCurrentNavigationScope) return;
   if (_modals.isEmpty || _modals.last.centered) return;

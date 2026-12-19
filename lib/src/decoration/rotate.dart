@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `rotate` style property.
+///
+/// [🇹🇷] `rotate` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `rotate` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(rotate: Rotate.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Rotate extends PageDecorationValue {
   const Rotate._(super.value) : super._();
   static const none = Rotate._('none');

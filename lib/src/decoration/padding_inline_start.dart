@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `padding-inline-start` style property.
+///
+/// [🇹🇷] `padding-inline-start` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `padding-inline-start` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(paddingInlineStart: PaddingInlineStart.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class PaddingInlineStart extends PageDecorationValue {
   const PaddingInlineStart._(super.value) : super._();
   static const inherit = PaddingInlineStart._('inherit');

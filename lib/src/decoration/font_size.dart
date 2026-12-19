@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `font-size` style property.
+///
+/// [🇹🇷] `font-size` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `font-size` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(fontSize: FontSize.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class FontSize extends PageDecorationValue {
   const FontSize._(super.value) : super._();
   static const xxSmall = FontSize._('xx-small');

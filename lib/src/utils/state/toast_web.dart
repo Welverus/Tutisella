@@ -83,6 +83,18 @@ bool _toastIsTop(ToastPosition position) {
   }.contains(position);
 }
 
+/// [🇬🇧] Displays a customizable floating toast notification on the client.
+///
+/// [🇹🇷] İstemci tarafında özelleştirilebilir bir bildirim (toast) gösterir.
+///
+/// [🇮🇳] क्लाइंट पर कस्टमाइज़ करने योग्य फ़्लोटिंग टोस्ट सूचना दिखाता है।
+///
+/// Example:
+/// ```dart
+/// showToast(content: .p("Hello"));
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 String? showToast({
   required Block content,
   ToastPosition position = ToastPosition.bottomCenter,
@@ -360,6 +372,18 @@ void _registerToastEvents(
   );
 }
 
+/// [🇬🇧] Dismisses an active toast notification by its [id].
+///
+/// [🇹🇷] Etkin bir bildirimi [id] değerine göre kapatır.
+///
+/// [🇮🇳] उसकी [id] के आधार पर एक सक्रिय टोस्ट सूचना बंद करता है।
+///
+/// Example:
+/// ```dart
+/// removeToast(toastId);
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 void removeToast(String? id) {
   final toast = _toasts[id];
   if (toast == null || toast.closing) return;
@@ -398,6 +422,18 @@ void removeToast(String? id) {
   });
 }
 
+/// [🇬🇧] Dismisses all currently visible toast notifications.
+///
+/// [🇹🇷] Ekranda görünen tüm bildirimleri kapatır.
+///
+/// [🇮🇳] वर्तमान में दिख रही सभी टोस्ट सूचनाओं को बंद करता है।
+///
+/// Example:
+/// ```dart
+/// removeAllToasts();
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 void removeAllToasts() {
   if (!_isCurrentNavigationScope) return;
   for (final id in _toasts.keys.toList()) {

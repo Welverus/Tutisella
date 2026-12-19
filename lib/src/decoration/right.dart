@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `right` style property.
+///
+/// [🇹🇷] `right` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `right` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(right: Right.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Right extends PageDecorationValue {
   const Right._(super.value) : super._();
   static const auto = Right._('auto');

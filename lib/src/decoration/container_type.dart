@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `container-type` style property.
+///
+/// [🇹🇷] `container-type` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `container-type` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(containerType: ContainerType.normal)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ContainerType extends PageDecorationValue {
   const ContainerType._(super.value) : super._();
   static const normal = ContainerType._('normal');

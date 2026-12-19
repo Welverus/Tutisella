@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `counter-set` style property.
+///
+/// [🇹🇷] `counter-set` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `counter-set` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(counterSet: CounterSet.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class CounterSet extends PageDecorationValue {
   const CounterSet._(super.value) : super._();
   static const none = CounterSet._('none');

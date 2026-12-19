@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `text-decoration-style` style property.
+///
+/// [🇹🇷] `text-decoration-style` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `text-decoration-style` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(textDecorationStyle: TextDecorationStyle.solid)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class TextDecorationStyle extends PageDecorationValue {
   const TextDecorationStyle._(super.value) : super._();
   static const solid = TextDecorationStyle._('solid');

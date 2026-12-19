@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `margin-bottom` style property.
+///
+/// [🇹🇷] `margin-bottom` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `margin-bottom` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(marginBottom: MarginBottom.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class MarginBottom extends PageDecorationValue {
   const MarginBottom._(super.value) : super._();
   static const auto = MarginBottom._('auto');

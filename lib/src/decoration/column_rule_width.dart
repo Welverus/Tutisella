@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `column-rule-width` style property.
+///
+/// [🇹🇷] `column-rule-width` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `column-rule-width` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(columnRuleWidth: ColumnRuleWidth.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ColumnRuleWidth extends PageDecorationValue {
   const ColumnRuleWidth._(super.value) : super._();
   static const thin = ColumnRuleWidth._('thin');

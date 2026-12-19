@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `offset-rotate` style property.
+///
+/// [🇹🇷] `offset-rotate` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `offset-rotate` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(offsetRotate: OffsetRotate.auto)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class OffsetRotate extends PageDecorationValue {
   const OffsetRotate._(super.value) : super._();
   static const auto = OffsetRotate._('auto');

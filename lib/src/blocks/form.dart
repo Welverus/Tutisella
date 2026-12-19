@@ -2,6 +2,18 @@ import 'package:tutisella/tutisella.dart';
 
 import 'block_builder.dart';
 
+/// [🇬🇧] Factory builders for `<form>`, `<fieldset>`, `<legend>`, `<label>`, and `<output>` blocks.
+///
+/// [🇹🇷] `<form>`, `<fieldset>`, `<legend>`, `<label>` ve `<output>` blokları için oluşturucular sunar.
+///
+/// [🇮🇳] `<form>`, `<fieldset>`, `<legend>`, `<label>` और `<output>` ब्लॉक के लिए बिल्डर प्रदान करता है।
+///
+/// Example:
+/// ```dart
+/// Form.create(contents: [Input.text(name: "email"), Button.submit("Send")])
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 class Form {
   static Block create({
     required List<Block> contents,

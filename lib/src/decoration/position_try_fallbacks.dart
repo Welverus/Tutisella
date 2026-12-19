@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `position-try-fallbacks` style property.
+///
+/// [🇹🇷] `position-try-fallbacks` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `position-try-fallbacks` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(positionTryFallbacks: PositionTryFallbacks.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class PositionTryFallbacks extends PageDecorationValue {
   const PositionTryFallbacks._(super.value) : super._();
   static const none = PositionTryFallbacks._('none');

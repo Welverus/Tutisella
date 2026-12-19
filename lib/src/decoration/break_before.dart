@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `break-before` style property.
+///
+/// [🇹🇷] `break-before` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `break-before` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(breakBefore: BreakBefore.auto)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class BreakBefore extends PageDecorationValue {
   const BreakBefore._(super.value) : super._();
   static const auto = BreakBefore._('auto');

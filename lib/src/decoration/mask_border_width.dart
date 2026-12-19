@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `mask-border-width` style property.
+///
+/// [🇹🇷] `mask-border-width` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `mask-border-width` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(maskBorderWidth: MaskBorderWidth.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class MaskBorderWidth extends PageDecorationValue {
   const MaskBorderWidth._(super.value) : super._();
   static const auto = MaskBorderWidth._('auto');

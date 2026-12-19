@@ -101,6 +101,18 @@ Future<List<PickedFile>?> _selectPickerFiles({
   }
 }
 
+/// [🇬🇧] Prompts the user to choose a single local file and returns a [PickedFile].
+///
+/// [🇹🇷] Kullanıcının tek bir yerel dosya seçmesini ister ve bir [PickedFile] döndürür.
+///
+/// [🇮🇳] उपयोगकर्ता से एक स्थानीय फ़ाइल चुनने के लिए कहता है और [PickedFile] लौटाता है।
+///
+/// Example:
+/// ```dart
+/// final file = await showFilePicker(allowedExtensions: ["pdf"]);
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 Future<PickedFile?> showFilePicker({
   List<String> allowedExtensions = const [],
   int? maxFileSize,
@@ -114,6 +126,18 @@ Future<PickedFile?> showFilePicker({
   return result?.firstOrNull;
 }
 
+/// [🇬🇧] Prompts the user to choose multiple local files and returns a [PickedFile] list.
+///
+/// [🇹🇷] Kullanıcının birden fazla yerel dosya seçmesini ister ve [PickedFile] listesi döndürür.
+///
+/// [🇮🇳] उपयोगकर्ता से एकाधिक स्थानीय फ़ाइलें चुनने के लिए कहता है और [PickedFile] सूची लौटाता है।
+///
+/// Example:
+/// ```dart
+/// final files = await showFilesPicker(maxFiles: 5);
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 Future<List<PickedFile>?> showFilesPicker({
   List<String> allowedExtensions = const [],
   int? maxFileSize,
@@ -127,6 +151,18 @@ Future<List<PickedFile>?> showFilesPicker({
   );
 }
 
+/// [🇬🇧] Prompts the user to select a single image file and returns a [PickedFile].
+///
+/// [🇹🇷] Kullanıcının tek bir görsel dosyası seçmesini ister ve bir [PickedFile] döndürür.
+///
+/// [🇮🇳] उपयोगकर्ता से एक छवि फ़ाइल चुनने के लिए कहता है और [PickedFile] लौटाता है।
+///
+/// Example:
+/// ```dart
+/// final image = await showImagePicker();
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 Future<PickedFile?> showImagePicker({int? maxFileSize}) async {
   final result = await _selectPickerFiles(
     multiple: false,

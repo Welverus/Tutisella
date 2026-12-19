@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `min-inline-size` style property.
+///
+/// [🇹🇷] `min-inline-size` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `min-inline-size` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(minInlineSize: MinInlineSize.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class MinInlineSize extends PageDecorationValue {
   const MinInlineSize._(super.value) : super._();
   static const auto = MinInlineSize._('auto');

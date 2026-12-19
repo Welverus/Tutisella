@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `width` style property.
+///
+/// [🇹🇷] `width` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `width` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(width: Width.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Width extends PageDecorationValue {
   const Width._(super.value) : super._();
   static const auto = Width._('auto');

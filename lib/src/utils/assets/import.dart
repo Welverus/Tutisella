@@ -2,6 +2,18 @@ import 'dart:convert';
 
 import 'assets.dart';
 
+/// [🇬🇧] Helper to include Google Fonts, local fonts, stylesheets, scripts, and favicons on a [Page].
+///
+/// [🇹🇷] Bir [Page] sayfasına Google Fonts, yerel yazı tipleri, CSS, JavaScript ve simge eklemek için kullanılır.
+///
+/// [🇮🇳] किसी [Page] में Google Fonts, लोकल फ़ॉन्ट, CSS, स्क्रिप्ट और फेविकॉन जोड़ने के लिए उपयोगी है।
+///
+/// Example:
+/// ```dart
+/// Import.googleFont("Ubuntu Mono")
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 class Import {
   final String _html;
   const Import._(this._html);

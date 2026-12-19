@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `background-position-x` style property.
+///
+/// [🇹🇷] `background-position-x` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `background-position-x` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(backgroundPositionX: BackgroundPositionX.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class BackgroundPositionX extends PageDecorationValue {
   const BackgroundPositionX._(super.value) : super._();
   static const center = BackgroundPositionX._('center');

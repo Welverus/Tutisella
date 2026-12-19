@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `object-position` style property.
+///
+/// [🇹🇷] `object-position` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `object-position` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(objectPosition: ObjectPosition.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ObjectPosition extends PageDecorationValue {
   const ObjectPosition._(super.value) : super._();
   static const left = ObjectPosition._('left');

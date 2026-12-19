@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `shape-outside` style property.
+///
+/// [🇹🇷] `shape-outside` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `shape-outside` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(shapeOutside: ShapeOutside.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ShapeOutside extends PageDecorationValue {
   const ShapeOutside._(super.value) : super._();
   static const none = ShapeOutside._('none');

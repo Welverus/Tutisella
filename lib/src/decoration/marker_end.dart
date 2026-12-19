@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `marker-end` style property.
+///
+/// [🇹🇷] `marker-end` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `marker-end` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(markerEnd: MarkerEnd.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class MarkerEnd extends PageDecorationValue {
   const MarkerEnd._(super.value) : super._();
   static const none = MarkerEnd._('none');

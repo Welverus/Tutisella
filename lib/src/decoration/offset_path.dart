@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `offset-path` style property.
+///
+/// [🇹🇷] `offset-path` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `offset-path` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(offsetPath: OffsetPath.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class OffsetPath extends PageDecorationValue {
   const OffsetPath._(super.value) : super._();
   static const none = OffsetPath._('none');

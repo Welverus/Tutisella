@@ -2,6 +2,18 @@ import 'package:tutisella/tutisella.dart';
 
 import 'block_builder.dart';
 
+/// [🇬🇧] Factory builders for HTML form inputs (`text`, `password`, `checkbox`, `select`, `textarea`, etc.).
+///
+/// [🇹🇷] HTML form giriş öğeleri (`text`, `password`, `checkbox`, `select`, `textarea` vb.) oluşturur.
+///
+/// [🇮🇳] HTML फ़ॉर्म इनपुट (`text`, `password`, `checkbox`, `select`, `textarea` आदि) बनाता है।
+///
+/// Example:
+/// ```dart
+/// Input.text(placeholder: "Enter name")
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 class Input {
   static Block create(
     String type, {

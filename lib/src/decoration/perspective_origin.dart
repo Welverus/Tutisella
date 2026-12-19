@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `perspective-origin` style property.
+///
+/// [🇹🇷] `perspective-origin` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `perspective-origin` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(perspectiveOrigin: PerspectiveOrigin.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class PerspectiveOrigin extends PageDecorationValue {
   const PerspectiveOrigin._(super.value) : super._();
   static const left = PerspectiveOrigin._('left');

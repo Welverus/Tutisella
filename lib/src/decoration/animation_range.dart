@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `animation-range` style property.
+///
+/// [🇹🇷] `animation-range` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `animation-range` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(animationRange: AnimationRange.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class AnimationRange extends PageDecorationValue {
   const AnimationRange._(super.value) : super._();
   static const normal = AnimationRange._('normal');

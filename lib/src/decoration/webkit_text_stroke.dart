@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `webkit-text-stroke` style property.
+///
+/// [🇹🇷] `webkit-text-stroke` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `webkit-text-stroke` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(webkitTextStroke: WebkitTextStroke.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class WebkitTextStroke extends PageDecorationValue {
   const WebkitTextStroke._(super.value) : super._();
   static const inherit = WebkitTextStroke._('inherit');

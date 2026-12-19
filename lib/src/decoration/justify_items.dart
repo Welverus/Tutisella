@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `justify-items` style property.
+///
+/// [🇹🇷] `justify-items` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `justify-items` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(justifyItems: JustifyItems.normal)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class JustifyItems extends PageDecorationValue {
   const JustifyItems._(super.value) : super._();
   static const normal = JustifyItems._('normal');

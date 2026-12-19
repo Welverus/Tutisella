@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `scroll-padding-block-start` style property.
+///
+/// [🇹🇷] `scroll-padding-block-start` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `scroll-padding-block-start` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(scrollPaddingBlockStart: ScrollPaddingBlockStart.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ScrollPaddingBlockStart extends PageDecorationValue {
   const ScrollPaddingBlockStart._(super.value) : super._();
   static const auto = ScrollPaddingBlockStart._('auto');

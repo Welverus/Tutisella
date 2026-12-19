@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `font-kerning` style property.
+///
+/// [🇹🇷] `font-kerning` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `font-kerning` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(fontKerning: FontKerning.auto)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class FontKerning extends PageDecorationValue {
   const FontKerning._(super.value) : super._();
   static const auto = FontKerning._('auto');

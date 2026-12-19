@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `border-image-repeat` style property.
+///
+/// [🇹🇷] `border-image-repeat` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `border-image-repeat` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(borderImageRepeat: BorderImageRepeat.stretch)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class BorderImageRepeat extends PageDecorationValue {
   const BorderImageRepeat._(super.value) : super._();
   static const stretch = BorderImageRepeat._('stretch');

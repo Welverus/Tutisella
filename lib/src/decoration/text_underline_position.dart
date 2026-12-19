@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `text-underline-position` style property.
+///
+/// [🇹🇷] `text-underline-position` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `text-underline-position` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(textUnderlinePosition: TextUnderlinePosition.auto)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class TextUnderlinePosition extends PageDecorationValue {
   const TextUnderlinePosition._(super.value) : super._();
   static const auto = TextUnderlinePosition._('auto');

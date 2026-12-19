@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `margin-block-end` style property.
+///
+/// [🇹🇷] `margin-block-end` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `margin-block-end` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(marginBlockEnd: MarginBlockEnd.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class MarginBlockEnd extends PageDecorationValue {
   const MarginBlockEnd._(super.value) : super._();
   static const auto = MarginBlockEnd._('auto');

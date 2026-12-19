@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `background-repeat-y` style property.
+///
+/// [🇹🇷] `background-repeat-y` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `background-repeat-y` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(backgroundRepeatY: BackgroundRepeatY.repeat)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class BackgroundRepeatY extends PageDecorationValue {
   const BackgroundRepeatY._(super.value) : super._();
   static const repeat = BackgroundRepeatY._('repeat');

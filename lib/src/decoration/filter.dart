@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `filter` style property.
+///
+/// [🇹🇷] `filter` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `filter` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(filter: Filter.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Filter extends PageDecorationValue {
   const Filter._(super.value) : super._();
   static const none = Filter._('none');

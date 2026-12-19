@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `interest-delay-end` style property.
+///
+/// [🇹🇷] `interest-delay-end` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `interest-delay-end` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(interestDelayEnd: InterestDelayEnd.normal)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class InterestDelayEnd extends PageDecorationValue {
   const InterestDelayEnd._(super.value) : super._();
   static const normal = InterestDelayEnd._('normal');

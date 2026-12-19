@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `letter-spacing` style property.
+///
+/// [🇹🇷] `letter-spacing` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `letter-spacing` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(letterSpacing: LetterSpacing.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class LetterSpacing extends PageDecorationValue {
   const LetterSpacing._(super.value) : super._();
   static const normal = LetterSpacing._('normal');

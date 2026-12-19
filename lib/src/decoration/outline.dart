@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `outline` style property.
+///
+/// [🇹🇷] `outline` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `outline` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(outline: Outline.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Outline extends PageDecorationValue {
   const Outline._(super.value) : super._();
   static const thin = Outline._('thin');

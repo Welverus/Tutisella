@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `scroll-marker-group` style property.
+///
+/// [🇹🇷] `scroll-marker-group` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `scroll-marker-group` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(scrollMarkerGroup: ScrollMarkerGroup.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ScrollMarkerGroup extends PageDecorationValue {
   const ScrollMarkerGroup._(super.value) : super._();
   static const none = ScrollMarkerGroup._('none');

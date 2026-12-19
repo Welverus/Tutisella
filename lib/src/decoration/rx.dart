@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `rx` style property.
+///
+/// [🇹🇷] `rx` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `rx` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(rx: Rx.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Rx extends PageDecorationValue {
   const Rx._(super.value) : super._();
   static const inherit = Rx._('inherit');

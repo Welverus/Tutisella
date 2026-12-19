@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `border-image` style property.
+///
+/// [🇹🇷] `border-image` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `border-image` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(borderImage: BorderImage.number(1))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class BorderImage extends PageDecorationValue {
   const BorderImage._(super.value) : super._();
   static const none = BorderImage._('none');

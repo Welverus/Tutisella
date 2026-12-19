@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `mask-size` style property.
+///
+/// [🇹🇷] `mask-size` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `mask-size` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(maskSize: MaskSize.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class MaskSize extends PageDecorationValue {
   const MaskSize._(super.value) : super._();
   static const auto = MaskSize._('auto');

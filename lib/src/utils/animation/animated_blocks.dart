@@ -3,6 +3,18 @@ import '../../blocks/block_builder.dart';
 import '../core/block.dart';
 import 'motion.dart';
 
+/// [🇬🇧] Convenience builders that wrap [Block] elements with automatic CSS transition animations.
+///
+/// [🇹🇷] [Block] öğelerini otomatik CSS geçiş animasyonlarıyla saran yardımcı oluşturucular sunar.
+///
+/// [🇮🇳] [Block] तत्वों को स्वचालित CSS ट्रांज़िशन एनीमेशन के साथ लपेटने वाले बिल्डर प्रदान करता है।
+///
+/// Example:
+/// ```dart
+/// AnimatedBlocks.opacity(opacity: 0.8, content: .p("Fade"))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 class AnimatedBlocks {
   AnimatedBlocks._();
   static Block _build({

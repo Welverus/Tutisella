@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `box-shadow` style property.
+///
+/// [🇹🇷] `box-shadow` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `box-shadow` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(boxShadow: BoxShadow.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class BoxShadow extends PageDecorationValue {
   const BoxShadow._(super.value) : super._();
   static const none = BoxShadow._('none');

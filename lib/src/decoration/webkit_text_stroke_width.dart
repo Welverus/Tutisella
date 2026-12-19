@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `webkit-text-stroke-width` style property.
+///
+/// [🇹🇷] `webkit-text-stroke-width` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `webkit-text-stroke-width` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(webkitTextStrokeWidth: WebkitTextStrokeWidth.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class WebkitTextStrokeWidth extends PageDecorationValue {
   const WebkitTextStrokeWidth._(super.value) : super._();
   static const inherit = WebkitTextStrokeWidth._('inherit');

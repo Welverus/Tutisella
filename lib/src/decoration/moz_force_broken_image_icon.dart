@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `moz-force-broken-image-icon` style property.
+///
+/// [🇹🇷] `moz-force-broken-image-icon` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `moz-force-broken-image-icon` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(mozForceBrokenImageIcon: MozForceBrokenImageIcon.inherit)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class MozForceBrokenImageIcon extends PageDecorationValue {
   const MozForceBrokenImageIcon._(super.value) : super._();
   static const inherit = MozForceBrokenImageIcon._('inherit');

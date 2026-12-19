@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `column-width` style property.
+///
+/// [🇹🇷] `column-width` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `column-width` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(columnWidth: ColumnWidth.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ColumnWidth extends PageDecorationValue {
   const ColumnWidth._(super.value) : super._();
   static const auto = ColumnWidth._('auto');

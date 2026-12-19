@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `place-content` style property.
+///
+/// [🇹🇷] `place-content` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `place-content` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(placeContent: PlaceContent.normal)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class PlaceContent extends PageDecorationValue {
   const PlaceContent._(super.value) : super._();
   static const normal = PlaceContent._('normal');

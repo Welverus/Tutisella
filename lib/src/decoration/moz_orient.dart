@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `moz-orient` style property.
+///
+/// [🇹🇷] `moz-orient` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `moz-orient` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(mozOrient: MozOrient.inline)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class MozOrient extends PageDecorationValue {
   const MozOrient._(super.value) : super._();
   static const inline = MozOrient._('inline');

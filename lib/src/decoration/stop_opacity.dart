@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `stop-opacity` style property.
+///
+/// [🇹🇷] `stop-opacity` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `stop-opacity` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(stopOpacity: StopOpacity.number(1))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class StopOpacity extends PageDecorationValue {
   const StopOpacity._(super.value) : super._();
   static const inherit = StopOpacity._('inherit');

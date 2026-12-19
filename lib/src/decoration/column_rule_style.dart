@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `column-rule-style` style property.
+///
+/// [🇹🇷] `column-rule-style` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `column-rule-style` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(columnRuleStyle: ColumnRuleStyle.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ColumnRuleStyle extends PageDecorationValue {
   const ColumnRuleStyle._(super.value) : super._();
   static const none = ColumnRuleStyle._('none');

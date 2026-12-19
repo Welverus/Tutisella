@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `appearance` style property.
+///
+/// [🇹🇷] `appearance` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `appearance` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(appearance: Appearance.none)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Appearance extends PageDecorationValue {
   const Appearance._(super.value) : super._();
   static const none = Appearance._('none');

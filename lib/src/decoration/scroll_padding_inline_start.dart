@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `scroll-padding-inline-start` style property.
+///
+/// [🇹🇷] `scroll-padding-inline-start` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `scroll-padding-inline-start` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(scrollPaddingInlineStart: ScrollPaddingInlineStart.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ScrollPaddingInlineStart extends PageDecorationValue {
   const ScrollPaddingInlineStart._(super.value) : super._();
   static const auto = ScrollPaddingInlineStart._('auto');

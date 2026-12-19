@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `animation-range-start` style property.
+///
+/// [🇹🇷] `animation-range-start` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `animation-range-start` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(animationRangeStart: AnimationRangeStart.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class AnimationRangeStart extends PageDecorationValue {
   const AnimationRangeStart._(super.value) : super._();
   static const normal = AnimationRangeStart._('normal');

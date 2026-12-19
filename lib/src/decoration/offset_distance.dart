@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `offset-distance` style property.
+///
+/// [🇹🇷] `offset-distance` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `offset-distance` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(offsetDistance: OffsetDistance.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class OffsetDistance extends PageDecorationValue {
   const OffsetDistance._(super.value) : super._();
   static const inherit = OffsetDistance._('inherit');

@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `text-wrap` style property.
+///
+/// [🇹🇷] `text-wrap` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `text-wrap` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(textWrap: TextWrap.wrap)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class TextWrap extends PageDecorationValue {
   const TextWrap._(super.value) : super._();
   static const wrap = TextWrap._('wrap');

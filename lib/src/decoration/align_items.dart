@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `align-items` style property.
+///
+/// [🇹🇷] `align-items` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `align-items` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(alignItems: AlignItems.normal)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class AlignItems extends PageDecorationValue {
   const AlignItems._(super.value) : super._();
   static const normal = AlignItems._('normal');

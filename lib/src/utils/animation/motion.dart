@@ -1,5 +1,17 @@
 import 'dart:math' as math;
 
+/// [🇬🇧] Timing and easing configuration for CSS transitions, [animate], and [AnimatedBlocks].
+///
+/// [🇹🇷] CSS geçişleri, [animate] ve [AnimatedBlocks] için süre ve ivmelenme ayarlarını tanımlar.
+///
+/// [🇮🇳] CSS ट्रांज़िशन, [animate] और [AnimatedBlocks] के लिए अवधि और ईज़िंग कॉन्फ़िगरेशन है।
+///
+/// Example:
+/// ```dart
+/// final motion = Motion.spring(speed: 1.2, bounce: 0.4);
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 class Motion {
   final Duration duration;
   final String easing;

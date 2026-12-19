@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `margin-inline-start` style property.
+///
+/// [🇹🇷] `margin-inline-start` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `margin-inline-start` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(marginInlineStart: MarginInlineStart.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class MarginInlineStart extends PageDecorationValue {
   const MarginInlineStart._(super.value) : super._();
   static const auto = MarginInlineStart._('auto');

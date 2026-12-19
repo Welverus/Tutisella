@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `corner-bottom-left-shape` style property.
+///
+/// [🇹🇷] `corner-bottom-left-shape` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `corner-bottom-left-shape` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(cornerBottomLeftShape: CornerBottomLeftShape.round)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class CornerBottomLeftShape extends PageDecorationValue {
   const CornerBottomLeftShape._(super.value) : super._();
   static const round = CornerBottomLeftShape._('round');

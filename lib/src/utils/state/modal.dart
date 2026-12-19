@@ -10,6 +10,18 @@ export 'reactive_server.dart'
     if (dart.library.js_interop) 'reactive_web.dart'
     show showModal, closeModal;
 
+/// [🇬🇧] Creates a styled action button for [showModal] that closes the modal on tap.
+///
+/// [🇹🇷] Tıklandığında açılır pencereyi kapatan [showModal] için stillendirilmiş bir işlem düğmesi oluşturur.
+///
+/// [🇮🇳] [showModal] के लिए एक स्टाइल किया गया बटन बनाता है जो क्लिक करने पर मोडल बंद कर देता है।
+///
+/// Example:
+/// ```dart
+/// modalButton("Confirm", result: true)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 Block modalButton(
   String text, {
   Block? icon,

@@ -29,6 +29,7 @@ Block _menuButton(String name, String path) {
 }
 
 List<Block> bottomBar() {
+  String github = "https://github.com/Welverus/Tutisella/blob/main";
   return [
     if (!Page.info.isMobile)
       .row(
@@ -61,8 +62,8 @@ List<Block> bottomBar() {
               minWidth: .px(300),
             ),
             contents: [
-              _menuButton("Ana Sayfa", "/"),
-              _menuButton("Dökümanlar", "/docs"),
+              _menuButton(Lang.get("nav_home"), "/"),
+              _menuButton(Lang.get("nav_docs"), "/docs"),
             ],
           ),
           .column(
@@ -72,9 +73,12 @@ List<Block> bottomBar() {
               minWidth: .px(300),
             ),
             contents: [
-              _menuButton("Gizlilik Sözleşmesi", "/privacy-policy"),
-              _menuButton("Açık Kaynak", "/opensource"),
-              _menuButton("Lisanslar", "/license"),
+              _menuButton(Lang.get("footer_privacy"), "$github/privacy.md"),
+              _menuButton(
+                Lang.get("footer_open_source"),
+                "https://github.com/Welverus/Tutisella",
+              ),
+              _menuButton(Lang.get("footer_licenses"), "$github/LICENSE"),
             ],
           ),
         ],
@@ -102,16 +106,19 @@ List<Block> bottomBar() {
           .column(
             decoration: Decoration(width: .percent(100)),
             contents: [
-              _menuButton("Ana Sayfa", "/"),
-              _menuButton("Dökümanlar", "/docs"),
+              _menuButton(Lang.get("nav_home"), "/"),
+              _menuButton(Lang.get("nav_docs"), "/docs"),
             ],
           ),
           .column(
             decoration: Decoration(width: .percent(100)),
             contents: [
-              _menuButton("Gizlilik Sözleşmesi", "/privacy-policy"),
-              _menuButton("Açık Kaynak", "/opensource"),
-              _menuButton("Lisanslar", "/license"),
+              _menuButton(Lang.get("footer_privacy"), "$github/privacy.md"),
+              _menuButton(
+                Lang.get("footer_open_source"),
+                "https://github.com/Welverus/Tutisella",
+              ),
+              _menuButton(Lang.get("footer_licenses"), "$github/LICENSE"),
             ],
           ),
         ],

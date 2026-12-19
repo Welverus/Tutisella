@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `grid-auto-flow` style property.
+///
+/// [🇹🇷] `grid-auto-flow` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `grid-auto-flow` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(gridAutoFlow: GridAutoFlow.row)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class GridAutoFlow extends PageDecorationValue {
   const GridAutoFlow._(super.value) : super._();
   static const row = GridAutoFlow._('row');

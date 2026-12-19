@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `font-stretch` style property.
+///
+/// [🇹🇷] `font-stretch` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `font-stretch` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(fontStretch: FontStretch.percent(100))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class FontStretch extends PageDecorationValue {
   const FontStretch._(super.value) : super._();
   static const normal = FontStretch._('normal');

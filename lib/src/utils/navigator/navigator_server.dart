@@ -1,5 +1,17 @@
 import '../helpers/print.dart' as log;
 
+/// [🇬🇧] Manages client-side page navigation, preloading, caching, and browser history.
+///
+/// [🇹🇷] İstemci tarafı sayfa geçişlerini, ön yüklemeyi, önbelleği ve tarayıcı geçmişini yönetir.
+///
+/// [🇮🇳] क्लाइंट-साइड पेज नेविगेशन, प्रीलोडिंग, कैशिंग और ब्राउज़र हिस्ट्री को प्रबंधित करता है।
+///
+/// Example:
+/// ```dart
+/// await Navigator.goPage("/docs");
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 class Navigator {
   Navigator._();
   static bool get isNavigating => false;

@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `fill-opacity` style property.
+///
+/// [🇹🇷] `fill-opacity` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `fill-opacity` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(fillOpacity: FillOpacity.percent(100))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class FillOpacity extends PageDecorationValue {
   const FillOpacity._(super.value) : super._();
   static const inherit = FillOpacity._('inherit');

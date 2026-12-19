@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `overflow-block` style property.
+///
+/// [🇹🇷] `overflow-block` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `overflow-block` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(overflowBlock: OverflowBlock.visible)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class OverflowBlock extends PageDecorationValue {
   const OverflowBlock._(super.value) : super._();
   static const visible = OverflowBlock._('visible');

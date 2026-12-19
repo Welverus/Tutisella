@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `max-height` style property.
+///
+/// [🇹🇷] `max-height` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `max-height` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(maxHeight: MaxHeight.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class MaxHeight extends PageDecorationValue {
   const MaxHeight._(super.value) : super._();
   static const none = MaxHeight._('none');

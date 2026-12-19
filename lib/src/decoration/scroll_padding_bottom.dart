@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `scroll-padding-bottom` style property.
+///
+/// [🇹🇷] `scroll-padding-bottom` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `scroll-padding-bottom` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(scrollPaddingBottom: ScrollPaddingBottom.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ScrollPaddingBottom extends PageDecorationValue {
   const ScrollPaddingBottom._(super.value) : super._();
   static const auto = ScrollPaddingBottom._('auto');

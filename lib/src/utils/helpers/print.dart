@@ -1,7 +1,72 @@
 import 'package:ansicolor/ansicolor.dart';
+import 'package:tutisella/src/utils/languages/print_ar.dart';
+import 'package:tutisella/src/utils/languages/print_az.dart';
+import 'package:tutisella/src/utils/languages/print_de.dart';
 import 'package:tutisella/src/utils/languages/print_en.dart';
+import 'package:tutisella/src/utils/languages/print_fr.dart';
+import 'package:tutisella/src/utils/languages/print_hi.dart';
+import 'package:tutisella/src/utils/languages/print_ja.dart';
+import 'package:tutisella/src/utils/languages/print_ko.dart';
+import 'package:tutisella/src/utils/languages/print_pt.dart';
+import 'package:tutisella/src/utils/languages/print_zh.dart';
 
-enum PrintLang { trTR, enEN }
+/// [🇬🇧] Supported console and framework log languages passed to [Tutisella.init].
+///
+/// [🇹🇷] [Tutisella.init] içine verilen desteklenen sistem ve konsol günlük dilleridir.
+///
+/// [🇮🇳] [Tutisella.init] में दी जाने वाली समर्थित सिस्टम और कंसोल लॉग भाषाएँ हैं।
+///
+/// Example:
+/// ```dart
+/// Tutisella().init(pages, systemLanguage: PrintLang.enEN);
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
+enum PrintLang {
+  trTR,
+  enEN,
+  deDE,
+  frFR,
+  zhCN,
+  ptPT,
+  arSA,
+  hiIN,
+  azAZ,
+  koKR,
+  jaJP,
+}
+
+const Map<PrintLang, Map<String, String>> _printMaps = {
+  PrintLang.enEN: printEN,
+  PrintLang.deDE: printDE,
+  PrintLang.frFR: printFR,
+  PrintLang.zhCN: printZH,
+  PrintLang.ptPT: printPT,
+  PrintLang.arSA: printAR,
+  PrintLang.hiIN: printHI,
+  PrintLang.azAZ: printAZ,
+  PrintLang.koKR: printKO,
+  PrintLang.jaJP: printJA,
+};
+
+final List<(RegExp, String)> _printPatterns = [
+  (
+    RegExp(r'(\S+) renk değeri 0 ile (\d+) arasında olmalı\.'),
+    '__color_range__',
+  ),
+  (
+    RegExp(r'Adım sayısı en az (\d+) olmalı\.'),
+    '__min_steps__',
+  ),
+  (
+    RegExp(r'(\S+) için (\d+) sayı gerekli\.'),
+    '__numbers_required__',
+  ),
+  (
+    RegExp(r'(\S+) için desteklenmeyen değer\.'),
+    '__unsupported_value__',
+  ),
+];
 
 PrintLang _printLang = PrintLang.trTR;
 PrintLang get currentPrintLang => _printLang;
@@ -10,30 +75,23 @@ void setPrintLang(PrintLang lang) {
 }
 
 String _translate(String message) {
-  if (_printLang == PrintLang.trTR) {
+  final translations = _printMaps[_printLang];
+  if (translations == null) {
     return message;
   }
-  final translations = switch (_printLang) {
-    PrintLang.trTR => const <String, String>{},
-    PrintLang.enEN => printEN,
-  };
-  message = message.replaceAllMapped(
-    RegExp(r'(\S+) renk değeri 0 ile (\d+) arasında olmalı\.'),
-    (match) => "${match[1]} color value must be between 0 and ${match[2]}.",
-  );
-  message = message.replaceAllMapped(
-    RegExp(r'Adım sayısı en az (\d+) olmalı\.'),
-    (match) => "Step count must be at least ${match[1]}.",
-  );
-  message = message.replaceAllMapped(
-    RegExp(r'(\S+) için (\d+) sayı gerekli\.'),
-    (match) => "${match[1]} requires ${match[2]} numbers.",
-  );
-  message = message.replaceAllMapped(
-    RegExp(r'(\S+) için desteklenmeyen değer\.'),
-    (match) => "Unsupported value for ${match[1]}.",
-  );
+  for (final (pattern, key) in _printPatterns) {
+    final template = translations[key];
+    if (template == null) continue;
+    message = message.replaceAllMapped(pattern, (match) {
+      var text = template;
+      for (var i = 1; i <= match.groupCount; i++) {
+        text = text.replaceAll('{$i}', match[i] ?? '');
+      }
+      return text;
+    });
+  }
   for (final entry in translations.entries) {
+    if (entry.key.startsWith('__')) continue;
     message = message.replaceAll(entry.key, entry.value);
   }
   return message;

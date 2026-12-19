@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `shape-margin` style property.
+///
+/// [🇹🇷] `shape-margin` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `shape-margin` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(shapeMargin: ShapeMargin.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ShapeMargin extends PageDecorationValue {
   const ShapeMargin._(super.value) : super._();
   static const inherit = ShapeMargin._('inherit');

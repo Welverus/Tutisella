@@ -1,5 +1,17 @@
 import 'dart:typed_data';
 
+/// [🇬🇧] Represents an hour-and-minute time value returned by [showTimePicker].
+///
+/// [🇹🇷] [showTimePicker] tarafından döndürülen saat ve dakika değerini temsil eder.
+///
+/// [🇮🇳] [showTimePicker] द्वारा लौटाए गए घंटे और मिनट के समय मान को दर्शाता है।
+///
+/// Example:
+/// ```dart
+/// const time = TimeOfDay(hour: 14, minute: 30);
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 class TimeOfDay {
   final int hour;
   final int minute;
@@ -30,6 +42,18 @@ class TimeOfDay {
   int get hashCode => Object.hash(hour, minute);
 }
 
+/// [🇬🇧] Represents a start and end date span returned by [showDateRangePicker].
+///
+/// [🇹🇷] [showDateRangePicker] tarafından döndürülen başlangıç ve bitiş tarih aralığını temsil eder.
+///
+/// [🇮🇳] [showDateRangePicker] द्वारा लौटाई गई प्रारंभ और समाप्ति दिनांक सीमा को दर्शाता है।
+///
+/// Example:
+/// ```dart
+/// final range = DateTimeRange(start: DateTime(2026, 1, 1), end: DateTime(2026, 1, 7));
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 class DateTimeRange {
   final DateTime start;
   final DateTime end;
@@ -37,6 +61,18 @@ class DateTimeRange {
   Duration get duration => end.difference(start);
 }
 
+/// [🇬🇧] Represents a browser-selected file with metadata and byte reader.
+///
+/// [🇹🇷] Tarayıcıdan seçilen dosyanın üst verilerini ve bayt okuyucusunu temsil eder.
+///
+/// [🇮🇳] मेटाडेटा और बाइट रीडर के साथ ब्राउज़र से चुनी गई फ़ाइल को दर्शाता है।
+///
+/// Example:
+/// ```dart
+/// final bytes = await pickedFile.readBytes();
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 class PickedFile {
   final String name;
   final String mimeType;

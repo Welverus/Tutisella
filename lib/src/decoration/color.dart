@@ -2,6 +2,18 @@ part of '../decoration.dart';
 
 typedef _ColorData = ({double r, double g, double b, double a});
 
+/// [🇬🇧] Represents a CSS color supporting hex, RGB, RGBA, HSL, HSLA, mixing, and opacity adjustments.
+///
+/// [🇹🇷] Hex, RGB, RGBA, HSL, HSLA, renk karıştırma ve opaklık ayarlarını destekleyen CSS rengini temsil eder.
+///
+/// [🇮🇳] हेक्स, RGB, RGBA, HSL, HSLA, रंग मिश्रण और अपारदर्शिता का समर्थन करने वाला CSS रंग है।
+///
+/// Example:
+/// ```dart
+/// final accent = Color.rgba(0, 210, 211, 0.8);
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Color extends PageDecorationValue
     implements
         AccentColor,

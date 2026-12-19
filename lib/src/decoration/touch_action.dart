@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `touch-action` style property.
+///
+/// [🇹🇷] `touch-action` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `touch-action` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(touchAction: TouchAction.auto)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class TouchAction extends PageDecorationValue {
   const TouchAction._(super.value) : super._();
   static const auto = TouchAction._('auto');

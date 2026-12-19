@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `mask-border-slice` style property.
+///
+/// [🇹🇷] `mask-border-slice` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `mask-border-slice` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(maskBorderSlice: MaskBorderSlice.number(1))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class MaskBorderSlice extends PageDecorationValue {
   const MaskBorderSlice._(super.value) : super._();
   static const inherit = MaskBorderSlice._('inherit');

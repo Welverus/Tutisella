@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `margin` style property.
+///
+/// [🇹🇷] `margin` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `margin` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(margin: Margin.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Margin extends PageDecorationValue {
   const Margin._(super.value) : super._();
   static const auto = Margin._('auto');

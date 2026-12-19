@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `inset-inline` style property.
+///
+/// [🇹🇷] `inset-inline` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `inset-inline` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(insetInline: InsetInline.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class InsetInline extends PageDecorationValue {
   const InsetInline._(super.value) : super._();
   static const auto = InsetInline._('auto');

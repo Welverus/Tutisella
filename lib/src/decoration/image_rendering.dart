@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `image-rendering` style property.
+///
+/// [🇹🇷] `image-rendering` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `image-rendering` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(imageRendering: ImageRendering.auto)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class ImageRendering extends PageDecorationValue {
   const ImageRendering._(super.value) : super._();
   static const auto = ImageRendering._('auto');

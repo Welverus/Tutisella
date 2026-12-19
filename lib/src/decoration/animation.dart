@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `animation` style property.
+///
+/// [🇹🇷] `animation` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `animation` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(animation: Animation.number(1))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class Animation extends PageDecorationValue {
   const Animation._(super.value) : super._();
   static const auto = Animation._('auto');

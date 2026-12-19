@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `min-block-size` style property.
+///
+/// [🇹🇷] `min-block-size` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `min-block-size` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(minBlockSize: MinBlockSize.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class MinBlockSize extends PageDecorationValue {
   const MinBlockSize._(super.value) : super._();
   static const auto = MinBlockSize._('auto');

@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `paint-order` style property.
+///
+/// [🇹🇷] `paint-order` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `paint-order` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(paintOrder: PaintOrder.normal)
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class PaintOrder extends PageDecorationValue {
   const PaintOrder._(super.value) : super._();
   static const normal = PaintOrder._('normal');

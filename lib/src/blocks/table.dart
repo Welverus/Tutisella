@@ -2,6 +2,18 @@ import 'package:tutisella/tutisella.dart';
 
 import 'block_builder.dart';
 
+/// [🇬🇧] Table block builders for `<table>`, `<thead>`, `<tbody>`, `<tfoot>`, rows, and cells.
+///
+/// [🇹🇷] `<table>`, `<thead>`, `<tbody>`, `<tfoot>`, satır ve hücre tablo blokları oluşturur.
+///
+/// [🇮🇳] `<table>`, `<thead>`, `<tbody>`, `<tfoot>`, पंक्ति और सेल टेबल ब्लॉक बनाता है।
+///
+/// Example:
+/// ```dart
+/// Table.create(rows: [Table.row(contents: [Table.cell(text: "Cell")])])
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 class Table {
   static Block create({
     required List<Block> rows,

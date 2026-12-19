@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `margin-inline-end` style property.
+///
+/// [🇹🇷] `margin-inline-end` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `margin-inline-end` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(marginInlineEnd: MarginInlineEnd.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class MarginInlineEnd extends PageDecorationValue {
   const MarginInlineEnd._(super.value) : super._();
   static const auto = MarginInlineEnd._('auto');

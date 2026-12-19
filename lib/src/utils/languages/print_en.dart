@@ -176,4 +176,12 @@ const Map<String, String> printEN = {
   "Nitelik atlandı.": "Attribute skipped.",
   "Metin kopyalanamadı.": "Text could not be copied.",
   "Pano okunamadı.": "Clipboard could not be read.",
+  "Dil dosyası bulunamadı:": "Language file not found:",
+  "Dil dosyası JSON nesnesi olmalı:": "Language file must be a JSON object:",
+  "Dil dosyası okunamadı": "Language file could not be read",
+  "Dil verileri okunamadı.": "Language data could not be read.",
+  "__color_range__": "{1} color value must be between 0 and {2}.",
+  "__min_steps__": "Step count must be at least {1}.",
+  "__numbers_required__": "{1} requires {2} numbers.",
+  "__unsupported_value__": "Unsupported value for {1}.",
 };

@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `grid-auto-rows` style property.
+///
+/// [🇹🇷] `grid-auto-rows` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `grid-auto-rows` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(gridAutoRows: GridAutoRows.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class GridAutoRows extends PageDecorationValue {
   const GridAutoRows._(super.value) : super._();
   static const minContent = GridAutoRows._('min-content');

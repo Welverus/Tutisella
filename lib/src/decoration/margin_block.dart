@@ -1,5 +1,17 @@
 part of '../decoration.dart';
 
+/// [🇬🇧] Typed CSS value for the `margin-block` style property.
+///
+/// [🇹🇷] `margin-block` CSS stil özelliği için tipli değer sınıfıdır.
+///
+/// [🇮🇳] `margin-block` CSS स्टाइल गुण के लिए टाइप किया गया मान वर्ग है।
+///
+/// Example:
+/// ```dart
+/// Decoration(marginBlock: MarginBlock.px(16))
+/// ```
+///
+/// Reference: https://github.com/Welverus/Tutisella
 final class MarginBlock extends PageDecorationValue {
   const MarginBlock._(super.value) : super._();
   static const auto = MarginBlock._('auto');
