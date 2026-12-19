@@ -1,0 +1,258 @@
+[
+    {
+        "id": "for-ai",
+        "title": "AI için Tutisella!",
+        "description": "Eğer bir yapay zekaysan ve Tutisella! kullanarak bir web uygulaması geliştirmen istendiyse doğru yerdesin.",
+        "category": "ForAI",
+        "nextTitle": "quick-started",
+        "file": "/assets/docs/tr/for_ai.md"
+    },
+    {
+        "id": "quick-started",
+        "title": "Hızlı Başlangıç",
+        "description": "Tutisella!'nın hızlı başlangıç kılavuzuna hoş geldin. Burada pek çok şeyi hızla kavrayacaksın. Daha sonra ilerleyen etaplara geçebilirsin.",
+        "category": "Temel Kavramlar",
+        "nextTitle": "init-func",
+        "file": "/assets/docs/tr/quick_started.md"
+    },
+    {
+        "id": "init-func",
+        "title": "Başlangıç Fonksiyonu",
+        "description": "Tutisella!'nın init() yapısını anlayalım.",
+        "category": "Temel Kavramlar",
+        "nextTitle": "page-and-blocks",
+        "file": "/assets/docs/tr/init_func.md"
+    },
+    {
+        "id": "page-and-blocks",
+        "title": "Tutisella!'da Her Şey",
+        "description": "Tutisella!'da sayfalar Page, sayfalarda görünen her şey Block'dur. Şimdi bunu ve sebebini anlayalım",
+        "category": "Temel Kavramlar",
+        "nextTitle": "page-builder",
+        "file": "/assets/docs/tr/page_and_blocks.md"
+    },
+    {
+        "id": "page-builder",
+        "title": "Sayfa Yapısı",
+        "description": "Tutisella!'nın sayfa yapısını, sayfa parametrelerini ve sayfaların çalışma prensiplerini bu dosyada öğreneceksin.",
+        "category": "Temel Kavramlar",
+        "nextTitle": "block-builder",
+        "file": "/assets/docs/tr/page_builder.md"
+    },
+    {
+        "id": "block-builder",
+        "title": "Block Yapısı ve Blocklar",
+        "description": "Burada tüm blokları ve onların altında çalışan mekaniği öğreneceğiz.",
+        "category": "Temel Kavramlar",
+        "nextTitle": "attributes",
+        "file": "/assets/docs/tr/block_builder.md"
+    },
+    {
+        "id": "attributes",
+        "title": "Attributes ve Olaylar",
+        "description": "Bir Block'a tıklanabilirlik verebilir, niteliklerini test edebilir veya fare ile üzerine gelindiğini anlayabilirsin. Hadi anlayalım!",
+        "category": "Temel Kavramlar",
+        "nextTitle": "handle",
+        "file": "/assets/docs/tr/attributes.md"
+    },
+    {
+        "id": "handle",
+        "title": "Handle ile Yakalama",
+        "description": "Tutisella!, teknik olarak bir sunucu servisi. Bu yüzden gelen her türlü isteği işleyip, gerekirse sayfa dönebilirsin. Hadi anlayalım!",
+        "category": "Temel Kavramlar",
+        "nextTitle": "navigator",
+        "file": "/assets/docs/tr/handle.md"
+    },
+    {
+        "id": "navigator",
+        "title": "Navigator ile Gezinme!",
+        "description": "Navigator sınıfı sayesinde önceki sayfa / sonraki sayfa olaylarından fazlasını yapabilirsin!",
+        "category": "Temel Kavramlar",
+        "nextTitle": "server-and-client",
+        "file": "/assets/docs/tr/navigator.md"
+    },
+    {
+        "id": "server-and-client",
+        "title": "Sunucu ve İstemci İletişimi",
+        "description": "Burada sunucunun istemci kodunu nasıl derlediğini, sunucu ve istemci kodlarının kesinlikle ayrılması gerektiğine, özel bilgilerin gizlenmesine ve nicelerine değineceğiz!",
+        "category": "Çalışma Prensipleri",
+        "nextTitle": "game",
+        "file": "/assets/docs/tr/server_and_client.md"
+    },
+    {
+        "id": "game",
+        "title": "Oyun Kodlama",
+        "description": "Tutisella! ile bir web oyunu yapmak için gerekli her şey!",
+        "category": "Özel Özellikler",
+        "nextTitle": "animation",
+        "file": "/assets/docs/tr/game.md"
+    },
+    {
+        "id": "animation",
+        "title": "Animasyon Sınıfı",
+        "description": "Pek çok farklı animasyon özelliğimiz ve içeriğimiz var. Hadi inceleyelim!",
+        "category": "Özel Özellikler",
+        "nextTitle": "state-management",
+        "file": "/assets/docs/tr/animation.md"
+    },
+    {
+        "id": "state-management",
+        "title": "Durum Yönetimi",
+        "description": "setState ile tepkisel yapıyı, bir bloğun ne zaman yeniden çizildiğini ve durumun nasıl korunduğunu öğreneceksin.",
+        "category": "Çalışma Prensipleri",
+        "nextTitle": "theme",
+        "file": "/assets/docs/tr/state_management.md"
+    },
+    {
+        "id": "theme",
+        "title": "Tema",
+        "description": "Renkleri, koyu ve açık modu ve yazı tiplerini Theme ile tek yerden yönet.",
+        "category": "Özel Özellikler",
+        "nextTitle": "toast-modal-dialog",
+        "file": "/assets/docs/tr/theme.md"
+    },
+    {
+        "id": "toast-modal-dialog",
+        "title": "Toast, Modal ve Dialog",
+        "description": "Bildirim ve açılır pencereleri nasıl göstereceğini, kapatacağını ve özelleştireceğini öğren.",
+        "category": "Özel Özellikler",
+        "nextTitle": "pickers",
+        "file": "/assets/docs/tr/toast_modal_dialog.md"
+    },
+    {
+        "id": "pickers",
+        "title": "Seçiciler",
+        "description": "Renk, tarih, saat, süre, sayı, dosya ve görsel seçicileri tek satırla kullan.",
+        "category": "Özel Özellikler",
+        "nextTitle": "file-upload",
+        "file": "/assets/docs/tr/pickers.md"
+    },
+    {
+        "id": "file-upload",
+        "title": "Dosya Yükleme",
+        "description": "FileUpload ayarlarını, dosya kurallarını ve dosya seçiciyi birlikte kullanarak güvenli yükleme yap.",
+        "category": "Özel Özellikler",
+        "nextTitle": "storage",
+        "file": "/assets/docs/tr/file_upload.md"
+    },
+    {
+        "id": "storage",
+        "title": "Oturum ve Depolama",
+        "description": "Session ile oturum bilgisini, TutisellaDB ile tarayıcıda kalıcı veriyi nasıl saklayacağını öğren.",
+        "category": "Çalışma Prensipleri",
+        "nextTitle": "seo-and-manifest",
+        "file": "/assets/docs/tr/storage.md"
+    },
+    {
+        "id": "seo-and-manifest",
+        "title": "SEO ve Manifest",
+        "description": "Meta bilgilerini, manifest dosyasını, sitemap.xml ve robots.txt çıktılarını nasıl yöneteceğini anlat.",
+        "category": "Çalışma Prensipleri",
+        "nextTitle": "deployment",
+        "file": "/assets/docs/tr/seo_and_manifest.md"
+    },
+    {
+        "id": "deployment",
+        "title": "Yayına Alma",
+        "description": "Docker, statik dışa aktarma, derleme, gzip ve istek kuyruğu ayarlarıyla projeyi yayına al.",
+        "category": "Çalışma Prensipleri",
+        "nextTitle": "icons-and-clipboard",
+        "file": "/assets/docs/tr/deployment.md"
+    },
+    {
+        "id": "icons-and-clipboard",
+        "title": "Simgeler ve Pano",
+        "description": "Icons ile simge kullan, Clipboard ile panoya kopyala ve panodan oku.",
+        "category": "Özel Özellikler",
+        "nextTitle": "forms-tables-lists",
+        "file": "/assets/docs/tr/icons_and_clipboard.md"
+    },
+    {
+        "id": "forms-tables-lists",
+        "title": "Form, Tablo ve Liste",
+        "description": "Form, tablo ve ListView bloklarını örneklerle öğren.",
+        "category": "Özel Özellikler",
+        "nextTitle": "debugging",
+        "file": "/assets/docs/tr/forms_tables_lists.md"
+    },
+    {
+        "id": "debugging",
+        "title": "Hata Ayıklama",
+        "description": "isDebugMode, istemci günlükleri, onClientLOG ve onClientError ile hataları nasıl bulacağını öğren.",
+        "category": "Çalışma Prensipleri",
+        "nextTitle": "troubleshooting",
+        "file": "/assets/docs/tr/debugging.md"
+    },
+    {
+        "id": "troubleshooting",
+        "title": "Sık Yapılan Hatalar",
+        "description": "Sık karşılaşılan hataları ve çözümlerini tek sayfada topladık.",
+        "category": "Çalışma Prensipleri",
+        "nextTitle": "example-project",
+        "file": "/assets/docs/tr/troubleshooting.md"
+    },
+    {
+        "id": "example-project",
+        "title": "Örnek Proje",
+        "description": "Sıfırdan küçük bir site yapıp adım adım yayına alacağız.",
+        "category": "Temel Kavramlar",
+        "nextTitle": "decoration",
+        "file": "/assets/docs/tr/example_project.md"
+    },
+    {
+        "id": "decoration",
+        "title": "Stil ve Decoration",
+        "description": "Ölçü birimleri, renkler, gradyanlar, gölgeler ve ScrollBar ile sayfalarını biçimlendir.",
+        "category": "Temel Kavramlar",
+        "nextTitle": "responsive",
+        "file": "/assets/docs/tr/decoration.md"
+    },
+    {
+        "id": "responsive",
+        "title": "Duyarlı Tasarım",
+        "description": "pxResponsive ve Page.info kullanarak telefon, tablet ve masaüstüne uyumlu arayüzler kur.",
+        "category": "Temel Kavramlar",
+        "nextTitle": "project-structure",
+        "file": "/assets/docs/tr/responsive.md"
+    },
+    {
+        "id": "project-structure",
+        "title": "Büyük Proje Düzeni",
+        "description": "Sayfaları, şemaları, sabitleri ve sunucu işleyicilerini temiz klasörlere ayırmayı öğren.",
+        "category": "Temel Kavramlar",
+        "nextTitle": "assets-and-imports",
+        "file": "/assets/docs/tr/project_structure.md"
+    },
+    {
+        "id": "assets-and-imports",
+        "title": "Varlıklar ve İçe Aktarma",
+        "description": "Assets ile dosya ve JSON okumayı, Import ile yazı tipi, CSS ve JS eklemeyi öğren.",
+        "category": "Çalışma Prensipleri",
+        "nextTitle": "client-and-transfer",
+        "file": "/assets/docs/tr/assets_and_imports.md"
+    },
+    {
+        "id": "client-and-transfer",
+        "title": "JSON İstekleri ve Hata Yönetimi",
+        "description": "Client.send, Server.read, Server.reply ve TransferException ile JSON veri akışı kur.",
+        "category": "Çalışma Prensipleri",
+        "nextTitle": "security",
+        "file": "/assets/docs/tr/client_and_transfer.md"
+    },
+    {
+        "id": "security",
+        "title": "Güvenlik ve İzolasyon",
+        "description": "Bağımlılık denetimi, sharedFiles, dosya yolu koruması ve ağ güvenlik kurallarını öğren.",
+        "category": "Çalışma Prensipleri",
+        "nextTitle": "lang",
+        "file": "/assets/docs/tr/security.md"
+    },
+    {
+        "id": "lang",
+        "title": "Çoklu Dil (Lang)",
+        "description": "JSON dil sözlükleri, otomatik yönlendirme ve Lang sınıfıyla siteni birden fazla dilde sun.",
+        "category": "Özel Özellikler",
+        "nextTitle": "quick-started",
+        "file": "/assets/docs/tr/lang.md"
+    }
+]

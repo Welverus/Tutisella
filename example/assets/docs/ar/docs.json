@@ -1,0 +1,258 @@
+[
+    {
+        "id": "for-ai",
+        "title": "Tutisella! للذكاء الاصطناعي",
+        "description": "إذا كنت ذكاءً اصطناعياً وطُلب منك تطوير تطبيق ويب باستخدام Tutisella!، فأنت في المكان الصحيح.",
+        "category": "ForAI",
+        "nextTitle": "quick-started",
+        "file": "/assets/docs/ar/for_ai.md"
+    },
+    {
+        "id": "quick-started",
+        "title": "البدء السريع",
+        "description": "مرحباً بك في دليل البدء السريع لـ Tutisella!. هنا ستفهم العديد من الأمور بسرعة، ويمكنك الانتقال إلى المراحل المتقدمة لاحقاً.",
+        "category": "المفاهيم الأساسية",
+        "nextTitle": "init-func",
+        "file": "/assets/docs/ar/quick_started.md"
+    },
+    {
+        "id": "init-func",
+        "title": "دالة البداية",
+        "description": "لنفهم بنية init() في Tutisella!.",
+        "category": "المفاهيم الأساسية",
+        "nextTitle": "page-and-blocks",
+        "file": "/assets/docs/ar/init_func.md"
+    },
+    {
+        "id": "page-and-blocks",
+        "title": "كل شيء في Tutisella!",
+        "description": "في Tutisella! الصفحات هي Page، وكل ما يظهر في الصفحات هو Block. لنفهم الآن هذا المفهوم والسبب وراءه.",
+        "category": "المفاهيم الأساسية",
+        "nextTitle": "page-builder",
+        "file": "/assets/docs/ar/page_and_blocks.md"
+    },
+    {
+        "id": "page-builder",
+        "title": "بنية الصفحة",
+        "description": "ستتعلم في هذا الملف بنية الصفحات في Tutisella! ومعاملات الصفحة ومبادئ عمل الصفحات.",
+        "category": "المفاهيم الأساسية",
+        "nextTitle": "block-builder",
+        "file": "/assets/docs/ar/page_builder.md"
+    },
+    {
+        "id": "block-builder",
+        "title": "بنية Block والكتل",
+        "description": "هنا سنتعلم جميع الكتل والآليات التي تعمل تحتها.",
+        "category": "المفاهيم الأساسية",
+        "nextTitle": "attributes",
+        "file": "/assets/docs/ar/block_builder.md"
+    },
+    {
+        "id": "attributes",
+        "title": "Attributes والأحداث",
+        "description": "يمكنك منح Block قابلية النقر، أو اختبار خصائصه، أو معرفة متى يمر مؤشر الفأرة فوقه. هيا بنا نفهم ذلك!",
+        "category": "المفاهيم الأساسية",
+        "nextTitle": "handle",
+        "file": "/assets/docs/ar/attributes.md"
+    },
+    {
+        "id": "handle",
+        "title": "الالتقاط باستخدام Handle",
+        "description": "تُعد Tutisella! تقنياً خدمة خادم. لذلك يمكنك معالجة أي طلب وارد وإرجاع صفحة عند الحاجة. هيا بنا نفهم ذلك!",
+        "category": "المفاهيم الأساسية",
+        "nextTitle": "navigator",
+        "file": "/assets/docs/ar/handle.md"
+    },
+    {
+        "id": "navigator",
+        "title": "التنقل باستخدام Navigator!",
+        "description": "بفضل فئة Navigator يمكنك القيام بأكثر من مجرد أحداث الصفحة السابقة / الصفحة التالية!",
+        "category": "المفاهيم الأساسية",
+        "nextTitle": "server-and-client",
+        "file": "/assets/docs/ar/navigator.md"
+    },
+    {
+        "id": "server-and-client",
+        "title": "التواصل بين الخادم والعميل",
+        "description": "سنتطرق هنا إلى كيفية ترجمة الخادم لشيفرة العميل، وضرورة الفصل التام بين شيفرة الخادم والعميل، وإخفاء المعلومات الحساسة وغيرها الكثير!",
+        "category": "مبادئ العمل",
+        "nextTitle": "game",
+        "file": "/assets/docs/ar/server_and_client.md"
+    },
+    {
+        "id": "game",
+        "title": "برمجة الألعاب",
+        "description": "كل ما تحتاجه لصنع لعبة ويب باستخدام Tutisella!.",
+        "category": "الميزات الخاصة",
+        "nextTitle": "animation",
+        "file": "/assets/docs/ar/game.md"
+    },
+    {
+        "id": "animation",
+        "title": "فئة الرسوم المتحركة",
+        "description": "لدينا العديد من ميزات ومحتويات الرسوم المتحركة المتنوعة. هيا نستكشفها!",
+        "category": "الميزات الخاصة",
+        "nextTitle": "state-management",
+        "file": "/assets/docs/ar/animation.md"
+    },
+    {
+        "id": "state-management",
+        "title": "إدارة الحالة",
+        "description": "ستتعلم البنية التفاعلية مع setState، ومتى يُعاد رسم الكتلة، وكيفية الحفاظ على الحالة.",
+        "category": "مبادئ العمل",
+        "nextTitle": "theme",
+        "file": "/assets/docs/ar/state_management.md"
+    },
+    {
+        "id": "theme",
+        "title": "السمة",
+        "description": "أدر الألوان والوضع الداكن والفاتح والخطوط من مكان واحد باستخدام Theme.",
+        "category": "الميزات الخاصة",
+        "nextTitle": "toast-modal-dialog",
+        "file": "/assets/docs/ar/theme.md"
+    },
+    {
+        "id": "toast-modal-dialog",
+        "title": "Toast و Modal و Dialog",
+        "description": "تعلّم كيفية إظهار وإغلاق وتخصيص الإشعارات والنوافذ المنبثقة.",
+        "category": "الميزات الخاصة",
+        "nextTitle": "pickers",
+        "file": "/assets/docs/ar/toast_modal_dialog.md"
+    },
+    {
+        "id": "pickers",
+        "title": "المنتقيات",
+        "description": "استخدم منتقيات الألوان والتاريخ والوقت والمدة والأرقام والملفات والصور بسطر واحد.",
+        "category": "الميزات الخاصة",
+        "nextTitle": "file-upload",
+        "file": "/assets/docs/ar/pickers.md"
+    },
+    {
+        "id": "file-upload",
+        "title": "رفع الملفات",
+        "description": "قم برفع الملفات بأمان باستخدام إعدادات FileUpload وقواعد الملفات ومنتقي الملفات معاً.",
+        "category": "الميزات الخاصة",
+        "nextTitle": "storage",
+        "file": "/assets/docs/ar/file_upload.md"
+    },
+    {
+        "id": "storage",
+        "title": "الجلسة والتخزين",
+        "description": "تعلّم كيفية حفظ معلومات الجلسة باستخدام Session، والبيانات الدائمة في المتصفح باستخدام TutisellaDB.",
+        "category": "مبادئ العمل",
+        "nextTitle": "seo-and-manifest",
+        "file": "/assets/docs/ar/storage.md"
+    },
+    {
+        "id": "seo-and-manifest",
+        "title": "SEO و Manifest",
+        "description": "يشرح كيفية إدارة البيانات الوصفية وملف Manifest ومخرجات sitemap.xml و robots.txt.",
+        "category": "مبادئ العمل",
+        "nextTitle": "deployment",
+        "file": "/assets/docs/ar/seo_and_manifest.md"
+    },
+    {
+        "id": "deployment",
+        "title": "النشر والإطلاق",
+        "description": "انشر مشروعك باستخدام Docker والتصدير الثابت والترجمة وضغط gzip وإعدادات قائمة انتظار الطلبات.",
+        "category": "مبادئ العمل",
+        "nextTitle": "icons-and-clipboard",
+        "file": "/assets/docs/ar/deployment.md"
+    },
+    {
+        "id": "icons-and-clipboard",
+        "title": "الأيقونات والحافظة",
+        "description": "استخدم الأيقونات مع Icons، وانسخ إلى الحافظة واقرأ منها باستخدام Clipboard.",
+        "category": "الميزات الخاصة",
+        "nextTitle": "forms-tables-lists",
+        "file": "/assets/docs/ar/icons_and_clipboard.md"
+    },
+    {
+        "id": "forms-tables-lists",
+        "title": "النماذج والجداول والقوائم",
+        "description": "تعلّم كتل النماذج والجداول و ListView مع الأمثلة.",
+        "category": "الميزات الخاصة",
+        "nextTitle": "debugging",
+        "file": "/assets/docs/ar/forms_tables_lists.md"
+    },
+    {
+        "id": "debugging",
+        "title": "تصحيح الأخطاء",
+        "description": "تعلّم كيفية العثور على الأخطاء باستخدام isDebugMode وسجلات العميل و onClientLOG و onClientError.",
+        "category": "مبادئ العمل",
+        "nextTitle": "troubleshooting",
+        "file": "/assets/docs/ar/debugging.md"
+    },
+    {
+        "id": "troubleshooting",
+        "title": "الأخطاء الشائعة",
+        "description": "جمعنا الأخطاء الشائعة وحلولها في صفحة واحدة.",
+        "category": "مبادئ العمل",
+        "nextTitle": "example-project",
+        "file": "/assets/docs/ar/troubleshooting.md"
+    },
+    {
+        "id": "example-project",
+        "title": "مشروع نموذجي",
+        "description": "سننشئ موقعاً صغيراً من الصفر وننشره خطوة بخطوة.",
+        "category": "المفاهيم الأساسية",
+        "nextTitle": "decoration",
+        "file": "/assets/docs/ar/example_project.md"
+    },
+    {
+        "id": "decoration",
+        "title": "التنسيق و Decoration",
+        "description": "نسّق صفحاتك باستخدام وحدات القياس والألوان والتدرجات والظلال و ScrollBar.",
+        "category": "المفاهيم الأساسية",
+        "nextTitle": "responsive",
+        "file": "/assets/docs/ar/decoration.md"
+    },
+    {
+        "id": "responsive",
+        "title": "التصميم المتجاوب",
+        "description": "أنشئ واجهات متوافقة مع الهاتف والجهاز اللوحي وسطح المكتب باستخدام pxResponsive و Page.info.",
+        "category": "المفاهيم الأساسية",
+        "nextTitle": "project-structure",
+        "file": "/assets/docs/ar/responsive.md"
+    },
+    {
+        "id": "project-structure",
+        "title": "تنظيم المشاريع الكبيرة",
+        "description": "تعلّم تقسيم الصفحات والمخططات والثوابت ومعالجات الخادم إلى مجلدات نظيفة.",
+        "category": "المفاهيم الأساسية",
+        "nextTitle": "assets-and-imports",
+        "file": "/assets/docs/ar/project_structure.md"
+    },
+    {
+        "id": "assets-and-imports",
+        "title": "الأصول والاستيراد",
+        "description": "تعلّم قراءة الملفات و JSON باستخدام Assets، وإضافة الخطوط و CSS و JS باستخدام Import.",
+        "category": "مبادئ العمل",
+        "nextTitle": "client-and-transfer",
+        "file": "/assets/docs/ar/assets_and_imports.md"
+    },
+    {
+        "id": "client-and-transfer",
+        "title": "طلبات JSON وإدارة الأخطاء",
+        "description": "أنشئ تدفق بيانات JSON باستخدام Client.send و Server.read و Server.reply و TransferException.",
+        "category": "مبادئ العمل",
+        "nextTitle": "security",
+        "file": "/assets/docs/ar/client_and_transfer.md"
+    },
+    {
+        "id": "security",
+        "title": "الأمان والعزل",
+        "description": "تعلّم تدقيق التبعيات و sharedFiles وحماية مسارات الملفات وقواعد أمان الشبكة.",
+        "category": "مبادئ العمل",
+        "nextTitle": "lang",
+        "file": "/assets/docs/ar/security.md"
+    },
+    {
+        "id": "lang",
+        "title": "تعدد اللغات (Lang)",
+        "description": "قدّم موقعك بعدة لغات باستخدام قواميس JSON اللغوية والتوجيه التلقائي وفئة Lang.",
+        "category": "الميزات الخاصة",
+        "nextTitle": "quick-started",
+        "file": "/assets/docs/ar/lang.md"
+    }
+]

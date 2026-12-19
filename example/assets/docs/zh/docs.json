@@ -1,0 +1,258 @@
+[
+    {
+        "id": "for-ai",
+        "title": "面向 AI 的 Tutisella!",
+        "description": "如果你是一个 AI，并且被要求使用 Tutisella! 开发 Web 应用，那么你来对地方了。",
+        "category": "ForAI",
+        "nextTitle": "quick-started",
+        "file": "/assets/docs/zh/for_ai.md"
+    },
+    {
+        "id": "quick-started",
+        "title": "快速开始",
+        "description": "欢迎来到 Tutisella! 快速入门指南。在这里你将快速掌握许多内容，之后可以继续学习进阶章节。",
+        "category": "基础概念",
+        "nextTitle": "init-func",
+        "file": "/assets/docs/zh/quick_started.md"
+    },
+    {
+        "id": "init-func",
+        "title": "初始化函数",
+        "description": "让我们了解 Tutisella! 的 init() 结构。",
+        "category": "基础概念",
+        "nextTitle": "page-and-blocks",
+        "file": "/assets/docs/zh/init_func.md"
+    },
+    {
+        "id": "page-and-blocks",
+        "title": "Tutisella! 中的一切",
+        "description": "在 Tutisella! 中，页面是 Page，页面上显示的所有内容都是 Block。现在让我们了解这一点及其原因。",
+        "category": "基础概念",
+        "nextTitle": "page-builder",
+        "file": "/assets/docs/zh/page_and_blocks.md"
+    },
+    {
+        "id": "page-builder",
+        "title": "页面结构",
+        "description": "在本文件中，你将学习 Tutisella! 的页面结构、页面参数以及页面的工作原理。",
+        "category": "基础概念",
+        "nextTitle": "block-builder",
+        "file": "/assets/docs/zh/page_builder.md"
+    },
+    {
+        "id": "block-builder",
+        "title": "Block 结构与区块",
+        "description": "在这里，我们将学习所有 Block 及其底层运行机制。",
+        "category": "基础概念",
+        "nextTitle": "attributes",
+        "file": "/assets/docs/zh/block_builder.md"
+    },
+    {
+        "id": "attributes",
+        "title": "Attributes 与事件",
+        "description": "你可以为 Block 添加可点击性、检测其属性或感知鼠标悬停。让我们一起来了解吧！",
+        "category": "基础概念",
+        "nextTitle": "handle",
+        "file": "/assets/docs/zh/attributes.md"
+    },
+    {
+        "id": "handle",
+        "title": "使用 Handle 捕获请求",
+        "description": "Tutisella! 在技术上是一个服务端服务。因此你可以处理任何传入请求，并在需要时返回页面。让我们一起来了解吧！",
+        "category": "基础概念",
+        "nextTitle": "navigator",
+        "file": "/assets/docs/zh/handle.md"
+    },
+    {
+        "id": "navigator",
+        "title": "使用 Navigator 导航！",
+        "description": "借助 Navigator 类，你可以实现远超上一页 / 下一页事件的功能！",
+        "category": "基础概念",
+        "nextTitle": "server-and-client",
+        "file": "/assets/docs/zh/navigator.md"
+    },
+    {
+        "id": "server-and-client",
+        "title": "服务端与客户端通信",
+        "description": "在这里，我们将探讨服务端如何编译客户端代码、为何必须严格分离服务端与客户端代码、如何隐藏敏感信息等内容！",
+        "category": "工作原理",
+        "nextTitle": "game",
+        "file": "/assets/docs/zh/server_and_client.md"
+    },
+    {
+        "id": "game",
+        "title": "游戏开发",
+        "description": "使用 Tutisella! 制作网页游戏所需的一切！",
+        "category": "特色功能",
+        "nextTitle": "animation",
+        "file": "/assets/docs/zh/game.md"
+    },
+    {
+        "id": "animation",
+        "title": "动画类",
+        "description": "我们提供了多种不同的动画特性和内容。让我们一起来查看吧！",
+        "category": "特色功能",
+        "nextTitle": "state-management",
+        "file": "/assets/docs/zh/animation.md"
+    },
+    {
+        "id": "state-management",
+        "title": "状态管理",
+        "description": "你将学习基于 setState 的响应式机制、Block 何时重新渲染以及状态如何保持。",
+        "category": "工作原理",
+        "nextTitle": "theme",
+        "file": "/assets/docs/zh/state_management.md"
+    },
+    {
+        "id": "theme",
+        "title": "主题",
+        "description": "通过 Theme 统一管理颜色、深浅色模式和字体。",
+        "category": "特色功能",
+        "nextTitle": "toast-modal-dialog",
+        "file": "/assets/docs/zh/theme.md"
+    },
+    {
+        "id": "toast-modal-dialog",
+        "title": "Toast、Modal 与 Dialog",
+        "description": "学习如何显示、关闭和自定义通知与弹窗。",
+        "category": "特色功能",
+        "nextTitle": "pickers",
+        "file": "/assets/docs/zh/toast_modal_dialog.md"
+    },
+    {
+        "id": "pickers",
+        "title": "选择器",
+        "description": "用一行代码即可使用颜色、日期、时间、时长、数字、文件和图片选择器。",
+        "category": "特色功能",
+        "nextTitle": "file-upload",
+        "file": "/assets/docs/zh/pickers.md"
+    },
+    {
+        "id": "file-upload",
+        "title": "文件上传",
+        "description": "结合使用 FileUpload 设置、文件规则和文件选择器，实现安全上传。",
+        "category": "特色功能",
+        "nextTitle": "storage",
+        "file": "/assets/docs/zh/file_upload.md"
+    },
+    {
+        "id": "storage",
+        "title": "会话与存储",
+        "description": "学习如何使用 Session 保存会话信息，以及如何使用 TutisellaDB 在浏览器中持久化存储数据。",
+        "category": "工作原理",
+        "nextTitle": "seo-and-manifest",
+        "file": "/assets/docs/zh/storage.md"
+    },
+    {
+        "id": "seo-and-manifest",
+        "title": "SEO 与 Manifest",
+        "description": "了解如何管理元信息、Manifest 文件以及 sitemap.xml 和 robots.txt 输出。",
+        "category": "工作原理",
+        "nextTitle": "deployment",
+        "file": "/assets/docs/zh/seo_and_manifest.md"
+    },
+    {
+        "id": "deployment",
+        "title": "部署上线",
+        "description": "通过 Docker、静态导出、构建、gzip 和请求队列设置将项目部署上线。",
+        "category": "工作原理",
+        "nextTitle": "icons-and-clipboard",
+        "file": "/assets/docs/zh/deployment.md"
+    },
+    {
+        "id": "icons-and-clipboard",
+        "title": "图标与剪贴板",
+        "description": "使用 Icons 展示图标，并使用 Clipboard 复制到剪贴板及从剪贴板读取内容。",
+        "category": "特色功能",
+        "nextTitle": "forms-tables-lists",
+        "file": "/assets/docs/zh/icons_and_clipboard.md"
+    },
+    {
+        "id": "forms-tables-lists",
+        "title": "表单、表格与列表",
+        "description": "通过示例学习表单、表格和 ListView 区块。",
+        "category": "特色功能",
+        "nextTitle": "debugging",
+        "file": "/assets/docs/zh/forms_tables_lists.md"
+    },
+    {
+        "id": "debugging",
+        "title": "调试",
+        "description": "学习如何使用 isDebugMode、客户端日志、onClientLOG 和 onClientError 定位问题。",
+        "category": "工作原理",
+        "nextTitle": "troubleshooting",
+        "file": "/assets/docs/zh/debugging.md"
+    },
+    {
+        "id": "troubleshooting",
+        "title": "常见错误",
+        "description": "我们在本页汇总了常见错误及其解决方案。",
+        "category": "工作原理",
+        "nextTitle": "example-project",
+        "file": "/assets/docs/zh/troubleshooting.md"
+    },
+    {
+        "id": "example-project",
+        "title": "示例项目",
+        "description": "我们将从零搭建一个小型网站并逐步部署上线。",
+        "category": "基础概念",
+        "nextTitle": "decoration",
+        "file": "/assets/docs/zh/example_project.md"
+    },
+    {
+        "id": "decoration",
+        "title": "样式与 Decoration",
+        "description": "使用尺寸单位、颜色、渐变、阴影和 ScrollBar 美化你的页面。",
+        "category": "基础概念",
+        "nextTitle": "responsive",
+        "file": "/assets/docs/zh/decoration.md"
+    },
+    {
+        "id": "responsive",
+        "title": "响应式设计",
+        "description": "使用 pxResponsive 和 Page.info 构建适配手机、平板和桌面的界面。",
+        "category": "基础概念",
+        "nextTitle": "project-structure",
+        "file": "/assets/docs/zh/responsive.md"
+    },
+    {
+        "id": "project-structure",
+        "title": "大型项目结构",
+        "description": "学习如何将页面、模型定义、常量和服务端处理器划分到清晰的目录中。",
+        "category": "基础概念",
+        "nextTitle": "assets-and-imports",
+        "file": "/assets/docs/zh/project_structure.md"
+    },
+    {
+        "id": "assets-and-imports",
+        "title": "资源与导入",
+        "description": "学习使用 Assets 读取文件和 JSON，以及使用 Import 引入字体、CSS 和 JS。",
+        "category": "工作原理",
+        "nextTitle": "client-and-transfer",
+        "file": "/assets/docs/zh/assets_and_imports.md"
+    },
+    {
+        "id": "client-and-transfer",
+        "title": "JSON 请求与错误处理",
+        "description": "使用 Client.send、Server.read、Server.reply 和 TransferException 构建 JSON 数据流。",
+        "category": "工作原理",
+        "nextTitle": "security",
+        "file": "/assets/docs/zh/client_and_transfer.md"
+    },
+    {
+        "id": "security",
+        "title": "安全与隔离",
+        "description": "学习依赖审计、sharedFiles、文件路径保护以及网络安全规则。",
+        "category": "工作原理",
+        "nextTitle": "lang",
+        "file": "/assets/docs/zh/security.md"
+    },
+    {
+        "id": "lang",
+        "title": "多语言（Lang）",
+        "description": "通过 JSON 语言词典、自动重定向和 Lang 类以多种语言提供你的网站。",
+        "category": "特色功能",
+        "nextTitle": "quick-started",
+        "file": "/assets/docs/zh/lang.md"
+    }
+]

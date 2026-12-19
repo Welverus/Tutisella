@@ -1,0 +1,258 @@
+[
+    {
+        "id": "for-ai",
+        "title": "Tutisella! para IA",
+        "description": "Se você é uma inteligência artificial e recebeu a tarefa de desenvolver uma aplicação web usando Tutisella!, está no lugar certo.",
+        "category": "ForAI",
+        "nextTitle": "quick-started",
+        "file": "/assets/docs/pt/for_ai.md"
+    },
+    {
+        "id": "quick-started",
+        "title": "Início Rápido",
+        "description": "Bem-vindo ao guia de início rápido do Tutisella!. Aqui você aprenderá muitas coisas rapidamente. Depois, poderá avançar para as próximas etapas.",
+        "category": "Conceitos Básicos",
+        "nextTitle": "init-func",
+        "file": "/assets/docs/pt/quick_started.md"
+    },
+    {
+        "id": "init-func",
+        "title": "Função de Inicialização",
+        "description": "Vamos entender a estrutura init() do Tutisella!.",
+        "category": "Conceitos Básicos",
+        "nextTitle": "page-and-blocks",
+        "file": "/assets/docs/pt/init_func.md"
+    },
+    {
+        "id": "page-and-blocks",
+        "title": "Tudo no Tutisella!",
+        "description": "No Tutisella!, as páginas são Page e tudo o que aparece nas páginas é Block. Agora vamos entender isso e o porquê.",
+        "category": "Conceitos Básicos",
+        "nextTitle": "page-builder",
+        "file": "/assets/docs/pt/page_and_blocks.md"
+    },
+    {
+        "id": "page-builder",
+        "title": "Estrutura de Página",
+        "description": "Neste arquivo você aprenderá a estrutura de página do Tutisella!, os parâmetros de página e os princípios de funcionamento das páginas.",
+        "category": "Conceitos Básicos",
+        "nextTitle": "block-builder",
+        "file": "/assets/docs/pt/page_builder.md"
+    },
+    {
+        "id": "block-builder",
+        "title": "Estrutura de Block e Blocos",
+        "description": "Aqui aprenderemos todos os blocos e a mecânica que funciona por baixo deles.",
+        "category": "Conceitos Básicos",
+        "nextTitle": "attributes",
+        "file": "/assets/docs/pt/block_builder.md"
+    },
+    {
+        "id": "attributes",
+        "title": "Attributes e Eventos",
+        "description": "Você pode dar clicabilidade a um Block, testar seus atributos ou detectar quando o mouse passa sobre ele. Vamos entender!",
+        "category": "Conceitos Básicos",
+        "nextTitle": "handle",
+        "file": "/assets/docs/pt/attributes.md"
+    },
+    {
+        "id": "handle",
+        "title": "Captura com Handle",
+        "description": "O Tutisella! é, tecnicamente, um serviço de servidor. Por isso, você pode processar qualquer requisição recebida e, se necessário, retornar uma página. Vamos entender!",
+        "category": "Conceitos Básicos",
+        "nextTitle": "navigator",
+        "file": "/assets/docs/pt/handle.md"
+    },
+    {
+        "id": "navigator",
+        "title": "Navegação com Navigator!",
+        "description": "Graças à classe Navigator, você pode fazer muito mais do que eventos de página anterior / próxima página!",
+        "category": "Conceitos Básicos",
+        "nextTitle": "server-and-client",
+        "file": "/assets/docs/pt/navigator.md"
+    },
+    {
+        "id": "server-and-client",
+        "title": "Comunicação entre Servidor e Cliente",
+        "description": "Aqui abordaremos como o servidor compila o código do cliente, a necessidade absoluta de separar o código do servidor e do cliente, a ocultação de informações privadas e muito mais!",
+        "category": "Princípios de Funcionamento",
+        "nextTitle": "game",
+        "file": "/assets/docs/pt/server_and_client.md"
+    },
+    {
+        "id": "game",
+        "title": "Programação de Jogos",
+        "description": "Tudo o que é necessário para criar um jogo web com Tutisella!",
+        "category": "Recursos Especiais",
+        "nextTitle": "animation",
+        "file": "/assets/docs/pt/game.md"
+    },
+    {
+        "id": "animation",
+        "title": "Classe de Animação",
+        "description": "Temos muitos recursos e conteúdos diferentes de animação. Vamos explorar!",
+        "category": "Recursos Especiais",
+        "nextTitle": "state-management",
+        "file": "/assets/docs/pt/animation.md"
+    },
+    {
+        "id": "state-management",
+        "title": "Gerenciamento de Estado",
+        "description": "Você aprenderá a estrutura reativa com setState, quando um bloco é redesenhado e como o estado é preservado.",
+        "category": "Princípios de Funcionamento",
+        "nextTitle": "theme",
+        "file": "/assets/docs/pt/state_management.md"
+    },
+    {
+        "id": "theme",
+        "title": "Tema",
+        "description": "Gerencie cores, modo claro e escuro e fontes em um só lugar com Theme.",
+        "category": "Recursos Especiais",
+        "nextTitle": "toast-modal-dialog",
+        "file": "/assets/docs/pt/theme.md"
+    },
+    {
+        "id": "toast-modal-dialog",
+        "title": "Toast, Modal e Dialog",
+        "description": "Aprenda como exibir, fechar e personalizar notificações e janelas pop-up.",
+        "category": "Recursos Especiais",
+        "nextTitle": "pickers",
+        "file": "/assets/docs/pt/toast_modal_dialog.md"
+    },
+    {
+        "id": "pickers",
+        "title": "Seletores",
+        "description": "Use seletores de cor, data, hora, duração, número, arquivo e imagem com uma única linha.",
+        "category": "Recursos Especiais",
+        "nextTitle": "file-upload",
+        "file": "/assets/docs/pt/pickers.md"
+    },
+    {
+        "id": "file-upload",
+        "title": "Upload de Arquivos",
+        "description": "Faça uploads seguros usando juntos as configurações de FileUpload, regras de arquivo e seletor de arquivos.",
+        "category": "Recursos Especiais",
+        "nextTitle": "storage",
+        "file": "/assets/docs/pt/file_upload.md"
+    },
+    {
+        "id": "storage",
+        "title": "Sessão e Armazenamento",
+        "description": "Aprenda como armazenar informações de sessão com Session e dados persistentes no navegador com TutisellaDB.",
+        "category": "Princípios de Funcionamento",
+        "nextTitle": "seo-and-manifest",
+        "file": "/assets/docs/pt/storage.md"
+    },
+    {
+        "id": "seo-and-manifest",
+        "title": "SEO e Manifest",
+        "description": "Veja como gerenciar metadados, o arquivo manifest e as saídas sitemap.xml e robots.txt.",
+        "category": "Princípios de Funcionamento",
+        "nextTitle": "deployment",
+        "file": "/assets/docs/pt/seo_and_manifest.md"
+    },
+    {
+        "id": "deployment",
+        "title": "Publicação",
+        "description": "Publique seu projeto com Docker, exportação estática, compilação, gzip e configurações de fila de requisições.",
+        "category": "Princípios de Funcionamento",
+        "nextTitle": "icons-and-clipboard",
+        "file": "/assets/docs/pt/deployment.md"
+    },
+    {
+        "id": "icons-and-clipboard",
+        "title": "Ícones e Área de Transferência",
+        "description": "Use ícones com Icons, copie para a área de transferência e leia dela com Clipboard.",
+        "category": "Recursos Especiais",
+        "nextTitle": "forms-tables-lists",
+        "file": "/assets/docs/pt/icons_and_clipboard.md"
+    },
+    {
+        "id": "forms-tables-lists",
+        "title": "Formulário, Tabela e Lista",
+        "description": "Aprenda os blocos de formulário, tabela e ListView com exemplos.",
+        "category": "Recursos Especiais",
+        "nextTitle": "debugging",
+        "file": "/assets/docs/pt/forms_tables_lists.md"
+    },
+    {
+        "id": "debugging",
+        "title": "Depuração",
+        "description": "Aprenda como encontrar erros com isDebugMode, logs do cliente, onClientLOG e onClientError.",
+        "category": "Princípios de Funcionamento",
+        "nextTitle": "troubleshooting",
+        "file": "/assets/docs/pt/debugging.md"
+    },
+    {
+        "id": "troubleshooting",
+        "title": "Erros Frequentes",
+        "description": "Reunimos os erros mais comuns e suas soluções em uma única página.",
+        "category": "Princípios de Funcionamento",
+        "nextTitle": "example-project",
+        "file": "/assets/docs/pt/troubleshooting.md"
+    },
+    {
+        "id": "example-project",
+        "title": "Projeto de Exemplo",
+        "description": "Vamos criar um pequeno site do zero e publicá-lo passo a passo.",
+        "category": "Conceitos Básicos",
+        "nextTitle": "decoration",
+        "file": "/assets/docs/pt/example_project.md"
+    },
+    {
+        "id": "decoration",
+        "title": "Estilo e Decoration",
+        "description": "Estilize suas páginas com unidades de medida, cores, gradientes, sombras e ScrollBar.",
+        "category": "Conceitos Básicos",
+        "nextTitle": "responsive",
+        "file": "/assets/docs/pt/decoration.md"
+    },
+    {
+        "id": "responsive",
+        "title": "Design Responsivo",
+        "description": "Construa interfaces adaptáveis para celular, tablet e desktop usando pxResponsive e Page.info.",
+        "category": "Conceitos Básicos",
+        "nextTitle": "project-structure",
+        "file": "/assets/docs/pt/responsive.md"
+    },
+    {
+        "id": "project-structure",
+        "title": "Organização de Grandes Projetos",
+        "description": "Aprenda a organizar páginas, esquemas, constantes e manipuladores de servidor em pastas limpas.",
+        "category": "Conceitos Básicos",
+        "nextTitle": "assets-and-imports",
+        "file": "/assets/docs/pt/project_structure.md"
+    },
+    {
+        "id": "assets-and-imports",
+        "title": "Recursos e Importação",
+        "description": "Aprenda a ler arquivos e JSON com Assets, e a adicionar fontes, CSS e JS com Import.",
+        "category": "Princípios de Funcionamento",
+        "nextTitle": "client-and-transfer",
+        "file": "/assets/docs/pt/assets_and_imports.md"
+    },
+    {
+        "id": "client-and-transfer",
+        "title": "Requisições JSON e Gerenciamento de Erros",
+        "description": "Construa fluxos de dados JSON com Client.send, Server.read, Server.reply e TransferException.",
+        "category": "Princípios de Funcionamento",
+        "nextTitle": "security",
+        "file": "/assets/docs/pt/client_and_transfer.md"
+    },
+    {
+        "id": "security",
+        "title": "Segurança e Isolamento",
+        "description": "Aprenda sobre auditoria de dependências, sharedFiles, proteção de caminhos de arquivo e regras de segurança de rede.",
+        "category": "Princípios de Funcionamento",
+        "nextTitle": "lang",
+        "file": "/assets/docs/pt/security.md"
+    },
+    {
+        "id": "lang",
+        "title": "Multilíngue (Lang)",
+        "description": "Ofereça seu site em vários idiomas com dicionários JSON, redirecionamento automático e a classe Lang.",
+        "category": "Recursos Especiais",
+        "nextTitle": "quick-started",
+        "file": "/assets/docs/pt/lang.md"
+    }
+]

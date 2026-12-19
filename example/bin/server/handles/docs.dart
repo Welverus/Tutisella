@@ -8,7 +8,7 @@ Future<Response?> handleDocs(Request request) async {
   if (id == "human") {
     return Server.getPage("/docs/human");
   }
-  final docs = await Assets.readJson("docs.json") as List;
+  final docs = await Assets.readJson("docs/${Lang.current}/docs.json") as List;
   final doc = docs.where((e) => e["id"] == id).firstOrNull;
   if (doc == null) {
     return Server.getPage("/404");
@@ -19,6 +19,6 @@ Future<Response?> handleDocs(Request request) async {
   }
   return Server.getPage(
     "/docs/$id",
-    data: {"doc": doc, "md": await Assets.readFile(filePath)},
+    data: {"doc": doc, "md": await Assets.readFile("docs/${Lang.current}/$filePath")},
   );
 }

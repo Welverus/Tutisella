@@ -1,0 +1,258 @@
+[
+    {
+        "id": "for-ai",
+        "title": "Tutisella! for AI",
+        "description": "If you are an AI and have been asked to build a web application using Tutisella!, you are in the right place.",
+        "category": "ForAI",
+        "nextTitle": "quick-started",
+        "file": "/assets/docs/en/for_ai.md"
+    },
+    {
+        "id": "quick-started",
+        "title": "Quick Start",
+        "description": "Welcome to the Tutisella! quick start guide. Here you will grasp many things quickly, and then you can move on to the next stages.",
+        "category": "Core Concepts",
+        "nextTitle": "init-func",
+        "file": "/assets/docs/en/quick_started.md"
+    },
+    {
+        "id": "init-func",
+        "title": "Init Function",
+        "description": "Let's understand the init() structure of Tutisella!.",
+        "category": "Core Concepts",
+        "nextTitle": "page-and-blocks",
+        "file": "/assets/docs/en/init_func.md"
+    },
+    {
+        "id": "page-and-blocks",
+        "title": "Everything in Tutisella!",
+        "description": "In Tutisella!, pages are Page, and everything visible on pages is a Block. Now let's understand this and why.",
+        "category": "Core Concepts",
+        "nextTitle": "page-builder",
+        "file": "/assets/docs/en/page_and_blocks.md"
+    },
+    {
+        "id": "page-builder",
+        "title": "Page Structure",
+        "description": "In this guide, you will learn the page structure of Tutisella!, page parameters, and how pages work.",
+        "category": "Core Concepts",
+        "nextTitle": "block-builder",
+        "file": "/assets/docs/en/page_builder.md"
+    },
+    {
+        "id": "block-builder",
+        "title": "Block Structure and Blocks",
+        "description": "Here we will learn all blocks and the mechanics running underneath them.",
+        "category": "Core Concepts",
+        "nextTitle": "attributes",
+        "file": "/assets/docs/en/block_builder.md"
+    },
+    {
+        "id": "attributes",
+        "title": "Attributes and Events",
+        "description": "You can make a Block clickable, test its attributes, or detect mouse hover. Let's learn how!",
+        "category": "Core Concepts",
+        "nextTitle": "handle",
+        "file": "/assets/docs/en/attributes.md"
+    },
+    {
+        "id": "handle",
+        "title": "Handling Requests with Handle",
+        "description": "Tutisella! is technically a server service. Therefore, you can handle any incoming request and return a page if needed. Let's understand how!",
+        "category": "Core Concepts",
+        "nextTitle": "navigator",
+        "file": "/assets/docs/en/handle.md"
+    },
+    {
+        "id": "navigator",
+        "title": "Navigating with Navigator!",
+        "description": "Thanks to the Navigator class, you can do much more than previous page / next page events!",
+        "category": "Core Concepts",
+        "nextTitle": "server-and-client",
+        "file": "/assets/docs/en/navigator.md"
+    },
+    {
+        "id": "server-and-client",
+        "title": "Server and Client Communication",
+        "description": "Here we will cover how the server compiles client code, why server and client code must be strictly separated, hiding sensitive data, and more!",
+        "category": "Working Principles",
+        "nextTitle": "game",
+        "file": "/assets/docs/en/server_and_client.md"
+    },
+    {
+        "id": "game",
+        "title": "Game Programming",
+        "description": "Everything you need to build a web game with Tutisella!!",
+        "category": "Special Features",
+        "nextTitle": "animation",
+        "file": "/assets/docs/en/game.md"
+    },
+    {
+        "id": "animation",
+        "title": "Animation Class",
+        "description": "We have many different animation features and capabilities. Let's explore them!",
+        "category": "Special Features",
+        "nextTitle": "state-management",
+        "file": "/assets/docs/en/animation.md"
+    },
+    {
+        "id": "state-management",
+        "title": "State Management",
+        "description": "You will learn the reactive structure with setState, when a block is redrawn, and how state is preserved.",
+        "category": "Working Principles",
+        "nextTitle": "theme",
+        "file": "/assets/docs/en/state_management.md"
+    },
+    {
+        "id": "theme",
+        "title": "Theme",
+        "description": "Manage colors, dark and light modes, and fonts from a single place with Theme.",
+        "category": "Special Features",
+        "nextTitle": "toast-modal-dialog",
+        "file": "/assets/docs/en/theme.md"
+    },
+    {
+        "id": "toast-modal-dialog",
+        "title": "Toast, Modal, and Dialog",
+        "description": "Learn how to show, close, and customize notifications and popups.",
+        "category": "Special Features",
+        "nextTitle": "pickers",
+        "file": "/assets/docs/en/toast_modal_dialog.md"
+    },
+    {
+        "id": "pickers",
+        "title": "Pickers",
+        "description": "Use color, date, time, duration, number, file, and image pickers in a single line.",
+        "category": "Special Features",
+        "nextTitle": "file-upload",
+        "file": "/assets/docs/en/pickers.md"
+    },
+    {
+        "id": "file-upload",
+        "title": "File Upload",
+        "description": "Perform secure uploads by using FileUpload settings, file rules, and the file picker together.",
+        "category": "Special Features",
+        "nextTitle": "storage",
+        "file": "/assets/docs/en/file_upload.md"
+    },
+    {
+        "id": "storage",
+        "title": "Session and Storage",
+        "description": "Learn how to store session data with Session and persistent browser data with TutisellaDB.",
+        "category": "Working Principles",
+        "nextTitle": "seo-and-manifest",
+        "file": "/assets/docs/en/storage.md"
+    },
+    {
+        "id": "seo-and-manifest",
+        "title": "SEO and Manifest",
+        "description": "Learn how to manage metadata, the manifest file, sitemap.xml, and robots.txt outputs.",
+        "category": "Working Principles",
+        "nextTitle": "deployment",
+        "file": "/assets/docs/en/seo_and_manifest.md"
+    },
+    {
+        "id": "deployment",
+        "title": "Deployment",
+        "description": "Deploy your project with Docker, static export, build, gzip, and request queue settings.",
+        "category": "Working Principles",
+        "nextTitle": "icons-and-clipboard",
+        "file": "/assets/docs/en/deployment.md"
+    },
+    {
+        "id": "icons-and-clipboard",
+        "title": "Icons and Clipboard",
+        "description": "Use icons with Icons, and copy to and read from the clipboard with Clipboard.",
+        "category": "Special Features",
+        "nextTitle": "forms-tables-lists",
+        "file": "/assets/docs/en/icons_and_clipboard.md"
+    },
+    {
+        "id": "forms-tables-lists",
+        "title": "Forms, Tables, and Lists",
+        "description": "Learn form, table, and ListView blocks with examples.",
+        "category": "Special Features",
+        "nextTitle": "debugging",
+        "file": "/assets/docs/en/forms_tables_lists.md"
+    },
+    {
+        "id": "debugging",
+        "title": "Debugging",
+        "description": "Learn how to find bugs using isDebugMode, client logs, onClientLOG, and onClientError.",
+        "category": "Working Principles",
+        "nextTitle": "troubleshooting",
+        "file": "/assets/docs/en/debugging.md"
+    },
+    {
+        "id": "troubleshooting",
+        "title": "Troubleshooting",
+        "description": "We have gathered common errors and their solutions on a single page.",
+        "category": "Working Principles",
+        "nextTitle": "example-project",
+        "file": "/assets/docs/en/troubleshooting.md"
+    },
+    {
+        "id": "example-project",
+        "title": "Example Project",
+        "description": "We will build a small site from scratch and deploy it step by step.",
+        "category": "Core Concepts",
+        "nextTitle": "decoration",
+        "file": "/assets/docs/en/example_project.md"
+    },
+    {
+        "id": "decoration",
+        "title": "Styling and Decoration",
+        "description": "Style your pages with measurement units, colors, gradients, shadows, and ScrollBar.",
+        "category": "Core Concepts",
+        "nextTitle": "responsive",
+        "file": "/assets/docs/en/decoration.md"
+    },
+    {
+        "id": "responsive",
+        "title": "Responsive Design",
+        "description": "Build interfaces adapted for phone, tablet, and desktop using pxResponsive and Page.info.",
+        "category": "Core Concepts",
+        "nextTitle": "project-structure",
+        "file": "/assets/docs/en/responsive.md"
+    },
+    {
+        "id": "project-structure",
+        "title": "Large Project Structure",
+        "description": "Learn how to organize pages, schemas, constants, and server handlers into clean folders.",
+        "category": "Core Concepts",
+        "nextTitle": "assets-and-imports",
+        "file": "/assets/docs/en/project_structure.md"
+    },
+    {
+        "id": "assets-and-imports",
+        "title": "Assets and Imports",
+        "description": "Learn how to read files and JSON with Assets, and add fonts, CSS, and JS with Import.",
+        "category": "Working Principles",
+        "nextTitle": "client-and-transfer",
+        "file": "/assets/docs/en/assets_and_imports.md"
+    },
+    {
+        "id": "client-and-transfer",
+        "title": "JSON Requests and Error Handling",
+        "description": "Build JSON data flow with Client.send, Server.read, Server.reply, and TransferException.",
+        "category": "Working Principles",
+        "nextTitle": "security",
+        "file": "/assets/docs/en/client_and_transfer.md"
+    },
+    {
+        "id": "security",
+        "title": "Security and Isolation",
+        "description": "Learn dependency auditing, sharedFiles, file path protection, and network security rules.",
+        "category": "Working Principles",
+        "nextTitle": "lang",
+        "file": "/assets/docs/en/security.md"
+    },
+    {
+        "id": "lang",
+        "title": "Multi-Language (Lang)",
+        "description": "Serve your site in multiple languages with JSON language dictionaries, automatic routing, and the Lang class.",
+        "category": "Special Features",
+        "nextTitle": "quick-started",
+        "file": "/assets/docs/en/lang.md"
+    }
+]

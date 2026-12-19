@@ -20,7 +20,7 @@ Page docsHuman() {
     ),
     pageStarted: () async {
       docsBlocks.clear();
-      final docs = await Assets.readJson("docs.json") as List;
+      final docs = await Assets.readJson("docs/${Lang.current}/docs.json") as List;
       Set<String> categories = {};
       for (Map<String, dynamic> element in docs) {
         categories.add(element["category"] ?? Lang.get("unknown"));

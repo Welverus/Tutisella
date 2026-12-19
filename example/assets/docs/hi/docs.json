@@ -1,0 +1,258 @@
+[
+    {
+        "id": "for-ai",
+        "title": "AI के लिए Tutisella!",
+        "description": "यदि आप एक AI हैं और आपसे Tutisella! का उपयोग करके एक वेब ऐप विकसित करने के लिए कहा गया है, तो आप सही जगह पर हैं।",
+        "category": "ForAI",
+        "nextTitle": "quick-started",
+        "file": "/assets/docs/hi/for_ai.md"
+    },
+    {
+        "id": "quick-started",
+        "title": "त्वरित शुरुआत",
+        "description": "Tutisella! की त्वरित शुरुआत मार्गदर्शिका में आपका स्वागत है। यहाँ आप कई चीज़ें जल्दी से समझ जाएँगे। इसके बाद आप अगले चरणों की ओर बढ़ सकते हैं।",
+        "category": "मूल अवधारणाएँ",
+        "nextTitle": "init-func",
+        "file": "/assets/docs/hi/quick_started.md"
+    },
+    {
+        "id": "init-func",
+        "title": "प्रारंभिक फ़ंक्शन",
+        "description": "आइए Tutisella! की init() संरचना को समझें।",
+        "category": "मूल अवधारणाएँ",
+        "nextTitle": "page-and-blocks",
+        "file": "/assets/docs/hi/init_func.md"
+    },
+    {
+        "id": "page-and-blocks",
+        "title": "Tutisella! में सब कुछ",
+        "description": "Tutisella! में पेज Page होते हैं, और पेजों पर दिखने वाली हर चीज़ Block होती है। आइए इसे और इसके कारण को समझें।",
+        "category": "मूल अवधारणाएँ",
+        "nextTitle": "page-builder",
+        "file": "/assets/docs/hi/page_and_blocks.md"
+    },
+    {
+        "id": "page-builder",
+        "title": "पेज संरचना",
+        "description": "इस फ़ाइल में आप Tutisella! की पेज संरचना, पेज पैरामीटर और पेजों के कार्य करने के सिद्धांत सीखेंगे।",
+        "category": "मूल अवधारणाएँ",
+        "nextTitle": "block-builder",
+        "file": "/assets/docs/hi/page_builder.md"
+    },
+    {
+        "id": "block-builder",
+        "title": "Block संरचना और Block",
+        "description": "यहाँ हम सभी Block और उनके नीचे काम करने वाले तंत्र को सीखेंगे।",
+        "category": "मूल अवधारणाएँ",
+        "nextTitle": "attributes",
+        "file": "/assets/docs/hi/block_builder.md"
+    },
+    {
+        "id": "attributes",
+        "title": "Attributes और ईवेंट",
+        "description": "आप किसी Block को क्लिक करने योग्य बना सकते हैं, उसकी विशेषताओं का परीक्षण कर सकते हैं, या यह समझ सकते हैं कि माउस उसके ऊपर लाया गया है। आइए इसे समझें!",
+        "category": "मूल अवधारणाएँ",
+        "nextTitle": "handle",
+        "file": "/assets/docs/hi/attributes.md"
+    },
+    {
+        "id": "handle",
+        "title": "Handle के साथ अनुरोध पकड़ना",
+        "description": "Tutisella! तकनीकी रूप से एक सर्वर सेवा है। इसलिए आप आने वाले किसी भी अनुरोध को संभाल सकते हैं और आवश्यकता पड़ने पर पेज वापस भेज सकते हैं। आइए इसे समझें!",
+        "category": "मूल अवधारणाएँ",
+        "nextTitle": "navigator",
+        "file": "/assets/docs/hi/handle.md"
+    },
+    {
+        "id": "navigator",
+        "title": "Navigator के साथ नेविगेशन!",
+        "description": "Navigator क्लास की मदद से आप पिछले पेज / अगले पेज की घटनाओं से कहीं अधिक कर सकते हैं!",
+        "category": "मूल अवधारणाएँ",
+        "nextTitle": "server-and-client",
+        "file": "/assets/docs/hi/navigator.md"
+    },
+    {
+        "id": "server-and-client",
+        "title": "सर्वर और क्लाइंट संचार",
+        "description": "यहाँ हम चर्चा करेंगे कि सर्वर क्लाइंट कोड को कैसे संकलित करता है, सर्वर और क्लाइंट कोड को सख्ती से अलग रखने की आवश्यकता, संवेदनशील जानकारी को छिपाना और बहुत कुछ!",
+        "category": "कार्य सिद्धांत",
+        "nextTitle": "game",
+        "file": "/assets/docs/hi/server_and_client.md"
+    },
+    {
+        "id": "game",
+        "title": "गेम कोडिंग",
+        "description": "Tutisella! के साथ एक वेब गेम बनाने के लिए आवश्यक सब कुछ!",
+        "category": "विशेष सुविधाएँ",
+        "nextTitle": "animation",
+        "file": "/assets/docs/hi/game.md"
+    },
+    {
+        "id": "animation",
+        "title": "एनीमेशन क्लास",
+        "description": "हमारे पास कई अलग-अलग एनीमेशन सुविधाएँ और सामग्री हैं। आइए देखें!",
+        "category": "विशेष सुविधाएँ",
+        "nextTitle": "state-management",
+        "file": "/assets/docs/hi/animation.md"
+    },
+    {
+        "id": "state-management",
+        "title": "स्टेट प्रबंधन",
+        "description": "आप setState के साथ प्रतिक्रियाशील संरचना, कोई Block कब फिर से रेंडर होता है और स्थिति को कैसे सुरक्षित रखा जाता है, यह सीखेंगे।",
+        "category": "कार्य सिद्धांत",
+        "nextTitle": "theme",
+        "file": "/assets/docs/hi/state_management.md"
+    },
+    {
+        "id": "theme",
+        "title": "थीम",
+        "description": "Theme के साथ एक ही स्थान से रंग, डार्क और लाइट मोड तथा फ़ॉन्ट प्रबंधित करें।",
+        "category": "विशेष सुविधाएँ",
+        "nextTitle": "toast-modal-dialog",
+        "file": "/assets/docs/hi/theme.md"
+    },
+    {
+        "id": "toast-modal-dialog",
+        "title": "Toast, Modal और Dialog",
+        "description": "जानें कि सूचनाएँ और पॉप-अप विंडो कैसे दिखाएँ, बंद करें और अनुकूलित करें।",
+        "category": "विशेष सुविधाएँ",
+        "nextTitle": "pickers",
+        "file": "/assets/docs/hi/toast_modal_dialog.md"
+    },
+    {
+        "id": "pickers",
+        "title": "पिकर्स",
+        "description": "एक ही पंक्ति में रंग, दिनांक, समय, अवधि, संख्या, फ़ाइल और छवि पिकर्स का उपयोग करें।",
+        "category": "विशेष सुविधाएँ",
+        "nextTitle": "file-upload",
+        "file": "/assets/docs/hi/pickers.md"
+    },
+    {
+        "id": "file-upload",
+        "title": "फ़ाइल अपलोड",
+        "description": "सुरक्षित अपलोड करने के लिए FileUpload सेटिंग्स, फ़ाइल नियमों और फ़ाइल पिकर का एक साथ उपयोग करें।",
+        "category": "विशेष सुविधाएँ",
+        "nextTitle": "storage",
+        "file": "/assets/docs/hi/file_upload.md"
+    },
+    {
+        "id": "storage",
+        "title": "सेशन और स्टोरेज",
+        "description": "जानें कि Session के साथ सत्र जानकारी और TutisellaDB के साथ ब्राउज़र में स्थायी डेटा कैसे सहेजा जाए।",
+        "category": "कार्य सिद्धांत",
+        "nextTitle": "seo-and-manifest",
+        "file": "/assets/docs/hi/storage.md"
+    },
+    {
+        "id": "seo-and-manifest",
+        "title": "SEO और Manifest",
+        "description": "जानें कि मेटा जानकारी, Manifest फ़ाइल, sitemap.xml और robots.txt आउटपुट को कैसे प्रबंधित किया जाए।",
+        "category": "कार्य सिद्धांत",
+        "nextTitle": "deployment",
+        "file": "/assets/docs/hi/seo_and_manifest.md"
+    },
+    {
+        "id": "deployment",
+        "title": "डिप्लॉयमेंट",
+        "description": "Docker, स्टैटिक एक्सपोर्ट, बिल्ड, gzip और अनुरोध कतार सेटिंग्स के साथ अपने प्रोजेक्ट को लाइव करें।",
+        "category": "कार्य सिद्धांत",
+        "nextTitle": "icons-and-clipboard",
+        "file": "/assets/docs/hi/deployment.md"
+    },
+    {
+        "id": "icons-and-clipboard",
+        "title": "आइकन और क्लिपबोर्ड",
+        "description": "Icons के साथ आइकन का उपयोग करें, और Clipboard के साथ क्लिपबोर्ड पर कॉपी करें व उससे पढ़ें।",
+        "category": "विशेष सुविधाएँ",
+        "nextTitle": "forms-tables-lists",
+        "file": "/assets/docs/hi/icons_and_clipboard.md"
+    },
+    {
+        "id": "forms-tables-lists",
+        "title": "फ़ॉर्म, टेबल और सूची",
+        "description": "उदाहरणों के साथ फ़ॉर्म, टेबल और ListView ब्लॉक सीखें।",
+        "category": "विशेष सुविधाएँ",
+        "nextTitle": "debugging",
+        "file": "/assets/docs/hi/forms_tables_lists.md"
+    },
+    {
+        "id": "debugging",
+        "title": "डीबगिंग",
+        "description": "जानें कि isDebugMode, क्लाइंट लॉग, onClientLOG और onClientError के साथ त्रुटियाँ कैसे खोजें।",
+        "category": "कार्य सिद्धांत",
+        "nextTitle": "troubleshooting",
+        "file": "/assets/docs/hi/debugging.md"
+    },
+    {
+        "id": "troubleshooting",
+        "title": "सामान्य त्रुटियाँ",
+        "description": "हमने सामान्य त्रुटियों और उनके समाधानों को एक ही पेज पर एकत्र किया है।",
+        "category": "कार्य सिद्धांत",
+        "nextTitle": "example-project",
+        "file": "/assets/docs/hi/troubleshooting.md"
+    },
+    {
+        "id": "example-project",
+        "title": "उदाहरण प्रोजेक्ट",
+        "description": "हम शुरुआत से एक छोटी साइट बनाएँगे और उसे चरण-दर-चरण लाइव करेंगे।",
+        "category": "मूल अवधारणाएँ",
+        "nextTitle": "decoration",
+        "file": "/assets/docs/hi/example_project.md"
+    },
+    {
+        "id": "decoration",
+        "title": "स्टाइल और Decoration",
+        "description": "माप इकाइयों, रंगों, ग्रेडिएंट्स, छायाओं और ScrollBar के साथ अपने पेजों को स्टाइल करें।",
+        "category": "मूल अवधारणाएँ",
+        "nextTitle": "responsive",
+        "file": "/assets/docs/hi/decoration.md"
+    },
+    {
+        "id": "responsive",
+        "title": "रिस्पॉन्सिव डिज़ाइन",
+        "description": "pxResponsive और Page.info का उपयोग करके फ़ोन, टैबलेट और डेस्कटॉप के अनुकूल इंटरफ़ेस बनाएँ।",
+        "category": "मूल अवधारणाएँ",
+        "nextTitle": "project-structure",
+        "file": "/assets/docs/hi/responsive.md"
+    },
+    {
+        "id": "project-structure",
+        "title": "बड़े प्रोजेक्ट की संरचना",
+        "description": "जानें कि पेजों, स्कीमा, स्थिरांक और सर्वर हैंडलर्स को साफ़-सुथरे फ़ोल्डरों में कैसे व्यवस्थित किया जाए।",
+        "category": "मूल अवधारणाएँ",
+        "nextTitle": "assets-and-imports",
+        "file": "/assets/docs/hi/project_structure.md"
+    },
+    {
+        "id": "assets-and-imports",
+        "title": "Assets और Import",
+        "description": "Assets के साथ फ़ाइलें और JSON पढ़ना तथा Import के साथ फ़ॉन्ट, CSS और JS जोड़ना सीखें।",
+        "category": "कार्य सिद्धांत",
+        "nextTitle": "client-and-transfer",
+        "file": "/assets/docs/hi/assets_and_imports.md"
+    },
+    {
+        "id": "client-and-transfer",
+        "title": "JSON अनुरोध और त्रुटि प्रबंधन",
+        "description": "Client.send, Server.read, Server.reply और TransferException के साथ JSON डेटा प्रवाह बनाएँ।",
+        "category": "कार्य सिद्धांत",
+        "nextTitle": "security",
+        "file": "/assets/docs/hi/client_and_transfer.md"
+    },
+    {
+        "id": "security",
+        "title": "सुरक्षा और आइसोलेशन",
+        "description": "निर्भरता जाँच, sharedFiles, फ़ाइल पथ सुरक्षा और नेटवर्क सुरक्षा नियमों के बारे में जानें।",
+        "category": "कार्य सिद्धांत",
+        "nextTitle": "lang",
+        "file": "/assets/docs/hi/security.md"
+    },
+    {
+        "id": "lang",
+        "title": "बहु-भाषा (Lang)",
+        "description": "JSON भाषा शब्दकोशों, स्वचालित रीडायरेक्ट और Lang क्लास के साथ अपनी साइट को कई भाषाओं में प्रस्तुत करें।",
+        "category": "विशेष सुविधाएँ",
+        "nextTitle": "quick-started",
+        "file": "/assets/docs/hi/lang.md"
+    }
+]

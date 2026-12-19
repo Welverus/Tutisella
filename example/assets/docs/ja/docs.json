@@ -1,0 +1,258 @@
+[
+    {
+        "id": "for-ai",
+        "title": "AIのためのTutisella!",
+        "description": "あなたがAIであり、Tutisella!を使ってWebアプリケーションを開発するよう求められたのなら、正しい場所にいます。",
+        "category": "ForAI",
+        "nextTitle": "quick-started",
+        "file": "/assets/docs/ja/for_ai.md"
+    },
+    {
+        "id": "quick-started",
+        "title": "クイックスタート",
+        "description": "Tutisella!のクイックスタートガイドへようこそ。ここでは多くのことを素早く理解できます。その後、次のステップへ進めます。",
+        "category": "基本概念",
+        "nextTitle": "init-func",
+        "file": "/assets/docs/ja/quick_started.md"
+    },
+    {
+        "id": "init-func",
+        "title": "初期化関数",
+        "description": "Tutisella!のinit()構造を理解しましょう。",
+        "category": "基本概念",
+        "nextTitle": "page-and-blocks",
+        "file": "/assets/docs/ja/init_func.md"
+    },
+    {
+        "id": "page-and-blocks",
+        "title": "Tutisella!のすべて",
+        "description": "Tutisella!ではページがPageであり、ページに表示されるものはすべてBlockです。その内容と理由を理解しましょう。",
+        "category": "基本概念",
+        "nextTitle": "page-builder",
+        "file": "/assets/docs/ja/page_and_blocks.md"
+    },
+    {
+        "id": "page-builder",
+        "title": "ページ構造",
+        "description": "このファイルでは、Tutisella!のページ構造、ページパラメーター、およびページの動作原理を学びます。",
+        "category": "基本概念",
+        "nextTitle": "block-builder",
+        "file": "/assets/docs/ja/page_builder.md"
+    },
+    {
+        "id": "block-builder",
+        "title": "Block構造とBlock一覧",
+        "description": "ここではすべてのBlockと、その背後で動作する仕組みを学びます。",
+        "category": "基本概念",
+        "nextTitle": "attributes",
+        "file": "/assets/docs/ja/block_builder.md"
+    },
+    {
+        "id": "attributes",
+        "title": "Attributesとイベント",
+        "description": "Blockをクリック可能にしたり、属性をテストしたり、マウスが上に乗ったことを検知したりできます。一緒に理解しましょう！",
+        "category": "基本概念",
+        "nextTitle": "handle",
+        "file": "/assets/docs/ja/attributes.md"
+    },
+    {
+        "id": "handle",
+        "title": "Handleによるリクエスト処理",
+        "description": "Tutisella!は技術的にはサーバーサービスです。そのため、受信したあらゆるリクエストを処理し、必要に応じてページを返すことができます。理解しましょう！",
+        "category": "基本概念",
+        "nextTitle": "navigator",
+        "file": "/assets/docs/ja/handle.md"
+    },
+    {
+        "id": "navigator",
+        "title": "Navigatorによるナビゲーション！",
+        "description": "Navigatorクラスを使えば、前のページ・次のページの遷移以上のことができます！",
+        "category": "基本概念",
+        "nextTitle": "server-and-client",
+        "file": "/assets/docs/ja/navigator.md"
+    },
+    {
+        "id": "server-and-client",
+        "title": "サーバーとクライアントの通信",
+        "description": "ここでは、サーバーがクライアントコードをどのようにコンパイルするか、サーバーコードとクライアントコードを厳密に分離する必要性、機密情報の隠蔽などについて解説します！",
+        "category": "動作原理",
+        "nextTitle": "game",
+        "file": "/assets/docs/ja/server_and_client.md"
+    },
+    {
+        "id": "game",
+        "title": "ゲーム開発",
+        "description": "Tutisella!でWebゲームを作るために必要なすべてがここに！",
+        "category": "特別機能",
+        "nextTitle": "animation",
+        "file": "/assets/docs/ja/game.md"
+    },
+    {
+        "id": "animation",
+        "title": "アニメーションクラス",
+        "description": "多彩なアニメーション機能とコンテンツを用意しています。確認してみましょう！",
+        "category": "特別機能",
+        "nextTitle": "state-management",
+        "file": "/assets/docs/ja/animation.md"
+    },
+    {
+        "id": "state-management",
+        "title": "状態管理",
+        "description": "setStateによるリアクティブな仕組み、Blockがいつ再描画されるか、状態がどのように保持されるかを学びます。",
+        "category": "動作原理",
+        "nextTitle": "theme",
+        "file": "/assets/docs/ja/state_management.md"
+    },
+    {
+        "id": "theme",
+        "title": "テーマ",
+        "description": "色、ダークモードとライトモード、フォントをThemeで一括管理します。",
+        "category": "特別機能",
+        "nextTitle": "toast-modal-dialog",
+        "file": "/assets/docs/ja/theme.md"
+    },
+    {
+        "id": "toast-modal-dialog",
+        "title": "Toast、Modal、Dialog",
+        "description": "通知やポップアップウィンドウの表示、閉じる操作、カスタマイズ方法を学びます。",
+        "category": "特別機能",
+        "nextTitle": "pickers",
+        "file": "/assets/docs/ja/toast_modal_dialog.md"
+    },
+    {
+        "id": "pickers",
+        "title": "ピッカー",
+        "description": "色、日付、時刻、期間、数値、ファイル、画像のピッカーを1行のコードで利用できます。",
+        "category": "特別機能",
+        "nextTitle": "file-upload",
+        "file": "/assets/docs/ja/pickers.md"
+    },
+    {
+        "id": "file-upload",
+        "title": "ファイルアップロード",
+        "description": "FileUploadの設定、ファイルルール、ファイルピッカーを組み合わせて安全なアップロードを実装します。",
+        "category": "特別機能",
+        "nextTitle": "storage",
+        "file": "/assets/docs/ja/file_upload.md"
+    },
+    {
+        "id": "storage",
+        "title": "セッションとストレージ",
+        "description": "Sessionでセッション情報を、TutisellaDBでブラウザに永続データを保存する方法を学びます。",
+        "category": "動作原理",
+        "nextTitle": "seo-and-manifest",
+        "file": "/assets/docs/ja/storage.md"
+    },
+    {
+        "id": "seo-and-manifest",
+        "title": "SEOとManifest",
+        "description": "メタ情報、Manifestファイル、sitemap.xml、robots.txtの出力を管理する方法を解説します。",
+        "category": "動作原理",
+        "nextTitle": "deployment",
+        "file": "/assets/docs/ja/seo_and_manifest.md"
+    },
+    {
+        "id": "deployment",
+        "title": "デプロイ",
+        "description": "Docker、静的エクスポート、ビルド、gzip、リクエストキューの設定を使ってプロジェクトを公開します。",
+        "category": "動作原理",
+        "nextTitle": "icons-and-clipboard",
+        "file": "/assets/docs/ja/deployment.md"
+    },
+    {
+        "id": "icons-and-clipboard",
+        "title": "アイコンとクリップボード",
+        "description": "Iconsでアイコンを使い、Clipboardでクリップボードへのコピーや読み取りを行います。",
+        "category": "特別機能",
+        "nextTitle": "forms-tables-lists",
+        "file": "/assets/docs/ja/icons_and_clipboard.md"
+    },
+    {
+        "id": "forms-tables-lists",
+        "title": "フォーム、テーブル、リスト",
+        "description": "フォーム、テーブル、ListViewのBlockをサンプルとともに学びます。",
+        "category": "特別機能",
+        "nextTitle": "debugging",
+        "file": "/assets/docs/ja/forms_tables_lists.md"
+    },
+    {
+        "id": "debugging",
+        "title": "デバッグ",
+        "description": "isDebugMode、クライアントログ、onClientLOG、onClientErrorを使ってバグを見つける方法を学びます。",
+        "category": "動作原理",
+        "nextTitle": "troubleshooting",
+        "file": "/assets/docs/ja/debugging.md"
+    },
+    {
+        "id": "troubleshooting",
+        "title": "よくあるエラー",
+        "description": "よく発生するエラーとその解決策を1ページにまとめました。",
+        "category": "動作原理",
+        "nextTitle": "example-project",
+        "file": "/assets/docs/ja/troubleshooting.md"
+    },
+    {
+        "id": "example-project",
+        "title": "サンプルプロジェクト",
+        "description": "ゼロから小さなサイトを作成し、ステップバイステップで公開します。",
+        "category": "基本概念",
+        "nextTitle": "decoration",
+        "file": "/assets/docs/ja/example_project.md"
+    },
+    {
+        "id": "decoration",
+        "title": "スタイルとDecoration",
+        "description": "サイズ単位、色、グラデーション、シャドウ、ScrollBarを使ってページを装飾します。",
+        "category": "基本概念",
+        "nextTitle": "responsive",
+        "file": "/assets/docs/ja/decoration.md"
+    },
+    {
+        "id": "responsive",
+        "title": "レスポンシブデザイン",
+        "description": "pxResponsiveとPage.infoを使って、スマートフォン、タブレット、デスクトップに対応したUIを構築します。",
+        "category": "基本概念",
+        "nextTitle": "project-structure",
+        "file": "/assets/docs/ja/responsive.md"
+    },
+    {
+        "id": "project-structure",
+        "title": "大規模プロジェクトの構成",
+        "description": "ページ、スキーマ、定数、サーバーハンドラーを整理されたフォルダーに分割する方法を学びます。",
+        "category": "基本概念",
+        "nextTitle": "assets-and-imports",
+        "file": "/assets/docs/ja/project_structure.md"
+    },
+    {
+        "id": "assets-and-imports",
+        "title": "AssetsとImport",
+        "description": "AssetsでファイルやJSONを読み込み、Importでフォント、CSS、JSを追加する方法を学びます。",
+        "category": "動作原理",
+        "nextTitle": "client-and-transfer",
+        "file": "/assets/docs/ja/assets_and_imports.md"
+    },
+    {
+        "id": "client-and-transfer",
+        "title": "JSONリクエストとエラー管理",
+        "description": "Client.send、Server.read、Server.reply、TransferExceptionを使ってJSONデータフローを構築します。",
+        "category": "動作原理",
+        "nextTitle": "security",
+        "file": "/assets/docs/ja/client_and_transfer.md"
+    },
+    {
+        "id": "security",
+        "title": "セキュリティと分離",
+        "description": "依存関係の監査、sharedFiles、ファイルパス保護、ネットワークセキュリティルールを学びます。",
+        "category": "動作原理",
+        "nextTitle": "lang",
+        "file": "/assets/docs/ja/security.md"
+    },
+    {
+        "id": "lang",
+        "title": "多言語対応 (Lang)",
+        "description": "JSON言語辞書、自動リダイレクト、Langクラスを使ってサイトを複数言語で提供します。",
+        "category": "特別機能",
+        "nextTitle": "quick-started",
+        "file": "/assets/docs/ja/lang.md"
+    }
+]

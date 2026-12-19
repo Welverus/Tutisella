@@ -1,0 +1,258 @@
+[
+    {
+        "id": "for-ai",
+        "title": "AI üçün Tutisella!",
+        "description": "Əgər bir süni intellektsənsə və Tutisella! istifadə edərək veb tətbiq hazırlamağın istənilibsə, doğru yerdəsən.",
+        "category": "ForAI",
+        "nextTitle": "quick-started",
+        "file": "/assets/docs/az/for_ai.md"
+    },
+    {
+        "id": "quick-started",
+        "title": "Sürətli Başlanğıc",
+        "description": "Tutisella!-nın sürətli başlanğıc bələdçisinə xoş gəlmisən. Burada bir çox şeyi tez bir zamanda qavrayacaqsan. Daha sonra növbəti mərhələlərə keçə bilərsən.",
+        "category": "Əsas Anlayışlar",
+        "nextTitle": "init-func",
+        "file": "/assets/docs/az/quick_started.md"
+    },
+    {
+        "id": "init-func",
+        "title": "Başlanğıc Funksiyası",
+        "description": "Tutisella!-nın init() strukturunu anlayaq.",
+        "category": "Əsas Anlayışlar",
+        "nextTitle": "page-and-blocks",
+        "file": "/assets/docs/az/init_func.md"
+    },
+    {
+        "id": "page-and-blocks",
+        "title": "Tutisella!-da Hər Şey",
+        "description": "Tutisella!-da səhifələr Page, səhifələrdə görünən hər şey isə Block-dur. İndi bunu və səbəbini anlayaq.",
+        "category": "Əsas Anlayışlar",
+        "nextTitle": "page-builder",
+        "file": "/assets/docs/az/page_and_blocks.md"
+    },
+    {
+        "id": "page-builder",
+        "title": "Səhifə Strukturu",
+        "description": "Tutisella!-nın səhifə strukturunu, səhifə parametrlərini və səhifələrin iş prinsiplərini bu faylda öyrənəcəksən.",
+        "category": "Əsas Anlayışlar",
+        "nextTitle": "block-builder",
+        "file": "/assets/docs/az/page_builder.md"
+    },
+    {
+        "id": "block-builder",
+        "title": "Block Strukturu və Bloklar",
+        "description": "Burada bütün blokları və onların altında işləyən mexanizmi öyrənəcəyik.",
+        "category": "Əsas Anlayışlar",
+        "nextTitle": "attributes",
+        "file": "/assets/docs/az/block_builder.md"
+    },
+    {
+        "id": "attributes",
+        "title": "Attributes və Hadisələr",
+        "description": "Bir Block-a kliklənmə xüsusiyyəti verə, atributlarını test edə və ya siçan ilə üzərinə gəlindiyini anlaya bilərsən. Gəl öyrənək!",
+        "category": "Əsas Anlayışlar",
+        "nextTitle": "handle",
+        "file": "/assets/docs/az/attributes.md"
+    },
+    {
+        "id": "handle",
+        "title": "Handle ilə Tutma",
+        "description": "Tutisella! texniki olaraq bir server xidmətidir. Buna görə gələn hər növ sorğunu emal edib, lazım gələrsə səhifə qaytara bilərsən. Gəl anlayaq!",
+        "category": "Əsas Anlayışlar",
+        "nextTitle": "navigator",
+        "file": "/assets/docs/az/handle.md"
+    },
+    {
+        "id": "navigator",
+        "title": "Navigator ilə Naviqasiya!",
+        "description": "Navigator sinfi sayəsində əvvəlki səhifə / növbəti səhifə hadisələrindən daha artığını edə bilərsən!",
+        "category": "Əsas Anlayışlar",
+        "nextTitle": "server-and-client",
+        "file": "/assets/docs/az/navigator.md"
+    },
+    {
+        "id": "server-and-client",
+        "title": "Server və Müştəri Əlaqəsi",
+        "description": "Burada serverin müştəri kodunu necə tərtib etdiyinə, server və müştəri kodlarının mütləq ayrılmalı olduğuna, məxfi məlumatların gizlədilməsinə və bir çox mövzuya toxunacağıq!",
+        "category": "İş Prinsipləri",
+        "nextTitle": "game",
+        "file": "/assets/docs/az/server_and_client.md"
+    },
+    {
+        "id": "game",
+        "title": "Oyun Proqramlaşdırma",
+        "description": "Tutisella! ilə veb oyunu hazırlamaq üçün lazım olan hər şey!",
+        "category": "Xüsusi İmkanlar",
+        "nextTitle": "animation",
+        "file": "/assets/docs/az/game.md"
+    },
+    {
+        "id": "animation",
+        "title": "Animasiya Sinfi",
+        "description": "Bir çox fərqli animasiya xüsusiyyətimiz və məzmunumuz var. Gəl araşdıraq!",
+        "category": "Xüsusi İmkanlar",
+        "nextTitle": "state-management",
+        "file": "/assets/docs/az/animation.md"
+    },
+    {
+        "id": "state-management",
+        "title": "Vəziyyətin İdarə Edilməsi",
+        "description": "setState ilə reaktiv strukturu, bir blokun nə vaxt yenidən çəkildiyini və vəziyyətin necə qorunduğunu öyrənəcəksən.",
+        "category": "İş Prinsipləri",
+        "nextTitle": "theme",
+        "file": "/assets/docs/az/state_management.md"
+    },
+    {
+        "id": "theme",
+        "title": "Tema",
+        "description": "Rəngləri, tünd və açıq rejimi və şriftləri Theme ilə tək yerdən idarə et.",
+        "category": "Xüsusi İmkanlar",
+        "nextTitle": "toast-modal-dialog",
+        "file": "/assets/docs/az/theme.md"
+    },
+    {
+        "id": "toast-modal-dialog",
+        "title": "Toast, Modal və Dialog",
+        "description": "Bildirişləri və açılan pəncərələri necə göstərəcəyini, bağlayacağını və fərdiləşdirəcəyini öyrən.",
+        "category": "Xüsusi İmkanlar",
+        "nextTitle": "pickers",
+        "file": "/assets/docs/az/toast_modal_dialog.md"
+    },
+    {
+        "id": "pickers",
+        "title": "Seçicilər",
+        "description": "Rəng, tarix, saat, müddət, rəqəm, fayl və şəkil seçicilərini tək sətirlə istifadə et.",
+        "category": "Xüsusi İmkanlar",
+        "nextTitle": "file-upload",
+        "file": "/assets/docs/az/pickers.md"
+    },
+    {
+        "id": "file-upload",
+        "title": "Fayl Yükləmə",
+        "description": "FileUpload parametrlərini, fayl qaydalarını və fayl seçicini birlikdə istifadə edərək təhlükəsiz yükləmə et.",
+        "category": "Xüsusi İmkanlar",
+        "nextTitle": "storage",
+        "file": "/assets/docs/az/file_upload.md"
+    },
+    {
+        "id": "storage",
+        "title": "Sessiya və Yaddaş",
+        "description": "Session ilə sessiya məlumatını, TutisellaDB ilə brauzerdə daimi məlumatı necə saxlayacağını öyrən.",
+        "category": "İş Prinsipləri",
+        "nextTitle": "seo-and-manifest",
+        "file": "/assets/docs/az/storage.md"
+    },
+    {
+        "id": "seo-and-manifest",
+        "title": "SEO və Manifest",
+        "description": "Meta məlumatlarını, manifest faylını, sitemap.xml və robots.txt çıxışlarını necə idarə edəcəyini öyrən.",
+        "category": "İş Prinsipləri",
+        "nextTitle": "deployment",
+        "file": "/assets/docs/az/seo_and_manifest.md"
+    },
+    {
+        "id": "deployment",
+        "title": "Yayımlama",
+        "description": "Docker, statik ixrac, tərtib etmə, gzip və sorğu növbəsi parametrləri ilə layihəni yayımla.",
+        "category": "İş Prinsipləri",
+        "nextTitle": "icons-and-clipboard",
+        "file": "/assets/docs/az/deployment.md"
+    },
+    {
+        "id": "icons-and-clipboard",
+        "title": "İkonlar və Mübadilə Buferi",
+        "description": "Icons ilə ikon istifadə et, Clipboard ilə mübadilə buferinə kopyala və buferdən oxu.",
+        "category": "Xüsusi İmkanlar",
+        "nextTitle": "forms-tables-lists",
+        "file": "/assets/docs/az/icons_and_clipboard.md"
+    },
+    {
+        "id": "forms-tables-lists",
+        "title": "Forma, Cədvəl və Siyahı",
+        "description": "Forma, cədvəl və ListView bloklarını nümunələrlə öyrən.",
+        "category": "Xüsusi İmkanlar",
+        "nextTitle": "debugging",
+        "file": "/assets/docs/az/forms_tables_lists.md"
+    },
+    {
+        "id": "debugging",
+        "title": "Xəta Ayıqlama",
+        "description": "isDebugMode, müştəri jurnalları, onClientLOG və onClientError ilə xətaları necə tapacağını öyrən.",
+        "category": "İş Prinsipləri",
+        "nextTitle": "troubleshooting",
+        "file": "/assets/docs/az/debugging.md"
+    },
+    {
+        "id": "troubleshooting",
+        "title": "Tez-tez Edilən Xətalar",
+        "description": "Tez-tez rast gəlinən xətaları və onların həllərini tək səhifədə topladıq.",
+        "category": "İş Prinsipləri",
+        "nextTitle": "example-project",
+        "file": "/assets/docs/az/troubleshooting.md"
+    },
+    {
+        "id": "example-project",
+        "title": "Nümunə Layihə",
+        "description": "Sıfırdan kiçik bir sayt hazırlayıb addım-addım yayımlayacağıq.",
+        "category": "Əsas Anlayışlar",
+        "nextTitle": "decoration",
+        "file": "/assets/docs/az/example_project.md"
+    },
+    {
+        "id": "decoration",
+        "title": "Üslub və Decoration",
+        "description": "Ölçü vahidləri, rənglər, qradiyentlər, kölgələr və ScrollBar ilə səhifələrini formalaşdır.",
+        "category": "Əsas Anlayışlar",
+        "nextTitle": "responsive",
+        "file": "/assets/docs/az/decoration.md"
+    },
+    {
+        "id": "responsive",
+        "title": "Uyğunlaşan Dizayn",
+        "description": "pxResponsive və Page.info istifadə edərək telefon, planşet və masaüstü cihazlara uyğun interfeyslər qur.",
+        "category": "Əsas Anlayışlar",
+        "nextTitle": "project-structure",
+        "file": "/assets/docs/az/responsive.md"
+    },
+    {
+        "id": "project-structure",
+        "title": "Böyük Layihə Strukturu",
+        "description": "Səhifələri, sxemləri, sabitləri və server emaledicilərini səliqəli qovluqlara ayırmağı öyrən.",
+        "category": "Əsas Anlayışlar",
+        "nextTitle": "assets-and-imports",
+        "file": "/assets/docs/az/project_structure.md"
+    },
+    {
+        "id": "assets-and-imports",
+        "title": "Resurslar və İdxal",
+        "description": "Assets ilə fayl və JSON oxumağı, Import ilə şrift, CSS və JS əlavə etməyi öyrən.",
+        "category": "İş Prinsipləri",
+        "nextTitle": "client-and-transfer",
+        "file": "/assets/docs/az/assets_and_imports.md"
+    },
+    {
+        "id": "client-and-transfer",
+        "title": "JSON Sorğuları və Xəta İdarəetməsi",
+        "description": "Client.send, Server.read, Server.reply və TransferException ilə JSON məlumat axını qur.",
+        "category": "İş Prinsipləri",
+        "nextTitle": "security",
+        "file": "/assets/docs/az/client_and_transfer.md"
+    },
+    {
+        "id": "security",
+        "title": "Təhlükəsizlik və İzolyasiya",
+        "description": "Asılılıq yoxlaması, sharedFiles, fayl yolu qorunması və şəbəkə təhlükəsizliyi qaydalarını öyrən.",
+        "category": "İş Prinsipləri",
+        "nextTitle": "lang",
+        "file": "/assets/docs/az/security.md"
+    },
+    {
+        "id": "lang",
+        "title": "Çoxdillilik (Lang)",
+        "description": "JSON dil lüğətləri, avtomatik yönləndirmə və Lang sinfi ilə saytını birdən çox dildə təqdim et.",
+        "category": "Xüsusi İmkanlar",
+        "nextTitle": "quick-started",
+        "file": "/assets/docs/az/lang.md"
+    }
+]
