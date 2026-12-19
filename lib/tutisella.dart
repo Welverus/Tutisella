@@ -49,6 +49,9 @@ export 'src/utils/animation/animation_server.dart'
         stopAllGames;
 export 'src/clipboard/clipboard_server.dart'
     if (dart.library.js_interop) 'src/clipboard/clipboard_web.dart';
+export 'src/utils/lang/lang_server.dart'
+    if (dart.library.js_interop) 'src/utils/state/reactive_web.dart'
+    show Lang;
 export 'src/utils/helpers/print.dart' show PrintLang;
 export 'src/utils/pickers/picker_options.dart';
 export 'src/utils/pickers/picker_types.dart';

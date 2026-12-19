@@ -1,37 +1,37 @@
-# Gizlilik Sözleşmesi
+# Privacy Policy
 
-**Son güncelleme:** 19 Aralık 2026
+**Last updated:** December 19, 2026
 
-Bu gizlilik sözleşmesi, Welverus tarafından sunulan Tutisella! web sitesi ve dokümantasyon platformu için geçerlidir. Ziyaretçilerin gizliliğini korumayı ve yalnızca gerekli teknik işleyişle sınırlı kalmayı taahhüt ederiz.
+This privacy policy applies to the Tutisella! website and documentation platform provided by Welverus. We are committed to protecting visitor privacy and keeping processing limited to what is strictly necessary for technical operation.
 
-## 1. Veri Sorumlusu ve İletişim
+## 1. Data Controller and Contact
 
-Bu sitenin veri sorumlusu **Welverus**'tur. Gizlilik, veri talepleri veya sorularınız için aşağıdaki adreslerden ulaşabilirsiniz:
+The data controller for this website is **Welverus**. For privacy inquiries, data requests, or questions, you can reach us at:
 
-- **Birincil e-posta:** contact@welverus.com
-- **Yedek e-posta (birincil adrese ulaşılamazsa):** jeafriday@gmail.com
+- **Primary email:** contact@welverus.com
+- **Backup email (if the primary address is unreachable):** jeafriday@gmail.com
 
-## 2. Barındırma ve Ağ Altyapısı
+## 2. Hosting and Network Infrastructure
 
-Site, **Welverus** sunucularında barındırılmakta olup internete açılması, erişim hızı ve güvenlik koruması amacıyla **Cloudflare** altyapısı üzerinden sunulmaktadır. Cloudflare üzerinden geçen ağ trafiği, ilgili altyapının güvenlik ve gizlilik politikalarına tabi olabilir.
+This website is hosted on **Welverus** servers and served through **Cloudflare** infrastructure for global availability, performance, and security protection. Network traffic passing through Cloudflare may be subject to Cloudflare's own security and privacy policies.
 
-## 3. Günlük Kayıtları ve Açık Kaynak Şeffaflığı
+## 3. Logs and Open-Source Transparency
 
-Welverus sunucularında ziyaretçilere ait kişisel günlük kayıtları kalıcı olarak saklanmaz. Uygulamanın istek işleme, hata bildirimi ve günlük yönetimi açık kaynaklı **Tutisella!** web çatısı tarafından yürütülür. Sistemin verileri nasıl işlediğini ve hangi sınırları uyguladığını doğrudan kaynak kodundan inceleyebilirsiniz:
+Personal visitor logs are not persistently stored on Welverus servers. Request handling, error reporting, and log management are handled by the open-source **Tutisella!** web framework. You can inspect the source code directly to see how data is processed and what limits are enforced:
 
-- [Tutisella! Kaynak Kodu (GitHub)](https://github.com/Welverus/Tutisella)
+- [Tutisella! Source Code (GitHub)](https://github.com/Welverus/Tutisella)
 
-## 4. Üçüncü Taraf Hizmetler
+## 4. Third-Party Services
 
-Bu sitede reklam, pazarlama veya ziyaretçi izleme amaçlı analiz araçları kullanılmaz. Sayfalarda yalnızca arayüz için yüklenen harici yazı tipleri (Google Fonts) ve kullanıcının kendi isteğiyle tıkladığı dış bağlantılar (GitHub, pub.dev ve welverus.com gibi) bulunur. Dış bağlantılara tıklandığında ilgili sitelerin kendi gizlilik kuralları geçerli olur.
+This website does not use advertising, marketing, or visitor-tracking analytics tools. Pages only load external fonts required for the interface (Google Fonts) and contain external links that users choose to follow (such as GitHub, pub.dev, and welverus.com). Once you follow an external link, the privacy policy of that website applies.
 
-## 5. Çerezler, Formlar ve Yerel Depolama
+## 5. Cookies, Forms, and Local Storage
 
-Sitenin mevcut durumunda zorunlu izleme çerezi kullanılmaz. Ancak gelecekte eklenecek etkileşimli özellikler kapsamında form verileri, oturum bilgileri veya kullanıcı tercihleri işlenebilir. Bu durumlarda Tutisella!'nın yerleşik güvenlik kuralları uygulanır:
+In its current state, this website does not use tracking cookies. However, form data, session information, or user preferences may be stored for interactive features in the future. In such cases, Tutisella!'s built-in security rules apply:
 
-- **Oturum (`Session`):** Sunucu oturumları yalnızca `HttpOnly` ve `SameSite=Lax` korumalı çerezlerle (üretim ortamında şifreli `Secure` bağlantıyla) yönetilir; tarayıcıdaki betikler bu çerezlere erişemez.
-- **Tarayıcı Depolaması (`TutisellaDB`):** Kullanıcı tercihleri veya yerel veriler yalnızca kullanıcının kendi tarayıcısındaki `IndexedDB` alanında saklanır ve tarayıcı ayarlarından istenildiği zaman silinebilir.
+- **Sessions (`Session`):** Server sessions are managed solely through `HttpOnly` and `SameSite=Lax` protected cookies (with encrypted `Secure` transport in production); browser scripts cannot access these cookies.
+- **Browser Storage (`TutisellaDB`):** User preferences or local data are stored only in your own browser's `IndexedDB` and can be cleared at any time from your browser settings.
 
-## 6. Haklarınız ve Değişiklikler
+## 6. Your Rights and Changes
 
-Kişisel verilerinize ilişkin bilgi alma, düzeltme veya silme talepleriniz için `contact@welverus.com` adresine (ulaşılamaması halinde `jeafriday@gmail.com` adresine) yazabilirsiniz. Bu metin gerektiğinde güncellenebilir ve değişiklikler bu sayfada yayımlandığı anda yürürlüğe girer.
+You can contact `contact@welverus.com` (or `jeafriday@gmail.com` if unreachable) to request access, correction, or deletion regarding any personal data. This policy may be updated when necessary, and any changes take effect as soon as they are published on this page.

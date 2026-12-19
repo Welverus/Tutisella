@@ -41,8 +41,9 @@ class ParticleEmitter {
         lifetime <= 0 ||
         size <= 0 ||
         speed < 0 ||
-        capacity <= 0)
+        capacity <= 0) {
       return;
+    }
     final amount = math.min(count, capacity - _active.length);
     for (int i = 0; i < amount; i++) {
       final particle = _pool.isEmpty ? _Particle() : _pool.removeLast();

@@ -43,9 +43,9 @@ Future<T?> _withPicker<T>(
 }) {
   final current = _pickerContext;
   final context = _PickerContext(
-    [...current.themes, if (theme != null) theme],
-    [...current.texts, if (texts != null) texts],
-    [...current.settings, if (settings != null) settings],
+    [...current.themes, ?theme],
+    [...current.texts, ?texts],
+    [...current.settings, ?settings],
   );
   return runZoned(builder, zoneValues: {_pickerContextKey: context});
 }

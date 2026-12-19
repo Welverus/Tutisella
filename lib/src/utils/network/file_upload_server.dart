@@ -44,8 +44,8 @@ class UploadedFile {
     required this.mimeType,
     required this.createdAt,
     required this.access,
-    required String data,
-  }) : _data = data;
+    required this._data,
+  });
   String get url => "${FileRules.filePath}$id";
   String get extension => FileRules.extension(name);
   Map<String, dynamic> get data {

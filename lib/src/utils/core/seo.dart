@@ -1,6 +1,7 @@
 import 'dart:convert';
 
 import '../helpers/print.dart' as log;
+import '../lang/lang_core.dart';
 
 class Seo {
   final String? siteUrl;
@@ -457,13 +458,17 @@ class Seo {
     return text.toString();
   }
 
-  String sitemapXml(Iterable<(String, Seo?)> pages) {
+  String sitemapXml(
+    Iterable<(String, Seo?)> pages, {
+    List<String> languages = const [],
+  }) {
     final xml = StringBuffer(
       '<?xml version="1.0" encoding="UTF-8"?>\n'
       '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n',
     );
     final urls = <String>{};
     final base = resolveUrl("/", absolute: true);
+    final prefixes = languages.isEmpty ? <String?>[null] : languages;
     for (final (path, settings) in pages) {
       final seo = merge(settings);
       if (seo.includeInSitemap != true || seo.noIndex == true || base == null) {
@@ -476,20 +481,23 @@ class Seo {
       })) {
         continue;
       }
-      final url = seo.canonicalUrl(path);
-      if (url == null ||
-          Uri.parse(url).origin != Uri.parse(base).origin ||
-          !urls.add(url)) {
-        continue;
+      for (final lang in prefixes) {
+        final targetPath = lang == null ? path : joinLangPath(lang, path);
+        final url = seo.canonicalUrl(targetPath);
+        if (url == null ||
+            Uri.parse(url).origin != Uri.parse(base).origin ||
+            !urls.add(url)) {
+          continue;
+        }
+        xml.writeln("  <url>");
+        xml.writeln("    <loc>${_escape(url)}</loc>");
+        if (seo.lastModified != null) {
+          xml.writeln(
+            "    <lastmod>${seo.lastModified!.toUtc().toIso8601String()}</lastmod>",
+          );
+        }
+        xml.writeln("  </url>");
       }
-      xml.writeln("  <url>");
-      xml.writeln("    <loc>${_escape(url)}</loc>");
-      if (seo.lastModified != null) {
-        xml.writeln(
-          "    <lastmod>${seo.lastModified!.toUtc().toIso8601String()}</lastmod>",
-        );
-      }
-      xml.writeln("  </url>");
     }
     xml.writeln("</urlset>");
     return xml.toString();

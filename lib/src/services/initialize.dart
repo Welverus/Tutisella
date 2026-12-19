@@ -17,6 +17,8 @@ import 'package:tutisella/src/utils/session/session_server.dart';
 import 'package:tutisella/tutisella.dart';
 import 'package:tutisella/src/utils/build/static_export.dart';
 import 'package:tutisella/src/utils/build/page_renderer.dart';
+import 'package:tutisella/src/utils/lang/lang_core.dart';
+import 'package:tutisella/src/utils/lang/lang_server.dart';
 
 class Tutisella {
   final Stopwatch _clientLogWindow = Stopwatch()..start();
@@ -24,6 +26,8 @@ class Tutisella {
   Future<void> init(
     List<Page> Function() pages, {
     PrintLang systemLanguage = PrintLang.enEN,
+    List<String> languages = const [],
+    String? defaultLanguage,
     bool iWorkJustDesign = false,
     bool isDebugMode = false,
     List<String> sharedFiles = const [],
@@ -72,6 +76,10 @@ class Tutisella {
     info("Merhaba geliştirici!", sender: "TUTISELLA", bold: true);
     final assetsHandler = await _initAssets();
     final tutisellaAssetsHandler = await _initTutisellaAssets();
+    final langStore = await LangStore.load(
+      languages,
+      defaultLanguage: defaultLanguage,
+    );
     if (fileUpload != null) {
       final packageAssets = await getTutisellaAsset("");
       final ready = await fileUpload.initialize(
@@ -93,6 +101,7 @@ class Tutisella {
         generateDocker: generateDocker && !isDebugMode,
         dockerImage: dockerImage,
         uploadDirectory: fileUpload?.directory,
+        languages: langStore.languages,
       );
       if (!ready) return false;
       if (isDebugMode) return true;
@@ -100,6 +109,8 @@ class Tutisella {
         seo: seo,
         isDebugMode: false,
         buildId: buildId,
+        languages: langStore.languages,
+        defaultLanguage: langStore.defaultCode,
       );
     }
 
@@ -161,26 +172,6 @@ class Tutisella {
             request.change(path: "_tutisella/assets"),
           );
         }
-        final response = await Server.dispatch(
-          request,
-          handle,
-          pageHandler: (pagePath, data) {
-            if (pagePath != path && pagePath != "/404") {
-              warning("İstek ve sayfa adresi uyuşmuyor.");
-              return Response(400, body: "Sayfa adresi uyuşmuyor.");
-            }
-            return _buildPage(
-              pages(),
-              pagePath,
-              seo: seo,
-              data: data,
-              debugVersion: debug?.version,
-              buildId: debug?.version.toString() ?? buildId,
-              request: request,
-            );
-          },
-        );
-        if (response != null) return response;
         final deployment = await DeploymentFiles.handle(
           request,
           seo: seo,
@@ -212,13 +203,66 @@ class Tutisella {
             },
           );
         }
-        return _buildPage(
-          pages(),
-          path,
-          seo: seo,
-          debugVersion: debug?.version,
-          buildId: debug?.version.toString() ?? buildId,
-          request: request,
+        var activeLang = "";
+        var routePath = path;
+        var routedRequest = request;
+        if (langStore.isEnabled &&
+            (request.method == "GET" || request.method == "HEAD") &&
+            request.headers["x-tutisella-request"] != "1") {
+          final split = splitLangPath(path, langStore.languages);
+          if (split.lang == null) {
+            final chosen = langStore.pickFromHeader(
+              request.headers["accept-language"],
+            );
+            final targetPath = joinLangPath(chosen, path);
+            final query = request.url.query;
+            final location = query.isEmpty ? targetPath : "$targetPath?$query";
+            return Response.found(location);
+          }
+          activeLang = split.lang!;
+          routePath = split.path;
+          routedRequest = request.change(path: activeLang);
+        } else if (langStore.isEnabled) {
+          activeLang = langStore.pickFromHeader(
+            request.headers["accept-language"],
+          );
+        }
+        return await langStore.runWith(
+          langStore.isEnabled ? activeLang : null,
+          () async {
+            final response = await Server.dispatch(
+              routedRequest,
+              handle,
+              pageHandler: (pagePath, data) {
+                if (pagePath != routePath && pagePath != "/404") {
+                  warning("İstek ve sayfa adresi uyuşmuyor.");
+                  return Response(400, body: "Sayfa adresi uyuşmuyor.");
+                }
+                return _buildPage(
+                  pages(),
+                  pagePath,
+                  seo: seo,
+                  data: data,
+                  debugVersion: debug?.version,
+                  buildId: debug?.version.toString() ?? buildId,
+                  request: routedRequest,
+                  langStore: langStore,
+                  activeLang: activeLang,
+                );
+              },
+            );
+            if (response != null) return response;
+            return _buildPage(
+              pages(),
+              routePath,
+              seo: seo,
+              debugVersion: debug?.version,
+              buildId: debug?.version.toString() ?? buildId,
+              request: routedRequest,
+              langStore: langStore,
+              activeLang: activeLang,
+            );
+          },
         );
       }, secure: !isDebugMode),
     );
@@ -276,7 +320,11 @@ class Tutisella {
     int? debugVersion,
     required String buildId,
     required Request request,
+    LangStore? langStore,
+    String activeLang = "",
   }) {
+    final enabled = langStore != null && langStore.isEnabled;
+    final resolved = enabled ? langStore.resolveCode(activeLang) : "";
     return renderPage(
       pages,
       path,
@@ -285,6 +333,10 @@ class Tutisella {
       debugVersion: debugVersion,
       buildId: buildId,
       request: request,
+      activeLang: enabled ? resolved : null,
+      defaultLanguage: enabled ? langStore.defaultCode : null,
+      supportedLanguages: enabled ? langStore.languages : const [],
+      langStrings: enabled ? langStore.mergedStrings(resolved) : const {},
     );
   }
 

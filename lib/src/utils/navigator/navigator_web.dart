@@ -128,11 +128,26 @@ String? _navigationMeta(web.Document document, String name) {
 Uri? _navigationUri(String path) {
   try {
     final current = Uri.parse(web.window.location.href);
-    final uri = current.resolve(path);
+    var uri = current.resolve(path);
     if (uri.origin != current.origin ||
         (uri.scheme != "http" && uri.scheme != "https") ||
         uri.userInfo.isNotEmpty) {
       return null;
+    }
+    if (_clientSupportedLangs.isNotEmpty &&
+        !uri.path.startsWith("/assets/") &&
+        !uri.path.startsWith("/_tutisella/") &&
+        uri.path != "/assets" &&
+        uri.path != "/main.js") {
+      final split = splitLangPath(uri.path, _clientSupportedLangs);
+      if (split.lang == null) {
+        final targetLang = _clientLang.isNotEmpty
+            ? _clientLang
+            : _clientDefaultLang;
+        if (targetLang.isNotEmpty) {
+          uri = uri.replace(path: joinLangPath(targetLang, uri.path));
+        }
+      }
     }
     return uri;
   } catch (_) {
@@ -146,18 +161,21 @@ String _navigationKey(Uri uri) {
 
 Page? _navigationPage(Uri uri) {
   final pages = _pages?.call() ?? <Page>[];
+  final routePath = _clientSupportedLangs.isEmpty
+      ? uri.path
+      : splitLangPath(uri.path, _clientSupportedLangs).path;
   if (!_navigationStatic) {
-    return Page.find(pages, uri.path);
+    return Page.find(pages, routePath);
   }
   for (final page in pages) {
-    if (page.path == uri.path && page.exportStatic == true) {
+    if (page.path == routePath && page.exportStatic == true) {
       return page;
     }
   }
-  if (uri.path != "/") {
-    final path = uri.path.endsWith("/")
-        ? uri.path.substring(0, uri.path.length - 1)
-        : "${uri.path}/";
+  if (routePath != "/") {
+    final path = routePath.endsWith("/")
+        ? routePath.substring(0, routePath.length - 1)
+        : "$routePath/";
     for (final page in pages) {
       if (page.path == path && page.exportStatic == true) {
         return page;
@@ -658,6 +676,7 @@ Future<bool> _navigate(
     _resetNavigationState();
     _runPageLifecycle(oldPage?.pageClosed, oldScope);
     _syncNavigationHead(document.head!);
+    _syncClientLang(web.document);
     final language = document.documentElement?.getAttribute("lang");
     if (language != null) {
       web.document.documentElement?.setAttribute("lang", language);

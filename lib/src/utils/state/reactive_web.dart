@@ -8,11 +8,12 @@ import 'package:tutisella/src/utils/core/default_home.dart';
 import 'package:tutisella/src/utils/core/default_not_found.dart';
 
 import '../pickers/picker_types.dart';
-
+import '../helpers/print.dart' as log;
+import '../lang/lang_core.dart';
+import '../animation/motion.dart';
+// ignore: library_prefixes
 import '../core/page_info_web.dart' as pageInfo;
 import 'toast_position.dart';
-import '../helpers/print.dart' as log;
-import '../animation/motion.dart';
 import '../animation/animation_types.dart';
 import '../animation/game_types.dart';
 
@@ -40,6 +41,7 @@ part '../pickers/value_pickers.dart';
 part '../pickers/file_pickers.dart';
 part '../animation/animation_web.dart';
 part '../animation/game_web.dart';
+part '../lang/lang_web.dart';
 
 List<Page> Function()? _pages;
 Map<String, dynamic> _pageData = {};
@@ -90,6 +92,7 @@ void initReactiveClient(List<Page> Function() pages, {String buildId = ""}) {
     log.error("Sayfa verileri okunamadı.", sender: "CLIENT");
     return;
   }
+  _syncClientLang(web.document);
   _pages = pages;
   pageInfo.initPageInfo(setState);
   final page = _renderCurrentPage(initial: true);

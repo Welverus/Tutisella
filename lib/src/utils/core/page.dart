@@ -2,7 +2,6 @@
 
 import 'dart:async';
 
-import 'package:tutisella/src/utils/core/page_info.dart';
 import 'package:tutisella/tutisella.dart';
 
 import 'page_info_server.dart'

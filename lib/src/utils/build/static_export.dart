@@ -7,12 +7,15 @@ import '../core/page.dart';
 import '../core/seo.dart';
 import '../helpers/print.dart' as log;
 import 'page_renderer.dart';
+import '../lang/lang_server.dart';
 
 class StaticExport {
   static Future<bool> generate({
     required Seo seo,
     required bool isDebugMode,
     required String buildId,
+    List<String> languages = const [],
+    String? defaultLanguage,
   }) async {
     Directory? temp;
     Directory? stage;
@@ -51,6 +54,8 @@ Future<void> main(List<String> args, SendPort reply) async {
           jsonEncode(_seoData(seo)),
           isDebugMode ? "1" : "0",
           buildId,
+          jsonEncode(languages),
+          defaultLanguage ?? "",
         ],
         port.sendPort,
         packageConfig: await Isolate.packageConfig,
@@ -117,7 +122,17 @@ Future<void> main(List<String> args, SendPort reply) async {
           .where((page) => page.exportStatic == true)
           .toList();
       if (selected.isEmpty) return 0;
+      final languages = args.length > 4
+          ? List<String>.from(jsonDecode(args[4]) as List)
+          : <String>[];
+      final defaultLang = args.length > 5 ? args[5] : "";
+      final store = await LangStore.load(
+        languages,
+        defaultLanguage: defaultLang.isEmpty ? null : defaultLang,
+      );
+      final targets = store.isEnabled ? store.languages : <String>[""];
       final paths = <String>{};
+      var generated = 0;
       for (final page in selected) {
         final path = page.path;
         if (path != "/" &&
@@ -136,23 +151,42 @@ Future<void> main(List<String> args, SendPort reply) async {
             pages.where((e) => e.path == path).length != 1) {
           return "Çakışan statik sayfa adresi: $path";
         }
-        final response = renderPage(
-          [page],
-          path,
-          seo: seo,
-          staticExport: true,
-          forceNoIndex: isDebugMode,
-          buildId: args[3],
-        );
-        if (response.statusCode != 200) {
-          return "Sayfa oluşturulamadı: $path";
+        for (final lang in targets) {
+          final outRel = lang.isEmpty
+              ? relative
+              : (relative.isEmpty ? lang : "$lang/$relative");
+          final response = store.runWith(
+            lang.isEmpty ? null : lang,
+            () => renderPage(
+              [page],
+              path,
+              seo: seo,
+              staticExport: true,
+              forceNoIndex: isDebugMode,
+              buildId: args[3],
+              activeLang: lang.isEmpty ? null : lang,
+              defaultLanguage: store.isEnabled ? store.defaultCode : null,
+              supportedLanguages: store.languages,
+              langStrings: store.isEnabled ? store.mergedStrings(lang) : const {},
+            ),
+          );
+          if (response.statusCode != 200) {
+            return "Sayfa oluşturulamadı: $path";
+          }
+          final folder = outRel.isEmpty
+              ? directory
+              : Directory("${directory.path}/$outRel");
+          await folder.create(recursive: true);
+          await File("${folder.path}/index.html")
+              .writeAsString(await response.readAsString());
+          generated++;
         }
-        final folder = relative.isEmpty
-            ? directory
-            : Directory("${directory.path}/$relative");
-        await folder.create(recursive: true);
-        await File("${folder.path}/index.html")
-            .writeAsString(await response.readAsString());
+      }
+      if (store.isEnabled) {
+        final fallback = store.defaultCode;
+        await File("${directory.path}/index.html").writeAsString(
+          '<!DOCTYPE html><html><head><meta charset="UTF-8"><meta http-equiv="refresh" content="0; url=/$fallback"><link rel="canonical" href="/$fallback"></head><body></body></html>',
+        );
       }
       await File("${directory.path}/robots.txt")
           .writeAsString(seo.robotsTxt(isDebugMode: isDebugMode));
@@ -161,9 +195,10 @@ Future<void> main(List<String> args, SendPort reply) async {
           isDebugMode
               ? <(String, Seo?)>[]
               : selected.map((page) => (page.path, page.seo)),
+          languages: store.languages,
         ),
       );
-      return selected.length;
+      return generated;
     } catch (e) {
       return e.toString();
     }

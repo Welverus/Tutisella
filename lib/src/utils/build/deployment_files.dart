@@ -16,6 +16,7 @@ class DeploymentFiles {
     bool generateDocker = true,
     String? dockerImage,
     String? uploadDirectory,
+    List<String> languages = const [],
   }) async {
     try {
       await Directory("build").create(recursive: true);
@@ -26,6 +27,7 @@ class DeploymentFiles {
           pages
               .where((page) => !page.isDynamic)
               .map((page) => (page.path, page.seo)),
+          languages: languages,
         ),
       );
       await File("build/manifest.json")

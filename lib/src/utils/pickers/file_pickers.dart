@@ -30,9 +30,10 @@ Future<List<PickedFile>?> _selectPickerFiles({
       : extensions.map((value) => ".$value").join(",");
   input.style.setProperty("display", "none");
   final completer = Completer<List<PickedFile>?>();
-  final cancel = () {
+  void cancel() {
     if (!completer.isCompleted) completer.complete(null);
-  };
+  }
+
   _cancelActiveFilePicker = cancel;
   final changeListener = ((web.Event event) {
     if (completer.isCompleted) return;

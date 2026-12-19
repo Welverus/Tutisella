@@ -41,8 +41,14 @@ DateTime? _parsePickerDate(String value) {
     PickerDateFormat.dayMonthYear => (c, b, a),
     PickerDateFormat.monthDayYear => (c, a, b),
   };
-  if (year < 1 || year > 9999 || month < 1 || month > 12 || day < 1 || day > 31)
+  if (year < 1 ||
+      year > 9999 ||
+      month < 1 ||
+      month > 12 ||
+      day < 1 ||
+      day > 31) {
     return null;
+  }
   final date = DateTime(year, month, day);
   if (_pickerDateString(date) != text) return null;
   return date;
