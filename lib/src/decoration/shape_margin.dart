@@ -9,6 +9,8 @@ final class ShapeMargin extends PageDecorationValue {
   static const revertLayer = ShapeMargin._('revert-layer');
 
   factory ShapeMargin.px(num value) => ShapeMargin._('${_cssNumber(value)}px');
+  factory ShapeMargin.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      ShapeMargin.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory ShapeMargin.percent(num value) =>
       ShapeMargin._('${_cssNumber(value)}%');

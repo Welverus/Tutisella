@@ -17,6 +17,8 @@ final class MaxInlineSize extends PageDecorationValue {
 
   factory MaxInlineSize.px(num value) =>
       MaxInlineSize._('${_cssNumber(value, min: 0)}px');
+  factory MaxInlineSize.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      MaxInlineSize.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory MaxInlineSize.percent(num value) =>
       MaxInlineSize._('${_cssNumber(value, min: 0)}%');

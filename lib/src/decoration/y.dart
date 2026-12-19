@@ -9,6 +9,8 @@ final class Y extends PageDecorationValue {
   static const revertLayer = Y._('revert-layer');
 
   factory Y.px(num value) => Y._('${_cssNumber(value)}px');
+  factory Y.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      Y.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory Y.percent(num value) => Y._('${_cssNumber(value)}%');
 

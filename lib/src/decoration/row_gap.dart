@@ -10,6 +10,8 @@ final class RowGap extends PageDecorationValue {
   static const revertLayer = RowGap._('revert-layer');
 
   factory RowGap.px(num value) => RowGap._('${_cssNumber(value)}px');
+  factory RowGap.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      RowGap.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory RowGap.percent(num value) => RowGap._('${_cssNumber(value)}%');
 

@@ -14,6 +14,8 @@ final class StrokeDasharray extends PageDecorationValue {
 
   factory StrokeDasharray.px(num value) =>
       StrokeDasharray._('${_cssNumber(value)}px');
+  factory StrokeDasharray.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      StrokeDasharray.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory StrokeDasharray.percent(num value) =>
       StrokeDasharray._('${_cssNumber(value)}%');

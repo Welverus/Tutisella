@@ -12,6 +12,8 @@ final class BorderWidth extends PageDecorationValue {
   static const revertLayer = BorderWidth._('revert-layer');
 
   factory BorderWidth.px(num value) => BorderWidth._('${_cssNumber(value)}px');
+  factory BorderWidth.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      BorderWidth.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory BorderWidth.em(num value) => BorderWidth._('${_cssNumber(value)}em');
 

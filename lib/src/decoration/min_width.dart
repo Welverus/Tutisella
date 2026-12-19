@@ -17,6 +17,8 @@ final class MinWidth extends PageDecorationValue {
 
   factory MinWidth.px(num value) =>
       MinWidth._('${_cssNumber(value, min: 0)}px');
+  factory MinWidth.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      MinWidth.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory MinWidth.percent(num value) =>
       MinWidth._('${_cssNumber(value, min: 0)}%');

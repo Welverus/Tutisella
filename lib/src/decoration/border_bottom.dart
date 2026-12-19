@@ -23,6 +23,8 @@ final class BorderBottom extends PageDecorationValue {
 
   factory BorderBottom.px(num value) =>
       BorderBottom._('${_cssNumber(value)}px');
+  factory BorderBottom.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      BorderBottom.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory BorderBottom.em(num value) =>
       BorderBottom._('${_cssNumber(value)}em');

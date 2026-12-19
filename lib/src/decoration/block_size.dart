@@ -17,6 +17,8 @@ final class BlockSize extends PageDecorationValue {
 
   factory BlockSize.px(num value) =>
       BlockSize._('${_cssNumber(value, min: 0)}px');
+  factory BlockSize.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      BlockSize.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory BlockSize.percent(num value) =>
       BlockSize._('${_cssNumber(value, min: 0)}%');

@@ -17,6 +17,8 @@ final class MaxHeight extends PageDecorationValue {
 
   factory MaxHeight.px(num value) =>
       MaxHeight._('${_cssNumber(value, min: 0)}px');
+  factory MaxHeight.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      MaxHeight.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory MaxHeight.percent(num value) =>
       MaxHeight._('${_cssNumber(value, min: 0)}%');

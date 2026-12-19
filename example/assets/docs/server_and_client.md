@@ -42,7 +42,7 @@ Tutisella! içerisinde bu iki ortamın sorumluluklarını aşağıdaki şekilde 
 
 | İşlem | Sunucu | İstemci |
 |---|---|---|
-| İlk HTML belgesini oluşturmak | Evet | | |
+| İlk HTML belgesini oluşturmak | Evet | Hayır |
 | Kullanıcı arayüzünü yeniden değerlendirmek | Evet | Evet |
 | Buton tıklamalarını dinlemek | Hayır | Evet |
 | Sunucudaki veritabanına doğrudan bağlanmak | Evet | Hayır |

@@ -13,6 +13,8 @@ final class OverflowClipMargin extends PageDecorationValue {
 
   factory OverflowClipMargin.px(num value) =>
       OverflowClipMargin._('${_cssNumber(value, min: 0)}px');
+  factory OverflowClipMargin.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      OverflowClipMargin.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory OverflowClipMargin.em(num value) =>
       OverflowClipMargin._('${_cssNumber(value, min: 0)}em');

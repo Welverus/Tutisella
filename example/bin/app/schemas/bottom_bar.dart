@@ -63,7 +63,6 @@ List<Block> bottomBar() {
             contents: [
               _menuButton("Ana Sayfa", "/"),
               _menuButton("Dökümanlar", "/docs"),
-              _menuButton("Destek Ol", "/support"),
             ],
           ),
           .column(
@@ -105,7 +104,6 @@ List<Block> bottomBar() {
             contents: [
               _menuButton("Ana Sayfa", "/"),
               _menuButton("Dökümanlar", "/docs"),
-              _menuButton("Destek Ol", "/support"),
             ],
           ),
           .column(

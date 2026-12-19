@@ -21,6 +21,8 @@ final class FontSize extends PageDecorationValue {
 
   factory FontSize.px(num value) =>
       FontSize._('${_cssNumber(value, min: 0)}px');
+  factory FontSize.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      FontSize.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory FontSize.percent(num value) =>
       FontSize._('${_cssNumber(value, min: 0)}%');

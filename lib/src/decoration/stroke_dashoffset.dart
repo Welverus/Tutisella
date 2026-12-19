@@ -13,6 +13,8 @@ final class StrokeDashoffset extends PageDecorationValue {
 
   factory StrokeDashoffset.px(num value) =>
       StrokeDashoffset._('${_cssNumber(value)}px');
+  factory StrokeDashoffset.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      StrokeDashoffset.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory StrokeDashoffset.percent(num value) =>
       StrokeDashoffset._('${_cssNumber(value)}%');

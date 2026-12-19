@@ -11,6 +11,8 @@ final class ScrollPaddingBlockEnd extends PageDecorationValue {
 
   factory ScrollPaddingBlockEnd.px(num value) =>
       ScrollPaddingBlockEnd._('${_cssNumber(value)}px');
+  factory ScrollPaddingBlockEnd.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      ScrollPaddingBlockEnd.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory ScrollPaddingBlockEnd.percent(num value) =>
       ScrollPaddingBlockEnd._('${_cssNumber(value)}%');

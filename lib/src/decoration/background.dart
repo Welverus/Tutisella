@@ -38,6 +38,8 @@ final class Background extends PageDecorationValue {
   static const revertLayer = Background._('revert-layer');
 
   factory Background.px(num value) => Background._('${_cssNumber(value)}px');
+  factory Background.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      Background.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory Background.percent(num value) =>
       Background._('${_cssNumber(value)}%');

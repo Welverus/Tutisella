@@ -10,6 +10,8 @@ final class PaddingTop extends PageDecorationValue {
 
   factory PaddingTop.px(num value) =>
       PaddingTop._('${_cssNumber(value, min: 0)}px');
+  factory PaddingTop.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      PaddingTop.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory PaddingTop.percent(num value) =>
       PaddingTop._('${_cssNumber(value, min: 0)}%');

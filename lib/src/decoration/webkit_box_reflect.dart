@@ -14,6 +14,8 @@ final class WebkitBoxReflect extends PageDecorationValue {
 
   factory WebkitBoxReflect.px(num value) =>
       WebkitBoxReflect._('${_cssNumber(value)}px');
+  factory WebkitBoxReflect.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      WebkitBoxReflect.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory WebkitBoxReflect.em(num value) =>
       WebkitBoxReflect._('${_cssNumber(value)}em');

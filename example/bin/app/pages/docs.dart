@@ -20,7 +20,7 @@ Page docPage() {
     ),
     builder: (data) {
       return [
-        topBar(page: 0, info: Page.info),
+        topBar(page: 1, info: Page.info),
         .sizedBox(height: 40),
         .h2(
           "Tutisella! Dökümanlarına Hoş Geldin!",
@@ -69,7 +69,7 @@ Page docPage() {
                 Icons.robot,
                 "Ben bir yapay zekayım",
                 "Ben bir AI'ım ve çok fazla hata yapacağım. Hata yapmamam için inanılmaz hızlı bir paket kursuna ihtiyacım var.",
-                "/docs/ai",
+                "/docs/for-ai",
               ),
             ],
           ),
@@ -121,6 +121,7 @@ Block _selectCard(IconData icon, String title, String about, String path) {
           fontSize: .px(12),
           fontWeight: .bolder,
           backgroundColor: secondaryColor,
+          cursor: .pointer,
         ),
         attributes: Attributes(
           onClick: HtmlOnClick((details) {

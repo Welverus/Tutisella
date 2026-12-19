@@ -2,22 +2,28 @@ part of '../decoration.dart';
 
 abstract class PageDecorationValue {
   const PageDecorationValue._(this.value);
-
   final String value;
-
   String toCss() => value;
-
   @override
   String toString() => toCss();
-
   @override
   bool operator ==(Object other) =>
       other is PageDecorationValue &&
       runtimeType == other.runtimeType &&
       value == other.value;
-
   @override
   int get hashCode => Object.hash(runtimeType, value);
+}
+
+num _cssResponsivePx({num? isDesktop, num? isTablet, num? isMobile}) {
+  const info = PageInfo();
+  if (info.isMobile) {
+    return isMobile ?? isTablet ?? isDesktop ?? 0;
+  }
+  if (info.isTablet) {
+    return isTablet ?? isMobile ?? isDesktop ?? 0;
+  }
+  return isDesktop ?? isTablet ?? isMobile ?? 0;
 }
 
 String _cssNumber(num value, {num? min, num? max, bool integer = false}) {

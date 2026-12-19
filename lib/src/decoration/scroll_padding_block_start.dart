@@ -11,6 +11,8 @@ final class ScrollPaddingBlockStart extends PageDecorationValue {
 
   factory ScrollPaddingBlockStart.px(num value) =>
       ScrollPaddingBlockStart._('${_cssNumber(value)}px');
+  factory ScrollPaddingBlockStart.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      ScrollPaddingBlockStart.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory ScrollPaddingBlockStart.percent(num value) =>
       ScrollPaddingBlockStart._('${_cssNumber(value)}%');

@@ -11,6 +11,8 @@ final class ScrollPaddingInlineStart extends PageDecorationValue {
 
   factory ScrollPaddingInlineStart.px(num value) =>
       ScrollPaddingInlineStart._('${_cssNumber(value)}px');
+  factory ScrollPaddingInlineStart.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      ScrollPaddingInlineStart.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory ScrollPaddingInlineStart.percent(num value) =>
       ScrollPaddingInlineStart._('${_cssNumber(value)}%');

@@ -25,6 +25,8 @@ final class OffsetAnchor extends PageDecorationValue {
 
   factory OffsetAnchor.px(num value) =>
       OffsetAnchor._('${_cssNumber(value)}px');
+  factory OffsetAnchor.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      OffsetAnchor.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory OffsetAnchor.percent(num value) =>
       OffsetAnchor._('${_cssNumber(value)}%');

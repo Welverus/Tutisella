@@ -11,6 +11,8 @@ final class StrokeWidth extends PageDecorationValue {
   factory StrokeWidth.number(num value) => StrokeWidth._(_cssNumber(value));
 
   factory StrokeWidth.px(num value) => StrokeWidth._('${_cssNumber(value)}px');
+  factory StrokeWidth.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      StrokeWidth.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory StrokeWidth.percent(num value) =>
       StrokeWidth._('${_cssNumber(value)}%');

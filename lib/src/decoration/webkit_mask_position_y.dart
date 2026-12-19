@@ -13,6 +13,8 @@ final class WebkitMaskPositionY extends PageDecorationValue {
 
   factory WebkitMaskPositionY.px(num value) =>
       WebkitMaskPositionY._('${_cssNumber(value)}px');
+  factory WebkitMaskPositionY.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      WebkitMaskPositionY.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory WebkitMaskPositionY.percent(num value) =>
       WebkitMaskPositionY._('${_cssNumber(value)}%');

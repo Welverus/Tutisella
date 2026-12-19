@@ -10,6 +10,8 @@ final class PaddingInline extends PageDecorationValue {
 
   factory PaddingInline.px(num value) =>
       PaddingInline._('${_cssNumber(value, min: 0)}px');
+  factory PaddingInline.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      PaddingInline.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory PaddingInline.percent(num value) =>
       PaddingInline._('${_cssNumber(value, min: 0)}%');

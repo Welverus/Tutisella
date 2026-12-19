@@ -11,6 +11,8 @@ final class MarginBlockEnd extends PageDecorationValue {
 
   factory MarginBlockEnd.px(num value) =>
       MarginBlockEnd._('${_cssNumber(value)}px');
+  factory MarginBlockEnd.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      MarginBlockEnd.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory MarginBlockEnd.percent(num value) =>
       MarginBlockEnd._('${_cssNumber(value)}%');

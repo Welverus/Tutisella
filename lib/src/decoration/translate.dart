@@ -10,6 +10,8 @@ final class Translate extends PageDecorationValue {
   static const revertLayer = Translate._('revert-layer');
 
   factory Translate.px(num value) => Translate._('${_cssNumber(value)}px');
+  factory Translate.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      Translate.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory Translate.percent(num value) => Translate._('${_cssNumber(value)}%');
 

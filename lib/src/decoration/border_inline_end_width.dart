@@ -13,6 +13,8 @@ final class BorderInlineEndWidth extends PageDecorationValue {
 
   factory BorderInlineEndWidth.px(num value) =>
       BorderInlineEndWidth._('${_cssNumber(value)}px');
+  factory BorderInlineEndWidth.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      BorderInlineEndWidth.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory BorderInlineEndWidth.em(num value) =>
       BorderInlineEndWidth._('${_cssNumber(value)}em');

@@ -10,6 +10,8 @@ final class Top extends PageDecorationValue {
   static const revertLayer = Top._('revert-layer');
 
   factory Top.px(num value) => Top._('${_cssNumber(value)}px');
+  factory Top.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      Top.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory Top.percent(num value) => Top._('${_cssNumber(value)}%');
 

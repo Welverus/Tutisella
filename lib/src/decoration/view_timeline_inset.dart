@@ -11,6 +11,8 @@ final class ViewTimelineInset extends PageDecorationValue {
 
   factory ViewTimelineInset.px(num value) =>
       ViewTimelineInset._('${_cssNumber(value)}px');
+  factory ViewTimelineInset.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      ViewTimelineInset.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory ViewTimelineInset.percent(num value) =>
       ViewTimelineInset._('${_cssNumber(value)}%');

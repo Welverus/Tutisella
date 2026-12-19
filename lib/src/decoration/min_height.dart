@@ -17,6 +17,8 @@ final class MinHeight extends PageDecorationValue {
 
   factory MinHeight.px(num value) =>
       MinHeight._('${_cssNumber(value, min: 0)}px');
+  factory MinHeight.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      MinHeight.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory MinHeight.percent(num value) =>
       MinHeight._('${_cssNumber(value, min: 0)}%');

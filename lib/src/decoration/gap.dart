@@ -10,6 +10,8 @@ final class Gap extends PageDecorationValue {
   static const revertLayer = Gap._('revert-layer');
 
   factory Gap.px(num value) => Gap._('${_cssNumber(value)}px');
+  factory Gap.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      Gap.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory Gap.percent(num value) => Gap._('${_cssNumber(value)}%');
 

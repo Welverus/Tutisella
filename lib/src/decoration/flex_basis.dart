@@ -18,6 +18,8 @@ final class FlexBasis extends PageDecorationValue {
 
   factory FlexBasis.px(num value) =>
       FlexBasis._('${_cssNumber(value, min: 0)}px');
+  factory FlexBasis.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      FlexBasis.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory FlexBasis.percent(num value) =>
       FlexBasis._('${_cssNumber(value, min: 0)}%');

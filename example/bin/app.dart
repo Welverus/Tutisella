@@ -2,7 +2,9 @@ import 'package:tutisella/tutisella.dart';
 
 import 'app/pages/docs.dart';
 import 'app/pages/docs_content.dart';
+import 'app/pages/docs_human.dart';
 import 'app/pages/home_page.dart';
+import 'app/pages/not_found.dart';
 
 final backgroundColor = Color(0x0A0A0A);
 final defaultColor = Colors.turquoise;
@@ -25,4 +27,6 @@ List<Page> pages() => [
   homePage(),
   docPage(),
   docContentPage(path: "/docs/:id"),
+  notFound(),
+  docsHuman(),
 ];

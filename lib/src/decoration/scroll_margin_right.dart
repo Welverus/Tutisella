@@ -10,6 +10,8 @@ final class ScrollMarginRight extends PageDecorationValue {
 
   factory ScrollMarginRight.px(num value) =>
       ScrollMarginRight._('${_cssNumber(value)}px');
+  factory ScrollMarginRight.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      ScrollMarginRight.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory ScrollMarginRight.em(num value) =>
       ScrollMarginRight._('${_cssNumber(value)}em');

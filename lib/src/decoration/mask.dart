@@ -47,6 +47,8 @@ final class Mask extends PageDecorationValue {
   static const revertLayer = Mask._('revert-layer');
 
   factory Mask.px(num value) => Mask._('${_cssNumber(value)}px');
+  factory Mask.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      Mask.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory Mask.percent(num value) => Mask._('${_cssNumber(value)}%');
 

@@ -10,6 +10,8 @@ final class PaddingBlock extends PageDecorationValue {
 
   factory PaddingBlock.px(num value) =>
       PaddingBlock._('${_cssNumber(value, min: 0)}px');
+  factory PaddingBlock.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      PaddingBlock.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory PaddingBlock.percent(num value) =>
       PaddingBlock._('${_cssNumber(value, min: 0)}%');

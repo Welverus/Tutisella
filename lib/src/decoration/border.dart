@@ -22,6 +22,8 @@ final class Border extends PageDecorationValue {
   static const revertLayer = Border._('revert-layer');
 
   factory Border.px(num value) => Border._('${_cssNumber(value)}px');
+  factory Border.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      Border.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory Border.em(num value) => Border._('${_cssNumber(value)}em');
 

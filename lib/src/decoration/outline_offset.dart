@@ -10,6 +10,8 @@ final class OutlineOffset extends PageDecorationValue {
 
   factory OutlineOffset.px(num value) =>
       OutlineOffset._('${_cssNumber(value)}px');
+  factory OutlineOffset.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      OutlineOffset.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory OutlineOffset.em(num value) =>
       OutlineOffset._('${_cssNumber(value)}em');

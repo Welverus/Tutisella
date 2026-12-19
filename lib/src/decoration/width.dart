@@ -16,6 +16,8 @@ final class Width extends PageDecorationValue {
   static const revertLayer = Width._('revert-layer');
 
   factory Width.px(num value) => Width._('${_cssNumber(value, min: 0)}px');
+  factory Width.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      Width.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory Width.percent(num value) => Width._('${_cssNumber(value, min: 0)}%');
 

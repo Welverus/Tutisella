@@ -10,6 +10,8 @@ final class ColumnGap extends PageDecorationValue {
   static const revertLayer = ColumnGap._('revert-layer');
 
   factory ColumnGap.px(num value) => ColumnGap._('${_cssNumber(value)}px');
+  factory ColumnGap.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      ColumnGap.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory ColumnGap.percent(num value) => ColumnGap._('${_cssNumber(value)}%');
 

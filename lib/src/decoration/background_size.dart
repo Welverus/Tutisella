@@ -13,6 +13,8 @@ final class BackgroundSize extends PageDecorationValue {
 
   factory BackgroundSize.px(num value) =>
       BackgroundSize._('${_cssNumber(value, min: 0)}px');
+  factory BackgroundSize.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      BackgroundSize.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory BackgroundSize.percent(num value) =>
       BackgroundSize._('${_cssNumber(value, min: 0)}%');

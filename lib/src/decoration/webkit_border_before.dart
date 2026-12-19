@@ -23,6 +23,8 @@ final class WebkitBorderBefore extends PageDecorationValue {
 
   factory WebkitBorderBefore.px(num value) =>
       WebkitBorderBefore._('${_cssNumber(value)}px');
+  factory WebkitBorderBefore.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      WebkitBorderBefore.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory WebkitBorderBefore.em(num value) =>
       WebkitBorderBefore._('${_cssNumber(value)}em');

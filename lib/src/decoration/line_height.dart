@@ -12,6 +12,8 @@ final class LineHeight extends PageDecorationValue {
   factory LineHeight.number(num value) => LineHeight._(_cssNumber(value));
 
   factory LineHeight.px(num value) => LineHeight._('${_cssNumber(value)}px');
+  factory LineHeight.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      LineHeight.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory LineHeight.percent(num value) =>
       LineHeight._('${_cssNumber(value)}%');

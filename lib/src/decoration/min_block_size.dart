@@ -17,6 +17,8 @@ final class MinBlockSize extends PageDecorationValue {
 
   factory MinBlockSize.px(num value) =>
       MinBlockSize._('${_cssNumber(value, min: 0)}px');
+  factory MinBlockSize.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      MinBlockSize.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory MinBlockSize.percent(num value) =>
       MinBlockSize._('${_cssNumber(value, min: 0)}%');

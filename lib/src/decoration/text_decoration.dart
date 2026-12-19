@@ -25,6 +25,8 @@ final class TextDecoration extends PageDecorationValue {
 
   factory TextDecoration.px(num value) =>
       TextDecoration._('${_cssNumber(value)}px');
+  factory TextDecoration.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      TextDecoration.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory TextDecoration.percent(num value) =>
       TextDecoration._('${_cssNumber(value)}%');

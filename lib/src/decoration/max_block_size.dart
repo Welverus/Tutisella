@@ -17,6 +17,8 @@ final class MaxBlockSize extends PageDecorationValue {
 
   factory MaxBlockSize.px(num value) =>
       MaxBlockSize._('${_cssNumber(value, min: 0)}px');
+  factory MaxBlockSize.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      MaxBlockSize.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory MaxBlockSize.percent(num value) =>
       MaxBlockSize._('${_cssNumber(value, min: 0)}%');

@@ -136,7 +136,7 @@ Tutisella!, gelen isteğin adresini kayıtlı sayfalarla karşılaştırarak han
 | `/` | Ana Sayfa |
 | `/about` | Hakkımızda |
 | `/contact` | İletişim |
-| `/example` | 404 | Sayfa bulunamadı |
+| `/example` | 404 Sayfa bulunamadı |
 
 Sayfa adreslerini tanımlarken büyük ve küçük harf kullanımına, ayrıca adresin sonunda bulunan `/` karakterine dikkat et. Mevcut yönlendirme sisteminde `/about` ve `/about/` farklı adresler olarak değerlendirilir.
 

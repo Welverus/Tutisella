@@ -24,6 +24,8 @@ final class PerspectiveOrigin extends PageDecorationValue {
 
   factory PerspectiveOrigin.px(num value) =>
       PerspectiveOrigin._('${_cssNumber(value)}px');
+  factory PerspectiveOrigin.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      PerspectiveOrigin.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory PerspectiveOrigin.percent(num value) =>
       PerspectiveOrigin._('${_cssNumber(value)}%');

@@ -24,6 +24,8 @@ final class TransformOrigin extends PageDecorationValue {
 
   factory TransformOrigin.px(num value) =>
       TransformOrigin._('${_cssNumber(value)}px');
+  factory TransformOrigin.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      TransformOrigin.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory TransformOrigin.percent(num value) =>
       TransformOrigin._('${_cssNumber(value)}%');

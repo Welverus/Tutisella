@@ -11,6 +11,8 @@ final class InsetBlockStart extends PageDecorationValue {
 
   factory InsetBlockStart.px(num value) =>
       InsetBlockStart._('${_cssNumber(value)}px');
+  factory InsetBlockStart.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      InsetBlockStart.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory InsetBlockStart.percent(num value) =>
       InsetBlockStart._('${_cssNumber(value)}%');

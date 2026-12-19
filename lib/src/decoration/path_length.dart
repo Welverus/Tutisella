@@ -11,6 +11,8 @@ final class PathLength extends PageDecorationValue {
 
   factory PathLength.px(num value) =>
       PathLength._('${_cssNumber(value, min: 0)}px');
+  factory PathLength.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      PathLength.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory PathLength.em(num value) =>
       PathLength._('${_cssNumber(value, min: 0)}em');

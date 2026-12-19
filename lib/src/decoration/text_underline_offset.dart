@@ -11,6 +11,8 @@ final class TextUnderlineOffset extends PageDecorationValue {
 
   factory TextUnderlineOffset.px(num value) =>
       TextUnderlineOffset._('${_cssNumber(value)}px');
+  factory TextUnderlineOffset.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      TextUnderlineOffset.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory TextUnderlineOffset.percent(num value) =>
       TextUnderlineOffset._('${_cssNumber(value)}%');

@@ -17,6 +17,8 @@ final class AnimationRange extends PageDecorationValue {
 
   factory AnimationRange.px(num value) =>
       AnimationRange._('${_cssNumber(value)}px');
+  factory AnimationRange.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      AnimationRange.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory AnimationRange.percent(num value) =>
       AnimationRange._('${_cssNumber(value)}%');

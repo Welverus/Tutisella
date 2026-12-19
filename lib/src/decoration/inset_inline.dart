@@ -10,6 +10,8 @@ final class InsetInline extends PageDecorationValue {
   static const revertLayer = InsetInline._('revert-layer');
 
   factory InsetInline.px(num value) => InsetInline._('${_cssNumber(value)}px');
+  factory InsetInline.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      InsetInline.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory InsetInline.percent(num value) =>
       InsetInline._('${_cssNumber(value)}%');

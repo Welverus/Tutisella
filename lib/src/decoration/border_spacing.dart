@@ -10,6 +10,8 @@ final class BorderSpacing extends PageDecorationValue {
 
   factory BorderSpacing.px(num value) =>
       BorderSpacing._('${_cssNumber(value)}px');
+  factory BorderSpacing.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      BorderSpacing.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory BorderSpacing.em(num value) =>
       BorderSpacing._('${_cssNumber(value)}em');

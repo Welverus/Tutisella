@@ -11,6 +11,8 @@ final class InsetInlineEnd extends PageDecorationValue {
 
   factory InsetInlineEnd.px(num value) =>
       InsetInlineEnd._('${_cssNumber(value)}px');
+  factory InsetInlineEnd.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      InsetInlineEnd.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory InsetInlineEnd.percent(num value) =>
       InsetInlineEnd._('${_cssNumber(value)}%');

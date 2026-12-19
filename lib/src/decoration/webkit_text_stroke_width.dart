@@ -10,6 +10,8 @@ final class WebkitTextStrokeWidth extends PageDecorationValue {
 
   factory WebkitTextStrokeWidth.px(num value) =>
       WebkitTextStrokeWidth._('${_cssNumber(value)}px');
+  factory WebkitTextStrokeWidth.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      WebkitTextStrokeWidth.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory WebkitTextStrokeWidth.em(num value) =>
       WebkitTextStrokeWidth._('${_cssNumber(value)}em');

@@ -10,7 +10,7 @@
     {
         "id": "quick-started",
         "title": "Hızlı Başlangıç",
-        "description": "Tutisella!'nın hızlı başlangıç klavuzuna hoş geldin. Burada pek çok şeyi hızla kavrayacaksın. Daha sonra ilerleyen etaplara geçebilirsin.",
+        "description": "Tutisella!'nın hızlı başlangıç kılavuzuna hoş geldin. Burada pek çok şeyi hızla kavrayacaksın. Daha sonra ilerleyen etaplara geçebilirsin.",
         "category": "Temel Kavramlar",
         "nextTitle": "init-func",
         "file": "/assets/docs/quick_started.md"
@@ -44,7 +44,7 @@
         "title": "Block Yapısı ve Blocklar",
         "description": "Burada tüm blokları ve onların altında çalışan mekaniği öğreneceğiz.",
         "category": "Temel Kavramlar",
-        "nextTitle": "handle",
+        "nextTitle": "attributes",
         "file": "/assets/docs/block_builder.md"
     },
     {
@@ -92,7 +92,111 @@
         "title": "Animasyon Sınıfı",
         "description": "Pek çok farklı animasyon özelliğimiz ve içeriğimiz var. Hadi inceleyelim!",
         "category": "Özel Özellikler",
-        "nextTitle": "navigator",
+        "nextTitle": "state-management",
         "file": "/assets/docs/animation.md"
+    },
+    {
+        "id": "state-management",
+        "title": "Durum Yönetimi",
+        "description": "setState ile tepkisel yapıyı, bir bloğun ne zaman yeniden çizildiğini ve durumun nasıl korunduğunu öğreneceksin.",
+        "category": "Çalışma Prensipleri",
+        "nextTitle": "theme",
+        "file": "/assets/docs/state_management.md"
+    },
+    {
+        "id": "theme",
+        "title": "Tema",
+        "description": "Renkleri, koyu ve açık modu ve yazı tiplerini Theme ile tek yerden yönet.",
+        "category": "Özel Özellikler",
+        "nextTitle": "toast-modal-dialog",
+        "file": "/assets/docs/theme.md"
+    },
+    {
+        "id": "toast-modal-dialog",
+        "title": "Toast, Modal ve Dialog",
+        "description": "Bildirim ve açılır pencereleri nasıl göstereceğini, kapatacağını ve özelleştireceğini öğren.",
+        "category": "Özel Özellikler",
+        "nextTitle": "pickers",
+        "file": "/assets/docs/toast_modal_dialog.md"
+    },
+    {
+        "id": "pickers",
+        "title": "Seçiciler",
+        "description": "Renk, tarih, saat, süre, sayı, dosya ve görsel seçicileri tek satırla kullan.",
+        "category": "Özel Özellikler",
+        "nextTitle": "file-upload",
+        "file": "/assets/docs/pickers.md"
+    },
+    {
+        "id": "file-upload",
+        "title": "Dosya Yükleme",
+        "description": "FileUpload ayarlarını, dosya kurallarını ve dosya seçiciyi birlikte kullanarak güvenli yükleme yap.",
+        "category": "Özel Özellikler",
+        "nextTitle": "storage",
+        "file": "/assets/docs/file_upload.md"
+    },
+    {
+        "id": "storage",
+        "title": "Oturum ve Depolama",
+        "description": "Session ile oturum bilgisini, TutisellaDB ile tarayıcıda kalıcı veriyi nasıl saklayacağını öğren.",
+        "category": "Çalışma Prensipleri",
+        "nextTitle": "seo-and-manifest",
+        "file": "/assets/docs/storage.md"
+    },
+    {
+        "id": "seo-and-manifest",
+        "title": "SEO ve Manifest",
+        "description": "Meta bilgilerini, manifest dosyasını, sitemap.xml ve robots.txt çıktılarını nasıl yöneteceğini anlat.",
+        "category": "Çalışma Prensipleri",
+        "nextTitle": "deployment",
+        "file": "/assets/docs/seo_and_manifest.md"
+    },
+    {
+        "id": "deployment",
+        "title": "Yayına Alma",
+        "description": "Docker, statik dışa aktarma, derleme, gzip ve istek kuyruğu ayarlarıyla projeyi yayına al.",
+        "category": "Çalışma Prensipleri",
+        "nextTitle": "icons-and-clipboard",
+        "file": "/assets/docs/deployment.md"
+    },
+    {
+        "id": "icons-and-clipboard",
+        "title": "Simgeler ve Pano",
+        "description": "Icons ile simge kullan, Clipboard ile panoya kopyala ve panodan oku.",
+        "category": "Özel Özellikler",
+        "nextTitle": "forms-tables-lists",
+        "file": "/assets/docs/icons_and_clipboard.md"
+    },
+    {
+        "id": "forms-tables-lists",
+        "title": "Form, Tablo ve Liste",
+        "description": "Form, tablo ve ListView bloklarını örneklerle öğren.",
+        "category": "Özel Özellikler",
+        "nextTitle": "debugging",
+        "file": "/assets/docs/forms_tables_lists.md"
+    },
+    {
+        "id": "debugging",
+        "title": "Hata Ayıklama",
+        "description": "isDebugMode, istemci günlükleri, onClientLOG ve onClientError ile hataları nasıl bulacağını öğren.",
+        "category": "Çalışma Prensipleri",
+        "nextTitle": "troubleshooting",
+        "file": "/assets/docs/debugging.md"
+    },
+    {
+        "id": "troubleshooting",
+        "title": "Sık Yapılan Hatalar",
+        "description": "Sık karşılaşılan hataları ve çözümlerini tek sayfada topladık.",
+        "category": "Çalışma Prensipleri",
+        "nextTitle": "example-project",
+        "file": "/assets/docs/troubleshooting.md"
+    },
+    {
+        "id": "example-project",
+        "title": "Örnek Proje",
+        "description": "Sıfırdan küçük bir site yapıp adım adım yayına alacağız.",
+        "category": "Temel Kavramlar",
+        "nextTitle": "quick-started",
+        "file": "/assets/docs/example_project.md"
     }
 ]

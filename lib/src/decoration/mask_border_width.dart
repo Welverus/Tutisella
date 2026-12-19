@@ -14,6 +14,8 @@ final class MaskBorderWidth extends PageDecorationValue {
 
   factory MaskBorderWidth.px(num value) =>
       MaskBorderWidth._('${_cssNumber(value)}px');
+  factory MaskBorderWidth.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      MaskBorderWidth.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory MaskBorderWidth.percent(num value) =>
       MaskBorderWidth._('${_cssNumber(value)}%');

@@ -11,6 +11,8 @@ final class MarginInline extends PageDecorationValue {
 
   factory MarginInline.px(num value) =>
       MarginInline._('${_cssNumber(value)}px');
+  factory MarginInline.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      MarginInline.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory MarginInline.percent(num value) =>
       MarginInline._('${_cssNumber(value)}%');

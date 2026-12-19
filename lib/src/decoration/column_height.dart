@@ -11,6 +11,8 @@ final class ColumnHeight extends PageDecorationValue {
 
   factory ColumnHeight.px(num value) =>
       ColumnHeight._('${_cssNumber(value, min: 0)}px');
+  factory ColumnHeight.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      ColumnHeight.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory ColumnHeight.em(num value) =>
       ColumnHeight._('${_cssNumber(value, min: 0)}em');

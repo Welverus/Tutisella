@@ -11,6 +11,8 @@ final class ContainIntrinsicHeight extends PageDecorationValue {
 
   factory ContainIntrinsicHeight.px(num value) =>
       ContainIntrinsicHeight._('${_cssNumber(value)}px');
+  factory ContainIntrinsicHeight.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      ContainIntrinsicHeight.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory ContainIntrinsicHeight.em(num value) =>
       ContainIntrinsicHeight._('${_cssNumber(value)}em');

@@ -9,6 +9,8 @@ final class Ry extends PageDecorationValue {
   static const revertLayer = Ry._('revert-layer');
 
   factory Ry.px(num value) => Ry._('${_cssNumber(value)}px');
+  factory Ry.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      Ry.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory Ry.percent(num value) => Ry._('${_cssNumber(value)}%');
 

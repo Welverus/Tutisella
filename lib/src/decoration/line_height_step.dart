@@ -10,6 +10,8 @@ final class LineHeightStep extends PageDecorationValue {
 
   factory LineHeightStep.px(num value) =>
       LineHeightStep._('${_cssNumber(value)}px');
+  factory LineHeightStep.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      LineHeightStep.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory LineHeightStep.em(num value) =>
       LineHeightStep._('${_cssNumber(value)}em');

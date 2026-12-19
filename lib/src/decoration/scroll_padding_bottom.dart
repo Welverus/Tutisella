@@ -11,6 +11,8 @@ final class ScrollPaddingBottom extends PageDecorationValue {
 
   factory ScrollPaddingBottom.px(num value) =>
       ScrollPaddingBottom._('${_cssNumber(value)}px');
+  factory ScrollPaddingBottom.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      ScrollPaddingBottom.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory ScrollPaddingBottom.percent(num value) =>
       ScrollPaddingBottom._('${_cssNumber(value)}%');

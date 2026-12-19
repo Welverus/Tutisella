@@ -11,6 +11,8 @@ final class LetterSpacing extends PageDecorationValue {
 
   factory LetterSpacing.px(num value) =>
       LetterSpacing._('${_cssNumber(value)}px');
+  factory LetterSpacing.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      LetterSpacing.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory LetterSpacing.percent(num value) =>
       LetterSpacing._('${_cssNumber(value)}%');

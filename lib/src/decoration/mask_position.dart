@@ -24,6 +24,8 @@ final class MaskPosition extends PageDecorationValue {
 
   factory MaskPosition.px(num value) =>
       MaskPosition._('${_cssNumber(value)}px');
+  factory MaskPosition.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      MaskPosition.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory MaskPosition.percent(num value) =>
       MaskPosition._('${_cssNumber(value)}%');

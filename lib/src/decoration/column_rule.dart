@@ -22,6 +22,8 @@ final class ColumnRule extends PageDecorationValue {
   static const revertLayer = ColumnRule._('revert-layer');
 
   factory ColumnRule.px(num value) => ColumnRule._('${_cssNumber(value)}px');
+  factory ColumnRule.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      ColumnRule.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory ColumnRule.em(num value) => ColumnRule._('${_cssNumber(value)}em');
 

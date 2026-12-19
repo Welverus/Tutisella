@@ -10,6 +10,8 @@ final class PaddingInlineStart extends PageDecorationValue {
 
   factory PaddingInlineStart.px(num value) =>
       PaddingInlineStart._('${_cssNumber(value, min: 0)}px');
+  factory PaddingInlineStart.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      PaddingInlineStart.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory PaddingInlineStart.percent(num value) =>
       PaddingInlineStart._('${_cssNumber(value, min: 0)}%');

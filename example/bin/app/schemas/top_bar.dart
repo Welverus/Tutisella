@@ -59,15 +59,17 @@ Block topBar({required int page, required PageInfo info}) {
                   content: .column(
                     mainAlignment: .center,
                     crossAlignment: .center,
+                    gap: .px(14),
                     decoration: Decoration(
                       scrollBar: ScrollBar(visible: false),
                       overflowX: .hidden,
                       overflowY: .auto,
-                      width: .percent(100),
-                      height: .percent(100),
-                      backdropFilter: .blur(10),
-                      border: .none,
-                      gap: .px(12),
+                      width: .vw(90),
+                      padding: .px(28),
+                      backgroundColor: Color.rgba(18, 18, 18, 0.8),
+                      backdropFilter: .blur(12),
+                      borderRadius: .px(16),
+                      border: .of(color: Color(0x262626), width: 1),
                     ),
                     contents: [
                       .h1(
@@ -86,24 +88,19 @@ Block topBar({required int page, required PageInfo info}) {
                         name: "Dökümanlar",
                         thisPage: 1,
                       ),
-                      _item(
-                        page,
-                        path: "/support",
-                        name: "Destek Ol",
-                        thisPage: 2,
-                      ),
+
                       _item(
                         page,
                         path: "/welverus",
                         name: "Welverus",
                         thisPage: 3,
                       ),
-                      _item(
-                        page,
-                        path: "/schemas",
-                        name: "Şemalar",
-                        thisPage: 4,
-                      ),
+                      // _item(
+                      //   page,
+                      //   path: "/schemas",
+                      //   name: "Şemalar",
+                      //   thisPage: 4,
+                      // ),
                     ],
                   ),
                 );
@@ -130,9 +127,8 @@ Block topBar({required int page, required PageInfo info}) {
         contents: [
           _item(page, path: "/", name: "Ana Sayfa", thisPage: 0),
           _item(page, path: "/docs", name: "Dökümanlar", thisPage: 1),
-          _item(page, path: "/support", name: "Destek Ol", thisPage: 2),
           _item(page, path: "/welverus", name: "Welverus", thisPage: 3),
-          _item(page, path: "/schemas", name: "Şemalar", thisPage: 4),
+          //_item(page, path: "/schemas", name: "Şemalar", thisPage: 4),
           .row(contents: [.icon(Icons.githubLogo)]),
         ],
       ),

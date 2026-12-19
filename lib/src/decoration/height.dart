@@ -16,6 +16,8 @@ final class Height extends PageDecorationValue {
   static const revertLayer = Height._('revert-layer');
 
   factory Height.px(num value) => Height._('${_cssNumber(value, min: 0)}px');
+  factory Height.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      Height.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory Height.percent(num value) =>
       Height._('${_cssNumber(value, min: 0)}%');

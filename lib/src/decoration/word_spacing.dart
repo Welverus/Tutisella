@@ -10,6 +10,8 @@ final class WordSpacing extends PageDecorationValue {
   static const revertLayer = WordSpacing._('revert-layer');
 
   factory WordSpacing.px(num value) => WordSpacing._('${_cssNumber(value)}px');
+  factory WordSpacing.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      WordSpacing.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory WordSpacing.em(num value) => WordSpacing._('${_cssNumber(value)}em');
 

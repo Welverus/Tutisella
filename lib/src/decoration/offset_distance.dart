@@ -10,6 +10,8 @@ final class OffsetDistance extends PageDecorationValue {
 
   factory OffsetDistance.px(num value) =>
       OffsetDistance._('${_cssNumber(value)}px');
+  factory OffsetDistance.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      OffsetDistance.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory OffsetDistance.percent(num value) =>
       OffsetDistance._('${_cssNumber(value)}%');

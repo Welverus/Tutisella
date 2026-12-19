@@ -13,6 +13,8 @@ final class MaskBorderOutset extends PageDecorationValue {
 
   factory MaskBorderOutset.px(num value) =>
       MaskBorderOutset._('${_cssNumber(value)}px');
+  factory MaskBorderOutset.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      MaskBorderOutset.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory MaskBorderOutset.em(num value) =>
       MaskBorderOutset._('${_cssNumber(value)}em');

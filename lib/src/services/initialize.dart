@@ -165,7 +165,7 @@ class Tutisella {
           request,
           handle,
           pageHandler: (pagePath, data) {
-            if (pagePath != path) {
+            if (pagePath != path && pagePath != "/404") {
               warning("İstek ve sayfa adresi uyuşmuyor.");
               return Response(400, body: "Sayfa adresi uyuşmuyor.");
             }

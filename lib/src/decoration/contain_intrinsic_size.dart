@@ -11,6 +11,8 @@ final class ContainIntrinsicSize extends PageDecorationValue {
 
   factory ContainIntrinsicSize.px(num value) =>
       ContainIntrinsicSize._('${_cssNumber(value)}px');
+  factory ContainIntrinsicSize.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      ContainIntrinsicSize.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory ContainIntrinsicSize.em(num value) =>
       ContainIntrinsicSize._('${_cssNumber(value)}em');

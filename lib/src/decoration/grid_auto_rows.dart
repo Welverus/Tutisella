@@ -13,6 +13,8 @@ final class GridAutoRows extends PageDecorationValue {
 
   factory GridAutoRows.px(num value) =>
       GridAutoRows._('${_cssNumber(value)}px');
+  factory GridAutoRows.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      GridAutoRows.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory GridAutoRows.percent(num value) =>
       GridAutoRows._('${_cssNumber(value)}%');

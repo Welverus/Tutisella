@@ -10,6 +10,8 @@ final class Right extends PageDecorationValue {
   static const revertLayer = Right._('revert-layer');
 
   factory Right.px(num value) => Right._('${_cssNumber(value)}px');
+  factory Right.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      Right.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory Right.percent(num value) => Right._('${_cssNumber(value)}%');
 

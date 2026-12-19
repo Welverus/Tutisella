@@ -11,6 +11,8 @@ final class MarginBottom extends PageDecorationValue {
 
   factory MarginBottom.px(num value) =>
       MarginBottom._('${_cssNumber(value)}px');
+  factory MarginBottom.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      MarginBottom.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory MarginBottom.percent(num value) =>
       MarginBottom._('${_cssNumber(value)}%');

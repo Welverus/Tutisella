@@ -11,6 +11,8 @@ final class TextDecorationInset extends PageDecorationValue {
 
   factory TextDecorationInset.px(num value) =>
       TextDecorationInset._('${_cssNumber(value)}px');
+  factory TextDecorationInset.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      TextDecorationInset.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory TextDecorationInset.em(num value) =>
       TextDecorationInset._('${_cssNumber(value)}em');

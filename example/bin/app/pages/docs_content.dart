@@ -20,17 +20,27 @@ Page docContentPage({String? path}) {
     ),
     builder: (data) {
       return [
-        topBar(page: 0, info: Page.info),
+        topBar(page: 1, info: Page.info),
         .column(
-          mainAlignment: .start,
-          crossAlignment: .start,
+          mainAlignment: .center,
+          crossAlignment: .center,
           decoration: Decoration(
             padding: .px(20),
             maxWidth: .vw(100),
             width: .vw(100),
             minWidth: .vw(100),
           ),
-          contents: [.markdown(data["content"] as String? ?? "")],
+          contents: [
+            .markdown(
+              data["md"] as String? ?? "",
+              decoration: Decoration(
+                width: Page.info.isMobile ? .percent(90) : .px(900),
+                display: .flex,
+                flexDirection: .column,
+                gap: .px(16),
+              ),
+            ),
+          ],
         ),
         .sizedBox(height: 120),
         ...bottomBar(),

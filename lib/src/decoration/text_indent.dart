@@ -9,6 +9,8 @@ final class TextIndent extends PageDecorationValue {
   static const revertLayer = TextIndent._('revert-layer');
 
   factory TextIndent.px(num value) => TextIndent._('${_cssNumber(value)}px');
+  factory TextIndent.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      TextIndent.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory TextIndent.percent(num value) =>
       TextIndent._('${_cssNumber(value)}%');

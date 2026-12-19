@@ -17,6 +17,8 @@ final class MaxWidth extends PageDecorationValue {
 
   factory MaxWidth.px(num value) =>
       MaxWidth._('${_cssNumber(value, min: 0)}px');
+  factory MaxWidth.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      MaxWidth.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory MaxWidth.percent(num value) =>
       MaxWidth._('${_cssNumber(value, min: 0)}%');

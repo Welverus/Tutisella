@@ -18,6 +18,8 @@ final class VerticalAlign extends PageDecorationValue {
 
   factory VerticalAlign.px(num value) =>
       VerticalAlign._('${_cssNumber(value)}px');
+  factory VerticalAlign.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      VerticalAlign.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory VerticalAlign.percent(num value) =>
       VerticalAlign._('${_cssNumber(value)}%');

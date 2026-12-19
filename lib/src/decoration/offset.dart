@@ -32,6 +32,8 @@ final class Offset extends PageDecorationValue {
   static const revertLayer = Offset._('revert-layer');
 
   factory Offset.px(num value) => Offset._('${_cssNumber(value)}px');
+  factory Offset.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      Offset.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory Offset.percent(num value) => Offset._('${_cssNumber(value)}%');
 

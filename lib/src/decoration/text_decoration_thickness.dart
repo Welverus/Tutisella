@@ -12,6 +12,8 @@ final class TextDecorationThickness extends PageDecorationValue {
 
   factory TextDecorationThickness.px(num value) =>
       TextDecorationThickness._('${_cssNumber(value)}px');
+  factory TextDecorationThickness.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      TextDecorationThickness.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory TextDecorationThickness.percent(num value) =>
       TextDecorationThickness._('${_cssNumber(value)}%');

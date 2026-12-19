@@ -11,6 +11,8 @@ final class ColumnWidth extends PageDecorationValue {
 
   factory ColumnWidth.px(num value) =>
       ColumnWidth._('${_cssNumber(value, min: 0)}px');
+  factory ColumnWidth.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      ColumnWidth.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory ColumnWidth.em(num value) =>
       ColumnWidth._('${_cssNumber(value, min: 0)}em');

@@ -13,6 +13,8 @@ final class BorderLeftWidth extends PageDecorationValue {
 
   factory BorderLeftWidth.px(num value) =>
       BorderLeftWidth._('${_cssNumber(value)}px');
+  factory BorderLeftWidth.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      BorderLeftWidth.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory BorderLeftWidth.em(num value) =>
       BorderLeftWidth._('${_cssNumber(value)}em');

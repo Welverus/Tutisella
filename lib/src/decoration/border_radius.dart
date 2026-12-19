@@ -10,6 +10,8 @@ final class BorderRadius extends PageDecorationValue {
 
   factory BorderRadius.px(num value) =>
       BorderRadius._('${_cssNumber(value, min: 0)}px');
+  factory BorderRadius.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      BorderRadius.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory BorderRadius.percent(num value) =>
       BorderRadius._('${_cssNumber(value, min: 0)}%');

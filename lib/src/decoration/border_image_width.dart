@@ -14,6 +14,8 @@ final class BorderImageWidth extends PageDecorationValue {
 
   factory BorderImageWidth.px(num value) =>
       BorderImageWidth._('${_cssNumber(value, min: 0)}px');
+  factory BorderImageWidth.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      BorderImageWidth.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory BorderImageWidth.percent(num value) =>
       BorderImageWidth._('${_cssNumber(value, min: 0)}%');

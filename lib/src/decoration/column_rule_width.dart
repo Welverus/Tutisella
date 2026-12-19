@@ -13,6 +13,8 @@ final class ColumnRuleWidth extends PageDecorationValue {
 
   factory ColumnRuleWidth.px(num value) =>
       ColumnRuleWidth._('${_cssNumber(value)}px');
+  factory ColumnRuleWidth.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      ColumnRuleWidth.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory ColumnRuleWidth.em(num value) =>
       ColumnRuleWidth._('${_cssNumber(value)}em');

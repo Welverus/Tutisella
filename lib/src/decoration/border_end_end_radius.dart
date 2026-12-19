@@ -10,6 +10,8 @@ final class BorderEndEndRadius extends PageDecorationValue {
 
   factory BorderEndEndRadius.px(num value) =>
       BorderEndEndRadius._('${_cssNumber(value, min: 0)}px');
+  factory BorderEndEndRadius.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      BorderEndEndRadius.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory BorderEndEndRadius.percent(num value) =>
       BorderEndEndRadius._('${_cssNumber(value, min: 0)}%');

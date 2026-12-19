@@ -15,6 +15,8 @@ final class BaselineShift extends PageDecorationValue {
 
   factory BaselineShift.px(num value) =>
       BaselineShift._('${_cssNumber(value)}px');
+  factory BaselineShift.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      BaselineShift.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory BaselineShift.percent(num value) =>
       BaselineShift._('${_cssNumber(value)}%');

@@ -22,6 +22,8 @@ final class BorderLeft extends PageDecorationValue {
   static const revertLayer = BorderLeft._('revert-layer');
 
   factory BorderLeft.px(num value) => BorderLeft._('${_cssNumber(value)}px');
+  factory BorderLeft.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      BorderLeft.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory BorderLeft.em(num value) => BorderLeft._('${_cssNumber(value)}em');
 

@@ -13,6 +13,8 @@ final class OutlineWidth extends PageDecorationValue {
 
   factory OutlineWidth.px(num value) =>
       OutlineWidth._('${_cssNumber(value)}px');
+  factory OutlineWidth.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      OutlineWidth.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory OutlineWidth.em(num value) =>
       OutlineWidth._('${_cssNumber(value)}em');

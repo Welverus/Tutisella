@@ -17,6 +17,8 @@ final class InlineSize extends PageDecorationValue {
 
   factory InlineSize.px(num value) =>
       InlineSize._('${_cssNumber(value, min: 0)}px');
+  factory InlineSize.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      InlineSize.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory InlineSize.percent(num value) =>
       InlineSize._('${_cssNumber(value, min: 0)}%');

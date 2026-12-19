@@ -24,6 +24,8 @@ final class ObjectPosition extends PageDecorationValue {
 
   factory ObjectPosition.px(num value) =>
       ObjectPosition._('${_cssNumber(value)}px');
+  factory ObjectPosition.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      ObjectPosition.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory ObjectPosition.percent(num value) =>
       ObjectPosition._('${_cssNumber(value)}%');

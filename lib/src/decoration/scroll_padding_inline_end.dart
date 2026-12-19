@@ -11,6 +11,8 @@ final class ScrollPaddingInlineEnd extends PageDecorationValue {
 
   factory ScrollPaddingInlineEnd.px(num value) =>
       ScrollPaddingInlineEnd._('${_cssNumber(value)}px');
+  factory ScrollPaddingInlineEnd.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      ScrollPaddingInlineEnd.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory ScrollPaddingInlineEnd.percent(num value) =>
       ScrollPaddingInlineEnd._('${_cssNumber(value)}%');

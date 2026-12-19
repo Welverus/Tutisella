@@ -9,6 +9,8 @@ final class Padding extends PageDecorationValue {
   static const revertLayer = Padding._('revert-layer');
 
   factory Padding.px(num value) => Padding._('${_cssNumber(value, min: 0)}px');
+  factory Padding.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      Padding.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory Padding.percent(num value) =>
       Padding._('${_cssNumber(value, min: 0)}%');

@@ -12,6 +12,8 @@ final class TabSize extends PageDecorationValue {
       TabSize._(_cssNumber(value, integer: true));
 
   factory TabSize.px(num value) => TabSize._('${_cssNumber(value)}px');
+  factory TabSize.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      TabSize.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory TabSize.em(num value) => TabSize._('${_cssNumber(value)}em');
 

@@ -2,6 +2,7 @@ library;
 
 import 'dart:math' as math;
 
+import 'utils/core/page_info.dart';
 import 'utils/helpers/print.dart' as log;
 part 'decoration/scroll_bar.dart';
 part 'decoration/gradient.dart';

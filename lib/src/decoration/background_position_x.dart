@@ -15,6 +15,8 @@ final class BackgroundPositionX extends PageDecorationValue {
 
   factory BackgroundPositionX.px(num value) =>
       BackgroundPositionX._('${_cssNumber(value)}px');
+  factory BackgroundPositionX.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      BackgroundPositionX.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory BackgroundPositionX.percent(num value) =>
       BackgroundPositionX._('${_cssNumber(value)}%');

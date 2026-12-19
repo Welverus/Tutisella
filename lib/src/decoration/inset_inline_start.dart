@@ -11,6 +11,8 @@ final class InsetInlineStart extends PageDecorationValue {
 
   factory InsetInlineStart.px(num value) =>
       InsetInlineStart._('${_cssNumber(value)}px');
+  factory InsetInlineStart.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      InsetInlineStart.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory InsetInlineStart.percent(num value) =>
       InsetInlineStart._('${_cssNumber(value)}%');

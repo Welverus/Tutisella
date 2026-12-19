@@ -13,6 +13,8 @@ final class Columns extends PageDecorationValue {
       Columns._(_cssNumber(value, integer: true));
 
   factory Columns.px(num value) => Columns._('${_cssNumber(value, min: 0)}px');
+  factory Columns.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      Columns.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory Columns.em(num value) => Columns._('${_cssNumber(value, min: 0)}em');
 

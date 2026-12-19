@@ -9,6 +9,8 @@ final class Cy extends PageDecorationValue {
   static const revertLayer = Cy._('revert-layer');
 
   factory Cy.px(num value) => Cy._('${_cssNumber(value)}px');
+  factory Cy.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      Cy.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory Cy.percent(num value) => Cy._('${_cssNumber(value)}%');
 

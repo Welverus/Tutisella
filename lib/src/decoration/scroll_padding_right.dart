@@ -11,6 +11,8 @@ final class ScrollPaddingRight extends PageDecorationValue {
 
   factory ScrollPaddingRight.px(num value) =>
       ScrollPaddingRight._('${_cssNumber(value)}px');
+  factory ScrollPaddingRight.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      ScrollPaddingRight.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory ScrollPaddingRight.percent(num value) =>
       ScrollPaddingRight._('${_cssNumber(value)}%');

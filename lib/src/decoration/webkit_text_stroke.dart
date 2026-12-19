@@ -10,6 +10,8 @@ final class WebkitTextStroke extends PageDecorationValue {
 
   factory WebkitTextStroke.px(num value) =>
       WebkitTextStroke._('${_cssNumber(value)}px');
+  factory WebkitTextStroke.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      WebkitTextStroke.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory WebkitTextStroke.em(num value) =>
       WebkitTextStroke._('${_cssNumber(value)}em');

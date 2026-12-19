@@ -10,6 +10,8 @@ final class Perspective extends PageDecorationValue {
   static const revertLayer = Perspective._('revert-layer');
 
   factory Perspective.px(num value) => Perspective._('${_cssNumber(value)}px');
+  factory Perspective.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      Perspective.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory Perspective.em(num value) => Perspective._('${_cssNumber(value)}em');
 

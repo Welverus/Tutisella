@@ -23,6 +23,8 @@ final class BorderInlineStart extends PageDecorationValue {
 
   factory BorderInlineStart.px(num value) =>
       BorderInlineStart._('${_cssNumber(value)}px');
+  factory BorderInlineStart.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      BorderInlineStart.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory BorderInlineStart.em(num value) =>
       BorderInlineStart._('${_cssNumber(value)}em');

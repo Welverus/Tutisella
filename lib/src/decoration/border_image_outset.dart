@@ -13,6 +13,8 @@ final class BorderImageOutset extends PageDecorationValue {
 
   factory BorderImageOutset.px(num value) =>
       BorderImageOutset._('${_cssNumber(value, min: 0)}px');
+  factory BorderImageOutset.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      BorderImageOutset.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory BorderImageOutset.em(num value) =>
       BorderImageOutset._('${_cssNumber(value, min: 0)}em');

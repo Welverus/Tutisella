@@ -20,6 +20,8 @@ final class FontSmooth extends PageDecorationValue {
   static const revertLayer = FontSmooth._('revert-layer');
 
   factory FontSmooth.px(num value) => FontSmooth._('${_cssNumber(value)}px');
+  factory FontSmooth.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      FontSmooth.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory FontSmooth.em(num value) => FontSmooth._('${_cssNumber(value)}em');
 

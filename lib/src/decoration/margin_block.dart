@@ -10,6 +10,8 @@ final class MarginBlock extends PageDecorationValue {
   static const revertLayer = MarginBlock._('revert-layer');
 
   factory MarginBlock.px(num value) => MarginBlock._('${_cssNumber(value)}px');
+  factory MarginBlock.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      MarginBlock.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory MarginBlock.percent(num value) =>
       MarginBlock._('${_cssNumber(value)}%');

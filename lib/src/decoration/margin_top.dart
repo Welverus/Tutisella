@@ -10,6 +10,8 @@ final class MarginTop extends PageDecorationValue {
   static const revertLayer = MarginTop._('revert-layer');
 
   factory MarginTop.px(num value) => MarginTop._('${_cssNumber(value)}px');
+  factory MarginTop.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      MarginTop.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory MarginTop.percent(num value) => MarginTop._('${_cssNumber(value)}%');
 

@@ -13,6 +13,8 @@ final class MaskSize extends PageDecorationValue {
 
   factory MaskSize.px(num value) =>
       MaskSize._('${_cssNumber(value, min: 0)}px');
+  factory MaskSize.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      MaskSize.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory MaskSize.percent(num value) =>
       MaskSize._('${_cssNumber(value, min: 0)}%');

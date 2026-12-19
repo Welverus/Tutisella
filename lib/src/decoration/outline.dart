@@ -22,6 +22,8 @@ final class Outline extends PageDecorationValue {
   static const revertLayer = Outline._('revert-layer');
 
   factory Outline.px(num value) => Outline._('${_cssNumber(value)}px');
+  factory Outline.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      Outline.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory Outline.em(num value) => Outline._('${_cssNumber(value)}em');
 

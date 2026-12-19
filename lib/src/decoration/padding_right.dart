@@ -10,6 +10,8 @@ final class PaddingRight extends PageDecorationValue {
 
   factory PaddingRight.px(num value) =>
       PaddingRight._('${_cssNumber(value, min: 0)}px');
+  factory PaddingRight.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      PaddingRight.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory PaddingRight.percent(num value) =>
       PaddingRight._('${_cssNumber(value, min: 0)}%');

@@ -10,6 +10,8 @@ final class PaddingLeft extends PageDecorationValue {
 
   factory PaddingLeft.px(num value) =>
       PaddingLeft._('${_cssNumber(value, min: 0)}px');
+  factory PaddingLeft.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      PaddingLeft.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory PaddingLeft.percent(num value) =>
       PaddingLeft._('${_cssNumber(value, min: 0)}%');

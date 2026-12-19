@@ -15,6 +15,8 @@ final class GridTemplateRows extends PageDecorationValue {
 
   factory GridTemplateRows.px(num value) =>
       GridTemplateRows._('${_cssNumber(value)}px');
+  factory GridTemplateRows.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      GridTemplateRows.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory GridTemplateRows.percent(num value) =>
       GridTemplateRows._('${_cssNumber(value)}%');

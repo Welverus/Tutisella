@@ -10,6 +10,8 @@ final class InsetBlock extends PageDecorationValue {
   static const revertLayer = InsetBlock._('revert-layer');
 
   factory InsetBlock.px(num value) => InsetBlock._('${_cssNumber(value)}px');
+  factory InsetBlock.pxResponsive({num? isDesktop, num? isTablet, num? isMobile}) =>
+      InsetBlock.px(_cssResponsivePx(isDesktop: isDesktop, isTablet: isTablet, isMobile: isMobile));
 
   factory InsetBlock.percent(num value) =>
       InsetBlock._('${_cssNumber(value)}%');
